@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter, Montserrat, Noto_Sans_Kannada } from "next/font/google";
 import { Analytics } from "@/components/analytics";
 import { CookieBanner } from "@/components/cookie-banner";
+import { ReelPlayer } from "@/components/reel-player";
 import { Footer } from "@/components/footer";
 import { MobileActionBar, SiteHeader, UtilityBar } from "@/components/site-header";
 import { UtmTracker } from "@/components/utm-tracker";
@@ -124,6 +125,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </div>
         <MobileActionBar />
         <Analytics />
+        <ReelPlayer />
         <CookieBanner />
         <UtmTracker />
         {process.env.VERCEL ? <SpeedInsights /> : null}
