@@ -294,25 +294,74 @@ export function PreviewRuntime({ script, slug }: { script: string; slug: string 
   useEffect(() => {
     if (ran.current) return;
     ran.current = true;
+    const cleanups: Array<() => void> = [];
     if (script) {
       let started = false;
       const startPreview = () => {
         if (started) return;
         started = true;
+        const intervals: number[] = [];
+        const timeouts: number[] = [];
+        const winListeners: Array<[string, EventListenerOrEventListenerObject, unknown]> = [];
+        const docListeners: Array<[string, EventListenerOrEventListenerObject, unknown]> = [];
+        const realSetInterval = window.setInterval.bind(window);
+        const realSetTimeout = window.setTimeout.bind(window);
+        const realWinAdd = window.addEventListener.bind(window);
+        const realDocAdd = document.addEventListener.bind(document);
+        window.setInterval = ((handler: TimerHandler, timeout?: number, ...args: unknown[]) => {
+          const id = realSetInterval(handler, timeout, ...args);
+          intervals.push(id);
+          return id;
+        }) as typeof window.setInterval;
+        window.setTimeout = ((handler: TimerHandler, timeout?: number, ...args: unknown[]) => {
+          const id = realSetTimeout(handler, timeout, ...args);
+          timeouts.push(id);
+          return id;
+        }) as typeof window.setTimeout;
+        window.addEventListener = ((type: string, listener: EventListenerOrEventListenerObject, options?: unknown) => {
+          winListeners.push([type, listener, options]);
+          realWinAdd(type, listener, options as AddEventListenerOptions);
+        }) as typeof window.addEventListener;
+        document.addEventListener = ((type: string, listener: EventListenerOrEventListenerObject, options?: unknown) => {
+          docListeners.push([type, listener, options]);
+          realDocAdd(type, listener, options as AddEventListenerOptions);
+        }) as typeof document.addEventListener;
         try {
           new Function(script)();
         } catch (error) {
           console.error("Preview interaction failed", error);
+        } finally {
+          window.setInterval = realSetInterval;
+          window.setTimeout = realSetTimeout;
+          window.addEventListener = realWinAdd;
+          document.addEventListener = realDocAdd;
         }
+        cleanups.push(() => {
+          intervals.forEach((id) => window.clearInterval(id));
+          timeouts.forEach((id) => window.clearTimeout(id));
+          winListeners.forEach(([type, listener, options]) =>
+            window.removeEventListener(type, listener, options as EventListenerOptions),
+          );
+          docListeners.forEach(([type, listener, options]) =>
+            document.removeEventListener(type, listener, options as EventListenerOptions),
+          );
+        });
       };
       window.addEventListener("scroll", startPreview, { once: true, passive: true });
       window.addEventListener("pointerdown", startPreview, { once: true, passive: true });
       window.addEventListener("keydown", startPreview, { once: true });
-      globalThis.setTimeout(startPreview, 8000);
+      const boot = globalThis.setTimeout(startPreview, 8000);
+      cleanups.push(() => {
+        window.removeEventListener("scroll", startPreview);
+        window.removeEventListener("pointerdown", startPreview);
+        window.removeEventListener("keydown", startPreview);
+        globalThis.clearTimeout(boot);
+      });
     }
     setupCallbackForm(slug);
     setupAppointmentForm();
     setupLazyMap();
+    return () => cleanups.forEach((run) => run());
   }, [script, slug]);
 
   return null;
