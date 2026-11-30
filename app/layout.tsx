@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Inter, Montserrat, Noto_Sans_Kannada } from "next/font/google";
 import { Analytics } from "@/components/analytics";
 import { CookieBanner } from "@/components/cookie-banner";
-import { ReelPlayer } from "@/components/reel-player";
 import { Footer } from "@/components/footer";
 import { MobileActionBar, SiteHeader, UtilityBar } from "@/components/site-header";
 import { UtmTracker } from "@/components/utm-tracker";
@@ -125,7 +124,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </div>
         <MobileActionBar />
         <Analytics />
-        <ReelPlayer />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){if(window.__igReel)return;window.__igReel=1;var REEL=/instagram\\.com\\/(?:[\\w.-]+\\/)?(?:reel|p)\\/([A-Za-z0-9_-]+)/;var cur=null;function restore(){if(!cur)return;cur.p.replaceWith(cur.t);try{cur.t.focus({preventScroll:true})}catch(_){}cur=null;}document.addEventListener("click",function(e){if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;var t=e.target;if(!(t instanceof Element))return;if(t.closest(".ig-play-x")){e.preventDefault();restore();return;}var a=t.closest("a.ig-c");if(!(a instanceof HTMLAnchorElement))return;var m=a.href.match(REEL);if(!m)return;e.preventDefault();restore();var s=a.querySelector("span");var title=s&&s.textContent?s.textContent.trim():"";if(!title)title="OptraCare on Instagram";var p=document.createElement("div");p.className="ig-c ig-play";var f=document.createElement("iframe");f.src="https://www.instagram.com/reel/"+m[1]+"/embed/";f.title=title;f.allow="autoplay; encrypted-media; picture-in-picture; clipboard-write";f.allowFullscreen=true;f.setAttribute("scrolling","no");var x=document.createElement("button");x.type="button";x.className="ig-play-x";x.setAttribute("aria-label","Close video: "+title);x.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>';p.append(f,x);a.replaceWith(p);cur={t:a,p:p};(window.dataLayer=window.dataLayer||[]).push({event:"reel_play",reel_id:m[1]});});document.addEventListener("keydown",function(e){if(e.key==="Escape")restore();});})();`,
+          }}
+        />
         <CookieBanner />
         <UtmTracker />
         {process.env.VERCEL ? <SpeedInsights /> : null}
