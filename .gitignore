@@ -26,3 +26,7 @@ tests/
 tmp*/
 _todo.md
 optracare-ai-photos/
+resources/
+scripts/
+public/images/ai/
+public/images/ai-photos/

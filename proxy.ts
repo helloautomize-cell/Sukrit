@@ -20,7 +20,7 @@ export function proxy(request: NextRequest) {
     return response;
   }
 
-  if (production && (host.endsWith(".vercel.app") || host === "www.optracare.com") && host !== "optracare.com") {
+  if (production && host === "www.optracare.com") {
     url.host = "optracare.com";
     url.protocol = "https:";
     return NextResponse.redirect(url, 308);
