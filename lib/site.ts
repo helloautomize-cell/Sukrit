@@ -1,0 +1,219 @@
+import { z } from "zod";
+
+const optionalFact = z.string();
+
+const trustBadgeSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+  confirmed: z.boolean(),
+  enabled: z.boolean(),
+});
+
+const dayHoursSchema = z.object({
+  day: z.enum(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]),
+  shortDay: z.string().min(3).max(3),
+  opens: z.string().regex(/^\d{2}:\d{2}$/).nullable(),
+  closes: z.string().regex(/^\d{2}:\d{2}$/).nullable(),
+  closed: z.boolean(),
+  confirmed: z.boolean(),
+});
+
+export const siteSchema = z.object({
+  name: z.literal("OptraCare Ortho Sports Clinic"),
+  shortName: z.literal("OptraCare"),
+  kannadaName: z.literal("ಆಪ್ಟ್ರಾ ಕೇರ್"),
+  legalName: optionalFact,
+  domain: z.string().min(1),
+  indexNowKey: z.string().regex(/^[a-f0-9]{32}$/),
+  description: z.string().min(1),
+  address: z.object({
+    line1: z.literal("14, First Floor, 80 Feet Road"),
+    landmark: z.literal("above RBL Bank"),
+    area: z.literal("Koramangala"),
+    city: z.literal("Bengaluru"),
+    postalCode: z.literal("560034"),
+    full: z.string().min(1),
+    note: z.string().min(1),
+  }),
+  geo: z.object({
+    latitude: z.number().nullable(),
+    longitude: z.number().nullable(),
+    confirmation: optionalFact,
+  }),
+  contact: z.object({
+    phoneDisplay: z.string().min(1),
+    phoneE164: z.string().regex(/^\+91[6-9]\d{9}$/),
+    whatsappDigits: z.string().regex(/^91[6-9]\d{9}$/),
+    confirmed: z.boolean(),
+    email: optionalFact,
+  }),
+  hours: z.array(dayHoursSchema).length(7),
+  hoursDisplay: z.string().min(1),
+  hoursConfirmed: z.boolean(),
+  emergency: z.object({
+    label: z.literal("Medical emergency? Call 108 or 112."),
+    numbers: z.array(z.string()).length(2),
+  }),
+  team: z.object({
+    lead: z.object({
+      name: z.literal("Sukrit Debnath"),
+      qualification: z.literal("MPT"),
+      role: z.literal("Co-founder and Chief Physiotherapist"),
+      professionalTitle: z.literal("Physiotherapist"),
+      registration: optionalFact,
+      languages: optionalFact,
+    }),
+    otherNames: optionalFact,
+  }),
+  founding: z.object({
+    year: optionalFact,
+    experienceYears: optionalFact,
+  }),
+  social: z.object({
+    instagramHandle: z.literal("optracare"),
+    instagramUrl: z.literal("https://www.instagram.com/optracare/"),
+  }),
+  maps: z.object({
+    googleBusinessUrl: z.literal("https://maps.app.goo.gl/89nTYQyvZXncz7bY7"),
+    embedUrl: optionalFact,
+  }),
+  features: z.object({
+    offer: z.boolean(),
+    trustBadges: z.boolean(),
+  }),
+  offer: z.object({
+    percent: z.literal(25),
+    label: z.literal("25% Off your first session"),
+    terms: optionalFact,
+  }),
+  trustBadges: z.array(trustBadgeSchema).length(5),
+  legalLastUpdated: optionalFact,
+  serviceArea: optionalFact,
+  agencyCredit: z.object({
+    beforeLink: z.literal("Built & Marketed by "),
+    name: z.literal("Automize Media Labs"),
+    href: z.literal("https://www.automizemedialabs.com/"),
+  }),
+});
+
+const mondayToSaturday = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
+const shortDays = {
+  Monday: "Mon",
+  Tuesday: "Tue",
+  Wednesday: "Wed",
+  Thursday: "Thu",
+  Friday: "Fri",
+  Saturday: "Sat",
+  Sunday: "Sun",
+} as const;
+
+export const site = siteSchema.parse({
+  name: "OptraCare Ortho Sports Clinic",
+  shortName: "OptraCare",
+  kannadaName: "ಆಪ್ಟ್ರಾ ಕೇರ್",
+  legalName: "OptraCare Ortho Sports Clinic",
+  domain: "optracare.com",
+  indexNowKey: "3a90c1947b2eda169b5a2e4ab186c5c5",
+  description:
+    "Spine, joint and sports physiotherapy in Koramangala, Bengaluru. One-to-one sessions, same-day appointments and no referral needed.",
+  address: {
+    line1: "14, First Floor, 80 Feet Road",
+    landmark: "above RBL Bank",
+    area: "Koramangala",
+    city: "Bengaluru",
+    postalCode: "560034",
+    full: "14, First Floor, 80 Feet Road, above RBL Bank, Koramangala, Bengaluru 560034",
+    note: "One clinic in Koramangala. The second room next door belongs to the same clinic; there is no other branch.",
+  },
+  geo: {
+    latitude: null,
+    longitude: null,
+    confirmation: "",
+  },
+  contact: {
+    phoneDisplay: "+91 95913 67577",
+    phoneE164: "+919591367577",
+    whatsappDigits: "919591367577",
+    confirmed: false,
+    email: "",
+  },
+  hours: [
+    ...mondayToSaturday.map((day) => ({
+      day,
+      shortDay: shortDays[day],
+      opens: "08:00",
+      closes: "20:00",
+      closed: false,
+      confirmed: false,
+    })),
+    {
+      day: "Sunday" as const,
+      shortDay: "Sun",
+      opens: null,
+      closes: null,
+      closed: true,
+      confirmed: false,
+    },
+  ],
+  hoursDisplay: "Monday to Saturday, 8 am to 8 pm. Sunday closed.",
+  hoursConfirmed: false,
+  emergency: {
+    label: "Medical emergency? Call 108 or 112.",
+    numbers: ["108", "112"],
+  },
+  team: {
+    lead: {
+      name: "Sukrit Debnath",
+      qualification: "MPT",
+      role: "Co-founder and Chief Physiotherapist",
+      professionalTitle: "Physiotherapist",
+      registration: "",
+      languages: "",
+    },
+    otherNames: "",
+  },
+  founding: {
+    year: "",
+    experienceYears: "",
+  },
+  social: {
+    instagramHandle: "optracare",
+    instagramUrl: "https://www.instagram.com/optracare/",
+  },
+  maps: {
+    googleBusinessUrl: "https://maps.app.goo.gl/89nTYQyvZXncz7bY7",
+    embedUrl: "",
+  },
+  features: {
+    offer: true,
+    trustBadges: true,
+  },
+  offer: {
+    percent: 25,
+    label: "25% Off your first session",
+    terms: "",
+  },
+  trustBadges: [
+    { id: "rating", label: "4.9★ Google rating", confirmed: false, enabled: true },
+    { id: "certified", label: "Certified MSK physios", confirmed: true, enabled: true },
+    { id: "same-day", label: "Same-day appointments", confirmed: true, enabled: true },
+    { id: "patients", label: "4000+ patients recovered", confirmed: false, enabled: true },
+    { id: "no-referral", label: "No referral needed", confirmed: true, enabled: true },
+  ],
+  legalLastUpdated: "27 Nov 2026",
+  serviceArea: "",
+  agencyCredit: {
+    beforeLink: "Built & Marketed by ",
+    name: "Automize Media Labs",
+    href: "https://www.automizemedialabs.com/",
+  },
+});
+
+export type Site = z.infer<typeof siteSchema>;
+
+export const activeTrustBadges = site.features.trustBadges
+  ? site.trustBadges.filter((badge) => badge.enabled)
+  : [];
+
+export const telHref = `tel:${site.contact.phoneE164}`;
+export const whatsappBaseUrl = `https://wa.me/${site.contact.whatsappDigits}`;

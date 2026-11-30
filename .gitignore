@@ -1,0 +1,25 @@
+# dependencies and builds
+node_modules/
+.next/
+out/
+.vercel/
+
+# local environment and secrets
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+
+# local audit and scratch output
+audit*/
+test-results/
+qa/
+tests/
+tmp*/
+_todo.md
+optracare-ai-photos/

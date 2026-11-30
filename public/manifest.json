@@ -1,0 +1,16 @@
+{
+  "name": "OptraCare Ortho Sports Clinic",
+  "short_name": "OptraCare",
+  "description": "Physiotherapy in Koramangala, Bengaluru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#10264D",
+  "icons": [
+    {
+      "src": "/brand/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
