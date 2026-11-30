@@ -1,94 +1,211 @@
-import { articleSlugs, contentPages, legalSlugs, spineSlugs, sportsSlugs, treatmentSlugs } from "@/lib/content";
+import {
+  articleSlugs,
+  contentPages,
+  legalSlugs,
+  spineSlugs,
+  sportsSlugs,
+  treatmentSlugs,
+  type ContentPage,
+} from "@/lib/content";
+import { contentPageOrder, pageKind } from "@/lib/page-groups";
 import { site } from "@/lib/site";
 
 const base = `https://${site.domain}`;
 
-function clean(text: string) {
-  return text
-    .replace(/!\[[^\]]*\]\([^)]+\)/g, " ")
-    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
-    .replace(/[#*_`>|]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+function markdownMirror(page: ContentPage) {
+  return page.slug === "index" ? `${base}/index.md` : `${base}${page.route.replace(/\/$/, "")}.md`;
+}
+
+function orderedPages(slugs: Iterable<string>) {
+  const bySlug = new Map(contentPages.map((page) => [page.slug, page]));
+  return [...slugs]
+    .map((slug) => bySlug.get(slug))
+    .filter((page): page is ContentPage => Boolean(page));
+}
+
+function orderedContentPages() {
+  const rank = new Map(contentPageOrder.map((slug, index) => [slug, index]));
+  return contentPages
+    .filter((page) => page.slug !== "404")
+    .sort(
+      (a, b) =>
+        (rank.get(a.slug) ?? contentPageOrder.length) -
+          (rank.get(b.slug) ?? contentPageOrder.length) || a.slug.localeCompare(b.slug),
+    );
+}
+
+function displayLabel(page: ContentPage) {
+  return page.slug === "index" ? "Home" : page.navLabel;
+}
+
+function pageLines(slugs: Iterable<string>) {
+  return orderedPages(slugs)
+    .map((page) => `- [${displayLabel(page)}](${markdownMirror(page)}): ${page.metaDescription}`)
+    .join("\n");
 }
 
 export function factsParagraph() {
-  return `${site.name} is a physiotherapy clinic on 80 Feet Road in Koramangala, Bengaluru, led by ${site.team.lead.name}, ${site.team.lead.qualification}. The clinic treats spine and joint pain, sports injuries and post-surgery rehabilitation through one-to-one physiotherapy. Hours are Monday to Saturday, 8 am to 8 pm; Sunday closed. Phone and WhatsApp: ${site.contact.phoneDisplay}.`;
+  return `${site.name} is a physiotherapy clinic on 80 Feet Road in Koramangala, Bengaluru, led by ${site.team.lead.name}, ${site.team.lead.qualification}. It provides one-to-one physiotherapy for spine and joint pain, sports injuries and post-surgery rehabilitation. Hours are ${site.hoursDisplay} Phone and WhatsApp: ${site.contact.phoneDisplay}.`;
 }
 
-function pageLine(slugs: Set<string>, title: string) {
-  const pages = contentPages.filter((page) => slugs.has(page.slug));
-  if (!pages.length) return "";
-  return `\n## ${title}\n${pages.map((page) => `- [${page.navLabel}](${base}${page.route}): ${page.metaDescription}`).join("\n")}\n`;
+export function pageType(page: ContentPage) {
+  switch (pageKind(page.slug)) {
+    case "condition":
+      return "Condition guide";
+    case "treatment":
+      return "Treatment guide";
+    case "article":
+      return "Patient guide article";
+    case "collection":
+      return "Collection page";
+    case "contact":
+      return "Contact and booking page";
+    case "profile":
+      return "Team profile page";
+    case "legal":
+      return "Policy page";
+    case "home":
+      return "Home page";
+    default:
+      return "Page";
+  }
+}
+
+export function withoutUnconfirmedTrustClaims(markdown: string) {
+  const unconfirmed = site.trustBadges
+    .filter((badge) => !badge.confirmed)
+    .map((badge) => badge.label);
+  return markdown
+    .split("\n")
+    .filter((line) => {
+      const plain = line.replace(/[*_`]/g, "").trim();
+      return !unconfirmed.some((label) => plain === label || plain === `- ${label}`);
+    })
+    .join("\n");
+}
+
+function cleanMarkdown(markdown: string) {
+  return withoutUnconfirmedTrustClaims(markdown)
+    .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/[ \t]+\n/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
+}
+
+function editorialLines(page: ContentPage) {
+  return [
+    page.datePublished ? `Published: ${page.datePublished}` : "",
+    page.dateModified ? `Updated: ${page.dateModified}` : "",
+    page.lastReviewed ? `Last reviewed: ${page.lastReviewed}` : "",
+    page.medicallyReviewed
+      ? `Medically reviewed by: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.professionalTitle}`
+      : "",
+  ]
+    .filter(Boolean)
+    .join("\n");
 }
 
 export function buildLlmsTxt() {
-  const hubs = new Set(["spine-and-joint-care", "sports-physiotherapy", "treatments", "team", "patient-guide", "visit"]);
-  return `${site.agencyCredit.beforeLink}${site.agencyCredit.name}
+  const mainPages = new Set([
+    "index",
+    "spine-and-joint-care",
+    "sports-physiotherapy",
+    "treatments",
+    "patient-guide",
+    "team",
+    "visit",
+  ]);
+  return `# ${site.name}
 
-# ${site.name}
+> ${site.name} provides one-to-one spine, joint and sports physiotherapy in Koramangala, Bengaluru. Care is led by ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.professionalTitle}. This file is a curated map of the clinic's machine-readable pages.
 
-> ${factsParagraph()}
-> Content reviewed by ${site.team.lead.name}, ${site.team.lead.qualification}, Physiotherapist. Registration details are confirmed at launch.
+Base URL: ${base}/
 
-Full content of every page in one file: ${base}/llms-full.txt
-Markdown mirrors are available by adding .md to a page path, for example ${base}/back-pain.md
+The Markdown links below are concise machine-readable mirrors. Canonical HTML pages use the same paths without the .md suffix, except that the home page is ${base}/. Clinical content is educational, is not a diagnosis, and should be interpreted together with the visible medical-review note on each page.
 
-## Key facts
-- Name: ${site.name}
+## Clinic facts
 - Specialty: physiotherapy, musculoskeletal rehabilitation and sports injury rehabilitation
 - Address: ${site.address.full}
 - Phone and WhatsApp: ${site.contact.phoneDisplay}
 - Hours: ${site.hoursDisplay}
-- Consultation fee: shared at the time of booking
-- Directions: ${site.maps.googleBusinessUrl}
+- Lead physiotherapist: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.role}
+- Booking: no referral is needed; consultation fees are shared at the time of booking
+- Medical emergencies: the site directs patients to call 108 or 112 rather than using website content for emergency care
+- Full content file: ${base}/llms-full.txt
 
-## Questions patients ask, and the page that answers each
-- What should I do for lower back pain?: ${base}/back-pain/
-- When is back pain serious?: ${base}/back-pain/
-- What helps neck pain and tech neck?: ${base}/neck-pain/
-- What is sciatica and when should I worry?: ${base}/sciatica/
-- Do most slipped discs need surgery?: ${base}/slipped-disc/
-- How does frozen shoulder recover?: ${base}/frozen-shoulder/
-- Why do my knees hurt on stairs?: ${base}/knee-pain/
-- What happens after an ACL injury?: ${base}/acl-knee-injuries/
-- How do I stop repeat ankle sprains?: ${base}/ankle-sprain/
-- Can physiotherapy help running injuries?: ${base}/running-injuries/
-- What happens in a first physiotherapy visit?: ${base}/visit/
-- How do I book or change an appointment?: ${base}/appointments-cancellations/
+## Start here
+${pageLines(mainPages)}
 
-## Which physiotherapist for pain or injury
-A physiotherapist assesses movement, strength, joints and nerves, then treats pain and injury with manual therapy, exercise and rehabilitation planning. See a physiotherapist directly for back, neck, joint, muscle, tendon, sports and post-surgery problems when there are no emergency warning signs.
+## Spine and joint conditions
+${pageLines(spineSlugs)}
 
-## Words patients use
-- physiotherapist: physio, physical therapist
-- slipped disc: disc bulge, herniated disc, sciatica
-- runner's knee: knee pain when running, patellofemoral pain
-- frozen shoulder: stiff shoulder, adhesive capsulitis
-- dry needling: trigger point needling
+## Sports injury conditions
+${pageLines(sportsSlugs)}
 
-${pageLine(hubs, "Main pages")}${pageLine(spineSlugs, "Spine and joint conditions")}${pageLine(sportsSlugs, "Sports injury conditions")}${pageLine(treatmentSlugs, "Treatments")}${pageLine(articleSlugs, "Patient guide articles")}${pageLine(legalSlugs, "Policies")}
-## Contact
-- [Visit and book](${base}/visit/)
-- WhatsApp: ${base}/visit/
-- Google Business Profile: ${site.maps.googleBusinessUrl}
+## Treatments
+${pageLines(treatmentSlugs)}
+
+## Patient guide articles
+${pageLines(articleSlugs)}
+- [Patient guide RSS feed](${base}/patient-guide/feed.xml): machine-readable feed for new and updated patient-guide articles.
+
+## Policies and patient information
+${pageLines(legalSlugs)}
+
+## Questions patients ask
+- [What should I do for lower back pain?](${base}/back-pain.md): causes, red flags, self-care and physiotherapy treatment.
+- [What helps neck pain and tech neck?](${base}/neck-pain.md): symptom patterns, serious signs and recovery options.
+- [What is sciatica and when should I worry?](${base}/sciatica.md): nerve pain explanation, red flags and treatment.
+- [Do most slipped discs need surgery?](${base}/slipped-disc.md): disc terminology, recovery and when surgery is considered.
+- [How does frozen shoulder recover?](${base}/frozen-shoulder.md): stages, expected progress and physiotherapy.
+- [Why do my knees hurt on stairs?](${base}/knee-pain.md): common causes, assessment and treatment.
+- [What happens after an ACL injury?](${base}/acl-knee-injuries.md): injury assessment, rehabilitation and return-to-sport context.
+- [How do I stop repeat ankle sprains?](${base}/ankle-sprain.md): rehabilitation, balance work and prevention.
+- [Can physiotherapy help running injuries?](${base}/running-injuries.md): load management, strength and return to running.
+- [What happens in a first physiotherapy visit?](${base}/visit.md): appointment flow, location, hours and contact options.
+- [How do I book or change an appointment?](${base}/appointments-cancellations.md): booking, cancellation and rescheduling policy.
+
+## Contact and directions
+- [Visit and book](${base}/visit.md): contact details, hours and appointment information.
+- [Google Business Profile](${site.maps.googleBusinessUrl}): directions and map listing.
+- [Instagram](${site.social.instagramUrl}): the clinic's public Instagram profile.
 `;
 }
 
 export function buildLlmsFullTxt() {
-  const blocks = contentPages
-    .filter((page) => page.slug !== "404")
-    .map((page) => {
-      const type = treatmentSlugs.has(page.slug)
-        ? "Treatment"
-        : spineSlugs.has(page.slug) || sportsSlugs.has(page.slug)
-          ? "Condition"
-          : articleSlugs.has(page.slug)
-            ? "Guide"
-            : legalSlugs.has(page.slug)
-              ? "Policy"
-              : "Page";
-      return `${"=".repeat(72)}\nPAGE TYPE: ${type}: ${page.navLabel}\nURL: ${base}${page.route}\nLast reviewed: 27 Nov 2026\n\n${clean(page.rawMarkdown)}\n`;
-    });
-  return `${factsParagraph()}\nConsultation fee: shared at the time of booking.\n\n${blocks.join("\n")}\nReviewed by ${site.team.lead.name}, ${site.team.lead.qualification}, Physiotherapist. Registration details are confirmed at launch.\n`;
+  const pages = orderedContentPages();
+  const blocks = pages.map((page) => {
+    const editorial = editorialLines(page);
+    return `${"=".repeat(72)}
+# ${page.h1}
+
+Page type: ${pageType(page)}
+Canonical URL: ${base}${page.route}
+Markdown mirror: ${markdownMirror(page)}
+Description: ${page.metaDescription}
+${editorial ? `${editorial}\n` : ""}Visible FAQ count: ${page.faqs.length}
+
+${cleanMarkdown(page.markdown)}
+`;
+  });
+
+  return `# ${site.name} — complete content export
+
+> ${factsParagraph()}
+
+Base URL: ${base}/
+
+This file combines the indexable public pages on ${site.domain}. Markdown mirrors for individual pages are available by replacing a trailing slash with .md, for example ${base}/back-pain.md. The content is educational and does not replace assessment, diagnosis or emergency care. Medical emergency guidance on the site directs patients to call 108 or 112.
+
+## Page index
+${pages
+  .map(
+    (page) =>
+      `- [${displayLabel(page)}](${markdownMirror(page)}): ${pageType(page)} — ${page.metaDescription}`,
+  )
+  .join("\n")}
+
+${blocks.join("\n")}
+`;
 }

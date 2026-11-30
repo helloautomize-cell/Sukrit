@@ -1,47 +1,92 @@
 import { site } from "@/lib/site";
 
-const bots = [
+const searchBots = [
   "Googlebot",
   "Googlebot-Image",
-  "Google-Extended",
+  "Googlebot-Video",
   "Bingbot",
   "Applebot",
-  "Applebot-Extended",
   "DuckDuckBot",
+  "DuckAssistBot",
   "YandexBot",
-  "GPTBot",
-  "OAI-SearchBot",
-  "ChatGPT-User",
-  "ClaudeBot",
-  "Claude-SearchBot",
-  "Claude-User",
-  "anthropic-ai",
-  "PerplexityBot",
-  "Perplexity-User",
-  "Meta-ExternalAgent",
-  "Amazonbot",
-  "CCBot",
-  "cohere-ai",
-  "MistralAI-User",
-  "YouBot",
-  "DiffBot",
-  "Bytespider",
+  "Baiduspider",
 ];
 
-const indexable = process.env.VERCEL_ENV === "production" || process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
+const aiTrainingBots = [
+  "GPTBot",
+  "ClaudeBot",
+  "anthropic-ai",
+  "CCBot",
+  "cohere-ai",
+  "Meta-ExternalAgent",
+  "Amazonbot",
+  "Bytespider",
+  "DiffBot",
+  "Google-Extended",
+  "Applebot-Extended",
+];
+
+const aiSearchAndFetchBots = [
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  "Claude-SearchBot",
+  "Claude-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "MistralAI-User",
+  "YouBot",
+  "Google-CloudVertexBot",
+  "Gemini-Deep-Research",
+  "GoogleAgent-Mariner",
+  "Meta-ExternalFetcher",
+];
+
+const previewBots = [
+  "facebookexternalhit",
+  "Twitterbot",
+  "LinkedInBot",
+  "Slackbot",
+  "WhatsApp",
+  "TelegramBot",
+  "Discordbot",
+];
+
+const indexable =
+  process.env.VERCEL_ENV === "production" || process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
+
+function botGroup(bot: string) {
+  return ["", `User-agent: ${bot}`, "Allow: /", "Disallow: /api/"];
+}
 
 export function GET() {
   const base = `https://${site.domain}`;
   const lines = [
-    `# Built & Marketed by ${site.agencyCredit.name}`,
+    `# ${site.name} robots policy`,
+    `# Machine-readable AI guide: ${base}/llms.txt`,
+    `# Complete Markdown export: ${base}/llms-full.txt`,
+    "",
     "User-agent: *",
-    ...(indexable ? ["Allow: /", "Disallow: /api/"] : ["Disallow: /"]),
+    ...(indexable
+      ? ["Content-Signal: search=yes, ai-input=yes, ai-train=yes", "Allow: /", "Disallow: /api/"]
+      : ["Disallow: /"]),
   ];
+
   if (indexable) {
-    for (const bot of bots) lines.push("", `User-agent: ${bot}`, "Allow: /", "Disallow: /api/");
+    lines.push("", "# Search and indexing crawlers");
+    for (const bot of searchBots) lines.push(...botGroup(bot));
+    lines.push("", "# AI training crawlers");
+    for (const bot of aiTrainingBots) lines.push(...botGroup(bot));
+    lines.push("", "# AI search, answer and user-triggered fetchers");
+    for (const bot of aiSearchAndFetchBots) lines.push(...botGroup(bot));
+    lines.push("", "# Link-preview fetchers");
+    for (const bot of previewBots) lines.push(...botGroup(bot));
   }
-  lines.push("", `Sitemap: ${base}/sitemap.xml`, `# LLM guide: ${base}/llms.txt`, `# Full content: ${base}/llms-full.txt`, "");
+
+  lines.push("", `Sitemap: ${base}/sitemap.xml`, "");
   return new Response(lines.join("\n"), {
-    headers: { "content-type": "text/plain; charset=utf-8" },
+    headers: {
+      "content-type": "text/plain; charset=utf-8",
+      "cache-control": "public, max-age=3600",
+    },
   });
 }

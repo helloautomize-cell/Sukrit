@@ -3,6 +3,13 @@ import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
 import { z } from "zod";
+import {
+  articleSlugs as articleSlugList,
+  legalSlugs as legalSlugList,
+  spineSlugs as spineSlugList,
+  sportsSlugs as sportsSlugList,
+  treatmentSlugs as treatmentSlugList,
+} from "@/lib/page-groups";
 
 const contentDir = path.join(process.cwd(), "content");
 
@@ -15,6 +22,16 @@ const frontmatterSchema = z.object({
   words_in_preview: z.number().int().positive(),
   source_html: z.string().min(1),
 });
+
+export type ContentImage = {
+  src: string;
+  alt: string;
+};
+
+export type BreadcrumbItem = {
+  label: string;
+  href?: string;
+};
 
 export type ContentPage = {
   slug: string;
@@ -30,6 +47,13 @@ export type ContentPage = {
   html: string;
   plainText: string;
   faqs: { question: string; answer: string }[];
+  breadcrumbs: BreadcrumbItem[];
+  images: ContentImage[];
+  internalLinks: string[];
+  medicallyReviewed: boolean;
+  lastReviewed?: string;
+  datePublished?: string;
+  dateModified?: string;
 };
 
 function stripFirstH1(markdown: string) {
@@ -49,7 +73,6 @@ export function transformMarkdown(markdown: string) {
   return text;
 }
 
-
 function decodeEntities(text: string) {
   return text
     .replace(/&amp;/g, "&")
@@ -61,17 +84,128 @@ function decodeEntities(text: string) {
 }
 
 function stripHtml(html: string) {
-  return decodeEntities(html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim());
+  return decodeEntities(
+    html
+      .replace(/<[^>]+>/g, " ")
+      .replace(/\s+/g, " ")
+      .trim(),
+  );
+}
+
+const previewHtmlCache = new Map<string, string>();
+
+function previewHtmlFor(slug: string) {
+  const cached = previewHtmlCache.get(slug);
+  if (cached !== undefined) return cached;
+  const pagePath = path.join(process.cwd(), "data", "pages", `${slug}.json`);
+  const html = fs.existsSync(pagePath)
+    ? (JSON.parse(fs.readFileSync(pagePath, "utf8")) as { html?: string }).html || ""
+    : "";
+  previewHtmlCache.set(slug, html);
+  return html;
+}
+
+function htmlAttr(tag: string, name: string) {
+  return tag.match(new RegExp(`${name}\\s*=\\s*["']([^"']*)`, "i"))?.[1] || "";
 }
 
 function extractFaqs(slug: string) {
-  const pagePath = path.join(process.cwd(), "data", "pages", `${slug}.json`);
-  if (!fs.existsSync(pagePath)) return [];
-  const html = (JSON.parse(fs.readFileSync(pagePath, "utf8")) as { html?: string }).html || "";
-  const faqSection = html.match(/<section[^>]*id=["']faq["'][\s\S]*?<\/section>/i)?.[0] || html.match(/<div[^>]*class=["'][^"']*ar-faq[^"']*["'][\s\S]*?<\/div>/i)?.[0] || "";
-  return [...faqSection.matchAll(/<details[^>]*>[\s\S]*?<summary[^>]*>([\s\S]*?)<\/summary>[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>[\s\S]*?<\/details>/gi)]
+  const html = previewHtmlFor(slug);
+  const faqSection =
+    html.match(/<section[^>]*id=["']faq["'][\s\S]*?<\/section>/i)?.[0] ||
+    html.match(/<div[^>]*class=["'][^"']*ar-faq[^"']*["'][\s\S]*?<\/div>/i)?.[0] ||
+    "";
+  return [
+    ...faqSection.matchAll(
+      /<details[^>]*>[\s\S]*?<summary[^>]*>([\s\S]*?)<\/summary>[\s\S]*?<p[^>]*>([\s\S]*?)<\/p>[\s\S]*?<\/details>/gi,
+    ),
+  ]
     .map((match) => ({ question: stripHtml(match[1]), answer: stripHtml(match[2]) }))
     .filter((faq) => faq.question.length > 3 && faq.answer.length > 10);
+}
+
+function extractImages(slug: string): ContentImage[] {
+  const seen = new Set<string>();
+  return [...previewHtmlFor(slug).matchAll(/<img\b[^>]*>/gi)]
+    .map((match) => ({
+      src: htmlAttr(match[0], "src"),
+      alt: decodeEntities(htmlAttr(match[0], "alt")).replace(/\s+/g, " ").trim(),
+    }))
+    .filter((image) => {
+      if (!image.src.startsWith("/images/") || seen.has(image.src)) return false;
+      seen.add(image.src);
+      return true;
+    });
+}
+
+function extractInternalLinks(slug: string) {
+  const seen = new Set<string>();
+  return [...previewHtmlFor(slug).matchAll(/<a\b[^>]*>/gi)]
+    .map((match) => htmlAttr(match[0], "href"))
+    .filter((href) => href.startsWith("/") && !href.startsWith("//") && !href.startsWith("/api/"))
+    .map((href) => href.split(/[?#]/, 1)[0])
+    .filter((href) => {
+      if (!href || href === "/" || seen.has(href)) return false;
+      seen.add(href);
+      return true;
+    });
+}
+
+const months: Record<string, string> = {
+  jan: "01",
+  feb: "02",
+  mar: "03",
+  apr: "04",
+  may: "05",
+  jun: "06",
+  jul: "07",
+  aug: "08",
+  sep: "09",
+  oct: "10",
+  nov: "11",
+  dec: "12",
+};
+
+function isoDate(text: string | undefined) {
+  const match = text?.match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
+  if (!match) return undefined;
+  const month = months[match[2].slice(0, 3).toLowerCase()];
+  return month ? `${match[3]}-${month}-${match[1].padStart(2, "0")}` : undefined;
+}
+
+function extractEditorialDates(slug: string) {
+  const text = stripHtml(previewHtmlFor(slug));
+  const published = text.match(/Published\s+(\d{1,2}\s+[A-Za-z]{3}\s+\d{4})/i)?.[1];
+  const updated = text.match(/Updated\s+(\d{1,2}\s+[A-Za-z]{3}\s+\d{4})/i)?.[1];
+  const reviewed = text.match(/Last reviewed\s+(\d{1,2}\s+[A-Za-z]{3}\s+\d{4})/i)?.[1];
+  return {
+    datePublished: isoDate(published),
+    dateModified: isoDate(updated),
+    lastReviewed: isoDate(reviewed),
+    medicallyReviewed: /Medically reviewed by\s+Sukrit Debnath/i.test(text),
+  };
+}
+
+function breadcrumbHref(href: string) {
+  const clean = href.trim();
+  if (clean === "index.html" || clean === "./index.html") return "/";
+  if (/^[a-z0-9-]+\.html$/i.test(clean)) return `/${clean.replace(/\.html$/i, "")}/`;
+  if (clean.startsWith("/")) return clean;
+  return undefined;
+}
+
+function extractBreadcrumbs(markdown: string): BreadcrumbItem[] {
+  const firstLine = markdown.trimStart().split("\n", 1)[0]?.trim() || "";
+  if (!firstLine.includes("/")) return [];
+  return firstLine
+    .split("/")
+    .map((part) => part.trim())
+    .filter(Boolean)
+    .map((part) => {
+      const linked = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+      if (!linked) return { label: part };
+      return { label: linked[1], href: breadcrumbHref(linked[2]) };
+    });
 }
 
 function htmlToText(html: string) {
@@ -111,6 +245,10 @@ function loadOne(file: string): ContentPage {
     html,
     plainText: htmlToText(html),
     faqs: extractFaqs(slug),
+    breadcrumbs: extractBreadcrumbs(parsed.content),
+    images: extractImages(slug),
+    internalLinks: extractInternalLinks(slug),
+    ...extractEditorialDates(slug),
   };
 }
 
@@ -131,58 +269,8 @@ export function wordCount(text: string) {
   return (text.match(/[\w'’]+/g) || []).length;
 }
 
-export const legalSlugs = new Set([
-  "privacy-policy",
-  "terms-of-use",
-  "medical-disclaimer",
-  "editorial-policy",
-  "patient-rights",
-  "appointments-cancellations",
-  "accessibility",
-]);
-
-export const spineSlugs = new Set([
-  "back-pain",
-  "neck-pain",
-  "sciatica",
-  "slipped-disc",
-  "frozen-shoulder",
-  "knee-pain",
-  "repetitive-strain-injury",
-]);
-
-export const sportsSlugs = new Set([
-  "acl-knee-injuries",
-  "shoulder-injuries",
-  "ankle-sprain",
-  "running-injuries",
-  "gym-injuries",
-]);
-
-export const treatmentSlugs = new Set([
-  "manual-therapy",
-  "exercise-therapy",
-  "dry-needling",
-  "shockwave-therapy",
-  "cold-laser-therapy",
-  "strength-and-conditioning",
-  "post-surgery-rehab",
-  "custom-insoles",
-  "home-physiotherapy",
-]);
-
-export const articleSlugs = new Set([
-  "identifying-and-treating-pain-from-nerve-tension",
-  "myth-physical-therapy-is-only-for-injuries-and-accidents",
-  "therapy-found-effective-for-carpal-tunnel-syndrome",
-]);
-
-export function breadcrumbItemsFor(slug: string, label: string) {
-  if (spineSlugs.has(slug)) return [{ label: "Spine & Joint Care", href: "/spine-and-joint-care/" }, { label }];
-  if (sportsSlugs.has(slug)) return [{ label: "Sports Physio", href: "/sports-physiotherapy/" }, { label }];
-  if (treatmentSlugs.has(slug)) return [{ label: "Treatments", href: "/treatments/" }, { label }];
-  if (articleSlugs.has(slug)) return [{ label: "Patient guide", href: "/patient-guide/" }, { label }];
-  if (legalSlugs.has(slug)) return [{ label: "Legal" }, { label }];
-  if (slug === "index") return [];
-  return [{ label }];
-}
+export const legalSlugs = new Set<string>(legalSlugList);
+export const spineSlugs = new Set<string>(spineSlugList);
+export const sportsSlugs = new Set<string>(sportsSlugList);
+export const treatmentSlugs = new Set<string>(treatmentSlugList);
+export const articleSlugs = new Set<string>(articleSlugList);

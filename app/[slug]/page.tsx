@@ -12,7 +12,11 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const { slug } = await params;
   const page = getContentPage(slug);
   if (!page) return {};
@@ -21,9 +25,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: page.metaDescription,
     alternates: {
       canonical: `https://${site.domain}${page.route}`,
+      languages: {
+        "en-IN": `https://${site.domain}${page.route}`,
+        "x-default": `https://${site.domain}${page.route}`,
+      },
       types: {
         "text/markdown": `https://${site.domain}/${page.slug}.md`,
-        ...(page.slug === "patient-guide" ? { "application/rss+xml": `https://${site.domain}/patient-guide/feed.xml` } : {}),
+        ...(page.slug === "patient-guide"
+          ? { "application/rss+xml": `https://${site.domain}/patient-guide/feed.xml` }
+          : {}),
       },
     },
   };
