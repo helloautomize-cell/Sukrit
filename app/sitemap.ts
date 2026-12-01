@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 import type { MetadataRoute } from "next";
+import { answers } from "@/lib/answers";
 import { contentPages, type ContentPage } from "@/lib/content";
 import { contentPageOrder, pageKind } from "@/lib/page-groups";
 import { absoluteUrl } from "@/lib/seo/url";
@@ -71,11 +72,27 @@ function orderedSitemapPages() {
     );
 }
 
+function answerEntries(): MetadataRoute.Sitemap {
+  const latest = answers.reduce((max, answer) => (answer.date > max ? answer.date : max), fallbackDate);
+  return [
+    { url: absoluteUrl("/answers/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
+    ...answers.map((answer) => ({
+      url: absoluteUrl(`/answers/${answer.slug}/`),
+      lastModified: answer.date,
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+    })),
+  ];
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return orderedSitemapPages().map((page) => ({
-    url: absoluteUrl(page.route),
-    lastModified: lastModifiedFor(page),
-    ...crawlHints(page),
-    images: imagesFor(page),
-  }));
+  return [
+    ...orderedSitemapPages().map((page) => ({
+      url: absoluteUrl(page.route),
+      lastModified: lastModifiedFor(page),
+      ...crawlHints(page),
+      images: imagesFor(page),
+    })),
+    ...answerEntries(),
+  ];
 }

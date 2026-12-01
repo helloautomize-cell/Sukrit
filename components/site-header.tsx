@@ -100,6 +100,14 @@ export function UtilityBar() {
         <span>
           Mon to Sat <b>8 am to 8 pm</b> · Sunday closed
         </span>
+        <Link
+          prefetch={false}
+          href="/answers/"
+          className="utility-answers"
+          style={{ textDecoration: "underline", textUnderlineOffset: "3px", textDecorationColor: "rgba(255, 255, 255, 0.45)" }}
+        >
+          <b>Answers to common questions</b>
+        </Link>
         <span className="sp" />
         <span>
           Call <a href={telHref}><b>{site.contact.phoneDisplay}</b></a>
@@ -384,6 +392,9 @@ function MobileItems({ close }: { close: () => void }) {
           {link.label === "Guide" ? "Patient guide" : link.label}
         </Link>
       ))}
+      <Link prefetch={false} className="mm-l" href="/answers/" onClick={close}>
+        Answers to common questions
+      </Link>
     </nav>
   );
 }

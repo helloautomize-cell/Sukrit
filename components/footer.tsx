@@ -22,6 +22,7 @@ const patientLinks = [
   ["Book a visit", "/visit/"],
   ["Home physiotherapy", "/home-physiotherapy/"],
   ["Patient guide", "/patient-guide/"],
+  ["Patient answers", "/answers/"],
   ["Treatments", "/treatments/"],
   ["Cookie settings", "#cookie-settings"],
 ] as const;
