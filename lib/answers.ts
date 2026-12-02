@@ -66,13 +66,20 @@ export function answerQuick(slug: string) {
 }
 
 export function answerFaqs(slug: string) {
-  return [...readHtml(slug).matchAll(/<details[^>]*><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map(
-    (match) => ({ question: decode(match[1]), answer: decode(match[2]) }),
-  );
+  return [
+    ...readHtml(slug).matchAll(
+      /<details[^>]*><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g,
+    ),
+  ].map((match) => ({ question: decode(match[1]), answer: decode(match[2]) }));
 }
 
 function esc(text: string) {
-  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+  return text
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#x27;");
 }
 
 function cardIcon(slug: string) {
@@ -93,7 +100,10 @@ const topics: [string, string][] = [
 function listingBody() {
   const ordered = [...answers].sort((a, b) => b.date.localeCompare(a.date));
   const chips = [["all", "All topics"], ...topics]
-    .map(([tag, label]) => `<button type="button" data-f="${tag}" aria-pressed=${tag === "all" ? "true" : "false"}>${esc(label)}</button>`)
+    .map(
+      ([tag, label]) =>
+        `<button type="button" data-f="${tag}" aria-pressed=${tag === "all" ? "true" : "false"}>${esc(label)}</button>`,
+    )
     .join("");
   const cards = ordered
     .map((a) => {

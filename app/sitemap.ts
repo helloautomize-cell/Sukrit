@@ -73,9 +73,17 @@ function orderedSitemapPages() {
 }
 
 function answerEntries(): MetadataRoute.Sitemap {
-  const latest = answers.reduce((max, answer) => (answer.date > max ? answer.date : max), fallbackDate);
+  const latest = answers.reduce(
+    (max, answer) => (answer.date > max ? answer.date : max),
+    fallbackDate,
+  );
   return [
-    { url: absoluteUrl("/answers/"), lastModified: latest, changeFrequency: "weekly", priority: 0.9 },
+    {
+      url: absoluteUrl("/answers/"),
+      lastModified: latest,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
     ...answers.map((answer) => ({
       url: absoluteUrl(`/answers/${answer.slug}/`),
       lastModified: answer.date,

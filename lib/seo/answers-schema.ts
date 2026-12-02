@@ -1,5 +1,12 @@
 import { answerFaqs, answerQuick, type AnswerMeta } from "@/lib/answers";
-import { clinicNode, graph, IDS, organizationNode, physiotherapistNode, websiteNode } from "@/lib/seo/schema";
+import {
+  clinicNode,
+  graph,
+  IDS,
+  organizationNode,
+  physiotherapistNode,
+  websiteNode,
+} from "@/lib/seo/schema";
 import { absoluteUrl, pageId } from "@/lib/seo/url";
 
 const language = "en-IN";

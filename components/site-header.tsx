@@ -100,7 +100,12 @@ export function UtilityBar() {
         <span>
           Mon to Sat <b>8 am to 8 pm</b> · Sunday closed
         </span>
-        <Link prefetch={false} href="/answers/" className="utility-answers" style={{ whiteSpace: "nowrap" }}>
+        <Link
+          prefetch={false}
+          href="/answers/"
+          className="utility-answers"
+          style={{ whiteSpace: "nowrap" }}
+        >
           <b>Answers</b>
         </Link>
         <span className="sp" />
