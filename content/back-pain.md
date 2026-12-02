@@ -12,7 +12,7 @@ source_html: data/pages/back-pain.json
 
 [Home](index.html)/[Spine & Joint Care](spine-and-joint-care.html)/Back pain
 
-# Your back hurts.*Let's find out why.*
+# Your back hurts._Let's find out why._
 
 Most back pain is not dangerous. It is still miserable, and it is very treatable. Start by picking the one that sounds most like yours.
 
@@ -58,7 +58,7 @@ Try today: stand up every 30 minutes and walk for 10 minutes after lunch.
 
 Before anything else
 
-## Is it *serious?*
+## Is it _serious?_
 
 Most back pain is not caused by damage, even when it hurts a lot. A few signs mean you should see a doctor first. Tick anything that applies to you right now.
 
@@ -86,7 +86,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 Small changes, every day
 
-## A day with *your back.*
+## A day with _your back._
 
 Back pain rarely comes from one bad moment. It comes from what your back does all day. Drag along the day and see where small changes help.
 
@@ -136,7 +136,7 @@ There is no single best mattress. On your side with a pillow between the knees, 
 
 Tap a card
 
-## Things people *tell you.*
+## Things people _tell you._
 
 Well-meaning advice from family, colleagues and the internet can keep people in pain for longer. Here is what the evidence actually says.
 
@@ -164,7 +164,7 @@ A sore, sensitive back can hurt with normal movement. Some discomfort during exe
 
 At OptraCare
 
-## What happens *when you come in.*
+## What happens _when you come in._
 
 One physiotherapist, one hour, and a plan you understand before you leave. Scroll through the four stages.
 
@@ -204,7 +204,7 @@ Your own routine, a desk setup that suits you, and clear signs that tell you whe
 
 Honest timelines
 
-## How long will *this take?*
+## How long will _this take?_
 
 Everyone is different, so we give ranges, not promises. Choose how long you have had your back pain.
 
@@ -222,11 +222,11 @@ Strong and confident
 
 Week 0481216+
 
-**Usually 4 to 8 sessions**over three to six weeks, with most of the work done at home. 
+**Usually 4 to 8 sessions**over three to six weeks, with most of the work done at home.
 
 Skip the small talk
 
-## Tell us about *your back.*
+## Tell us about _your back._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -256,7 +256,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -264,7 +264,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -274,11 +274,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I use heat or ice?
 
@@ -310,7 +310,7 @@ If climbing stairs or travelling is too painful, we can start with [home physiot
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -328,7 +328,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

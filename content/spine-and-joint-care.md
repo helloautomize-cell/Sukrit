@@ -14,7 +14,7 @@ source_html: data/pages/spine-and-joint-care.json
 
 Advanced Physiotherapy Koramangala
 
-# Spine & Joint *Care.*
+# Spine & Joint _Care._
 
 Back, neck and joint pain, treated at the cause. We find out why it hurts, ease it with hands-on care, then build the strength that keeps it away.
 
@@ -37,7 +37,7 @@ Posture assessment, example readings
 
 Where does it hurt?
 
-## Your spine, *region by region.*
+## Your spine, _region by region._
 
 Scroll to move down the spine, or tap a region.
 
@@ -105,7 +105,7 @@ Neck**01**/ 04
 
 Conditions we treat
 
-## Seven common problems. *One careful plan.*
+## Seven common problems. _One careful plan._
 
 ![A physiotherapist stretches a patient's hip and lower back](img/b1-07.webp)
 
@@ -113,7 +113,7 @@ Conditions we treat
 
 “It catches when I bend.”
 
-*SpasmStiffnessPain after lifting*
+_SpasmStiffnessPain after lifting_
 
 [Read about back pain](back-pain.html)
 
@@ -123,7 +123,7 @@ Conditions we treat
 
 “Stiff by the end of the day.”
 
-*Desk neckHeadachesSpondylosis*
+_Desk neckHeadachesSpondylosis_
 
 [Read about neck pain](#)
 
@@ -133,7 +133,7 @@ Conditions we treat
 
 “A burning line down my leg.”
 
-*Leg painTinglingNumbness*
+_Leg painTinglingNumbness_
 
 [Read about sciatica](#)
 
@@ -143,7 +143,7 @@ Conditions we treat
 
 “Told I have a disc bulge.”
 
-*MRI reportsCore strengthAvoiding surgery*
+_MRI reportsCore strengthAvoiding surgery_
 
 [Read about slipped disc](#)
 
@@ -153,7 +153,7 @@ Conditions we treat
 
 “I can't reach the top shelf.”
 
-*Night painStiffnessDiabetes*
+_Night painStiffnessDiabetes_
 
 [Read about frozen shoulder](#)
 
@@ -163,7 +163,7 @@ Conditions we treat
 
 “Stairs are the worst part.”
 
-*OsteoarthritisStairsAfter replacement*
+_OsteoarthritisStairsAfter replacement_
 
 [Read about knee pain](#)
 
@@ -173,7 +173,7 @@ Conditions we treat
 
 “My wrist aches after typing.”
 
-*WristElbowCarpal tunnel*
+_WristElbowCarpal tunnel_
 
 [Read about RSI](#)
 
@@ -181,7 +181,7 @@ Drag or hover to pause
 
 The desk body
 
-## Small habits. *Big loads.*
+## Small habits. _Big loads._
 
 Try it: tilt your head
 
@@ -223,23 +223,23 @@ General tips only. Stop if anything causes sharp pain.
 
 How we treat it
 
-## Hands-on first. *Strength for good.*
+## Hands-on first. _Strength for good._
 
 Most plans mix two or three of these. Hover or tap to open each one.
 
-![](img/b2-07.webp)Manual therapy01**Manual therapy**Joint mobilisation and soft tissue work to ease pain and free stiff joints.*NeckBackShoulder*
+![](img/b2-07.webp)Manual therapy01**Manual therapy**Joint mobilisation and soft tissue work to ease pain and free stiff joints._NeckBackShoulder_
 
-![](img/b1-12.webp)Exercise therapy02**Exercise therapy**A guided plan of mobility and strength work, progressed every week.*DiscPostureKnee*
+![](img/b1-12.webp)Exercise therapy02**Exercise therapy**A guided plan of mobility and strength work, progressed every week._DiscPostureKnee_
 
-![](img/b1-04.webp)Dry needling03**Dry needling**Fine needles to release tight, painful muscle knots.*KnotsNeckUpper back*
+![](img/b1-04.webp)Dry needling03**Dry needling**Fine needles to release tight, painful muscle knots._KnotsNeckUpper back_
 
-![](img/b1-02.webp)Cold laser04**Cold laser therapy**Low-level laser to help calm pain and inflammation.*Flare-upsTendons*
+![](img/b1-02.webp)Cold laser04**Cold laser therapy**Low-level laser to help calm pain and inflammation._Flare-upsTendons_
 
-![](img/b1-15.webp)Shockwave05**Shockwave therapy**Pressure waves for long-standing tendon and heel pain.*TendonsHeelElbow*
+![](img/b1-15.webp)Shockwave05**Shockwave therapy**Pressure waves for long-standing tendon and heel pain._TendonsHeelElbow_
 
 Our approach
 
-## From flare-up *to fully strong.*
+## From flare-up _to fully strong._
 
 ![Cold laser on a patient's neck to calm pain](img/b1-02.webp) ![A physiotherapist moves a patient's stiff shoulder](img/b2-07.webp) ![A patient builds core strength with suspension straps](img/b1-16.webp) ![The rehab gym with turf and exercise equipment](img/b1-09.webp)
 
@@ -265,7 +265,7 @@ These signs need a medical check before physiotherapy. In an emergency call **10
 
 The complete guide
 
-## Back, neck and joint pain, *explained simply.*
+## Back, neck and joint pain, _explained simply._
 
 What usually causes it, what to expect from treatment, and what you can start doing today. Written by our physios for people in Bangalore who sit, commute and work long days.
 
@@ -330,7 +330,7 @@ Pain that has been around for many months may take longer, and that is normal. W
 People often ask which option is best. For most back, neck and joint pain, they are not competing choices but steps in a sequence.
 
 |                    | Physiotherapy                                    | Painkillers                              | Scans (MRI, X-ray)                                          |
-|--------------------|--------------------------------------------------|------------------------------------------|-------------------------------------------------------------|
+| ------------------ | ------------------------------------------------ | ---------------------------------------- | ----------------------------------------------------------- |
 | What it does       | Finds the cause and builds strength and movement | Dulls the pain for a few hours           | Shows the structure inside                                  |
 | When it helps most | First choice for most back, neck and joint pain  | Short-term, to help you keep moving      | When red flags are present, or surgery is being considered  |
 | Limits             | Needs your effort between sessions               | Does not change what is driving the pain | Findings like disc bulges are common in people with no pain |
@@ -373,7 +373,7 @@ If pain is stopping you from working, sleeping or doing what you enjoy, book an 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -383,11 +383,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need an MRI before I come?
 
@@ -415,7 +415,7 @@ Usually yes. We help you adjust your desk, your breaks and your routine so work 
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -433,7 +433,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

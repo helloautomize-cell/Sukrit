@@ -38,7 +38,7 @@ Myths
 
 Articles
 
-## Read, then *understand.*
+## Read, then _understand._
 
 In-depth guides written in plain language and reviewed by our physiotherapists. Each one ends with a simple self-check so you know whether it is time to get help, and what to ask when you do.
 
@@ -76,7 +76,7 @@ Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides
 
-## Find your *condition.*
+## Find your _condition._
 
 Each guide explains what is going on, the warning signs, what helps and how long recovery usually takes. Tap the one closest to your problem, tick the warning signs, and send us your details in three taps if you want a physio to look at it properly.
 
@@ -134,7 +134,7 @@ Timelines by surgery and what to bring to your first visit.
 
 Your first visit
 
-## What happens when *you come in.*
+## What happens when _you come in._
 
 Your first appointment is about understanding the problem properly. No rushing, no machines-only sessions, and a clear plan before you leave. Most people know what is wrong and what to do next by the end of the hour.
 
@@ -180,7 +180,7 @@ Plan for about 45 to 60 minutes for the first visit and 30 to 45 minutes for fol
 
 Plain-language glossary
 
-## Words you might *hear from us.*
+## Words you might _hear from us._
 
 Medical words can make simple things sound scary. Here is what they actually mean.
 
@@ -234,7 +234,7 @@ The final stage of rehab, cleared by strength and movement tests rather than by 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -244,7 +244,7 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 Do I need a referral to book?
 
@@ -288,7 +288,7 @@ Where are you?
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -306,7 +306,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

@@ -22,7 +22,9 @@ const utmSchema = z.object({
   page: optionalText,
 });
 
-const consentSchema = z.string().refine((value) => value === "on" || value === "true", "Consent is required");
+const consentSchema = z
+  .string()
+  .refine((value) => value === "on" || value === "true", "Consent is required");
 
 export const callbackLeadSchema = z
   .object({
@@ -81,35 +83,39 @@ function sourceLine(data: { utmSource?: string; utmMedium?: string; utmCampaign?
 }
 
 export function callbackMessage(data: CallbackLead) {
-  return [
-    "Hello OptraCare, please call me back.",
-    site.features.offer ? "I would like the 25% first-session offer." : "",
-    `Name: ${data.name}`,
-    `Mobile: +91 ${data.phone}`,
-    `Concern: ${data.concern}`,
-    `Best time: ${data.time}`,
-    data.page ? `Page: ${data.page}` : "",
-  ]
-    .filter(Boolean)
-    .join("\n") + `${sourceLine(data)}\nSent from ${site.domain}`;
+  return (
+    [
+      "Hello OptraCare, please call me back.",
+      site.features.offer ? "I would like the 25% first-session offer." : "",
+      `Name: ${data.name}`,
+      `Mobile: +91 ${data.phone}`,
+      `Concern: ${data.concern}`,
+      `Best time: ${data.time}`,
+      data.page ? `Page: ${data.page}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n") + `${sourceLine(data)}\nSent from ${site.domain}`
+  );
 }
 
 export function appointmentMessage(data: AppointmentLead) {
   const age = `${data.age} ${data.ageUnit}`;
-  return [
-    "Hello OptraCare, I would like to book an appointment.",
-    `Name: ${data.name}`,
-    `Mobile: +91 ${data.phone}`,
-    `Age: ${age}`,
-    data.age < 18 ? `Guardian: ${data.guardian}` : "",
-    `Reason: ${data.reason}`,
-    `Preferred date: ${data.date}`,
-    `Time of day: ${data.timeOfDay}`,
-    data.city ? `City: ${data.city}` : "",
-    data.page ? `Page: ${data.page}` : "",
-  ]
-    .filter(Boolean)
-    .join("\n") + `${sourceLine(data)}\nSent from ${site.domain}`;
+  return (
+    [
+      "Hello OptraCare, I would like to book an appointment.",
+      `Name: ${data.name}`,
+      `Mobile: +91 ${data.phone}`,
+      `Age: ${age}`,
+      data.age < 18 ? `Guardian: ${data.guardian}` : "",
+      `Reason: ${data.reason}`,
+      `Preferred date: ${data.date}`,
+      `Time of day: ${data.timeOfDay}`,
+      data.city ? `City: ${data.city}` : "",
+      data.page ? `Page: ${data.page}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n") + `${sourceLine(data)}\nSent from ${site.domain}`
+  );
 }
 
 export function waUrl(message: string) {
@@ -117,7 +123,9 @@ export function waUrl(message: string) {
 }
 
 function formObject(formData: FormData) {
-  return Object.fromEntries([...formData.entries()].map(([key, value]) => [key, typeof value === "string" ? value : ""]));
+  return Object.fromEntries(
+    [...formData.entries()].map(([key, value]) => [key, typeof value === "string" ? value : ""]),
+  );
 }
 
 export function parseCallbackForm(formData: FormData) {

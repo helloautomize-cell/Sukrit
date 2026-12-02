@@ -33,7 +33,13 @@ export type ImageSlot = {
   status: "final" | "placeholder";
 };
 
-function slot(code: string, cropName: string, slotName: string, placeholder: string, alt: string): ImageSlot {
+function slot(
+  code: string,
+  cropName: string,
+  slotName: string,
+  placeholder: string,
+  alt: string,
+): ImageSlot {
   const crop = aiCrop(code, cropName);
   return {
     slot: slotName,
@@ -47,7 +53,13 @@ function slot(code: string, cropName: string, slotName: string, placeholder: str
   };
 }
 
-function webpSlot(code: string, cropName: string, slotName: string, placeholder: string, alt: string): ImageSlot {
+function webpSlot(
+  code: string,
+  cropName: string,
+  slotName: string,
+  placeholder: string,
+  alt: string,
+): ImageSlot {
   const image = slot(code, cropName, slotName, placeholder, alt);
   return {
     ...image,
@@ -63,18 +75,72 @@ function picker(code: string, slotName: string, placeholder: string, alt: string
 }
 
 export const imageSlots = {
-  homeHeroDesktop: slot("h-01", "hero-desktop", "home-hero-desktop", "/images/hero-a.webp", "Sukrit Debnath standing in the OptraCare treatment room"),
-  homeHeroMobile: slot("h-02", "hero-mobile", "home-hero-mobile", "/images/hero-a-m.webp", "Sukrit Debnath standing in the OptraCare treatment room"),
-  homeFounderPortrait: slot("h-03", "square", "home-founder-portrait", "/images/b1-13.webp", "Sukrit Debnath seated in the OptraCare clinic"),
-  reviewerHeadshot: slot("h-04", "square", "reviewer-headshot", "/images/sukrit-p.webp", "Sukrit Debnath, MPT, physiotherapist"),
-  gateSpine: slot("h-05", "4x3", "gate-spine", "/images/gate-spine.webp", "A physiotherapist assessing a seated patient’s neck and upper back"),
-  gateSports: slot("h-06", "3x2", "gate-sports", "/images/gate-sports.webp", "A physiotherapist coaching a patient through a sports balance drill"),
-  callbackPhoto: slot("h-07", "3x4", "callback-photo", "/images/sukrit-1.webp", "Sukrit Debnath writing notes at a clinic desk"),
+  homeHeroDesktop: slot(
+    "h-01",
+    "hero-desktop",
+    "home-hero-desktop",
+    "/images/hero-a.webp",
+    "Sukrit Debnath standing in the OptraCare treatment room",
+  ),
+  homeHeroMobile: slot(
+    "h-02",
+    "hero-mobile",
+    "home-hero-mobile",
+    "/images/hero-a-m.webp",
+    "Sukrit Debnath standing in the OptraCare treatment room",
+  ),
+  homeFounderPortrait: slot(
+    "h-03",
+    "square",
+    "home-founder-portrait",
+    "/images/b1-13.webp",
+    "Sukrit Debnath seated in the OptraCare clinic",
+  ),
+  reviewerHeadshot: slot(
+    "h-04",
+    "square",
+    "reviewer-headshot",
+    "/images/sukrit-p.webp",
+    "Sukrit Debnath, MPT, physiotherapist",
+  ),
+  gateSpine: slot(
+    "h-05",
+    "4x3",
+    "gate-spine",
+    "/images/gate-spine.webp",
+    "A physiotherapist assessing a seated patient’s neck and upper back",
+  ),
+  gateSports: slot(
+    "h-06",
+    "3x2",
+    "gate-sports",
+    "/images/gate-sports.webp",
+    "A physiotherapist coaching a patient through a sports balance drill",
+  ),
+  callbackPhoto: slot(
+    "h-07",
+    "3x4",
+    "callback-photo",
+    "/images/sukrit-1.webp",
+    "Sukrit Debnath writing notes at a clinic desk",
+  ),
 } satisfies Record<string, ImageSlot>;
 
 export const firstVisitDialImages = [
-  slot("h-08a", "round", "first-visit-listen", "/images/b1-05.webp", "Sukrit Debnath listening to a patient during a consultation"),
-  slot("h-08b", "round", "first-visit-assess", "/images/b1-10.webp", "Sukrit Debnath assessing a patient’s movement"),
+  slot(
+    "h-08a",
+    "round",
+    "first-visit-listen",
+    "/images/b1-05.webp",
+    "Sukrit Debnath listening to a patient during a consultation",
+  ),
+  slot(
+    "h-08b",
+    "round",
+    "first-visit-assess",
+    "/images/b1-10.webp",
+    "Sukrit Debnath assessing a patient’s movement",
+  ),
   {
     slot: "first-visit-treat",
     placeholder: "/images/b2-09.webp",
@@ -85,7 +151,13 @@ export const firstVisitDialImages = [
     alt: "A physiotherapist treating a patient",
     status: "placeholder",
   } satisfies ImageSlot,
-  slot("h-08d", "round", "first-visit-plan", "/images/b2-06.webp", "Sukrit Debnath showing a treatment plan to a patient"),
+  slot(
+    "h-08d",
+    "round",
+    "first-visit-plan",
+    "/images/b2-06.webp",
+    "Sukrit Debnath showing a treatment plan to a patient",
+  ),
 ] satisfies ImageSlot[];
 
 const backPainAlts = [
@@ -199,7 +271,12 @@ export const conditionHeroImages: Record<string, ConditionImage[]> = {
       [1, 2, 3, 4].map((n) => {
         const code = `${prefix}-${n}`;
         if (aiManifest[code]) {
-          return picker(code, `${key}-${n}`, `/images/${code}.webp`, conditionAlts[key][n - 1]) as ConditionImage;
+          return picker(
+            code,
+            `${key}-${n}`,
+            `/images/${code}.webp`,
+            conditionAlts[key][n - 1],
+          ) as ConditionImage;
         }
         return {
           slot: `${key}-${n}`,
@@ -218,24 +295,132 @@ export const conditionHeroImages: Record<string, ConditionImage[]> = {
 };
 
 export const sukritSceneImages = {
-  team: slot("sk-02", "4x5", "team-founder-portrait", "/images/b1-13.webp", "Sukrit Debnath seated in the OptraCare clinic"),
-  visitReception: slot("sk-04", "wide", "visit-reception", "/images/b2-05.webp", "Sukrit Debnath at the OptraCare reception counter"),
-  backPain: slot("sk-06", "4x5", "back-pain-plan", "/images/b1-05.webp", "A physiotherapist treating a patient’s lower back on a treatment table"),
-  neckPain: slot("sk-07", "4x5", "neck-pain-plan", "/images/b1-04.webp", "A physiotherapist assessing a seated patient’s neck"),
-  sciatica: slot("sk-08", "4x5", "sciatica-plan", "/images/b1-05.webp", "A physiotherapist performing a straight leg raise test"),
-  frozenShoulder: slot("sk-09", "4x5", "frozen-shoulder-plan", "/images/b1-05.webp", "A physiotherapist guiding a patient’s arm lift"),
-  kneePain: slot("sk-10", "4x5", "knee-pain-plan", "/images/b1-10.webp", "A physiotherapist coaching a seated knee exercise"),
-  acl: slot("sk-12", "4x5", "acl-plan", "/images/b1-10.webp", "A physiotherapist coaching a single-leg squat"),
-  returnToSport: slot("sk-13", "wide", "return-to-sport", "/images/b1-09.webp", "A patient performing lateral hops during return-to-sport training"),
-  running: slot("sk-14", "4x5", "running-plan", "/images/b1-10.webp", "A physiotherapist reviewing treadmill running with a patient"),
-  gym: slot("sk-15", "4x5", "gym-plan", "/images/b2-07.webp", "A physiotherapist coaching a goblet squat in the rehab gym"),
-  shoulderInjuries: slot("sk-16", "4x5", "shoulder-injuries-plan", "/images/b1-05.webp", "A physiotherapist guiding a cricket player’s shoulder movement"),
-  ankle: slot("sk-17", "4x5", "ankle-plan", "/images/b1-10.webp", "A physiotherapist applying tape to a patient’s ankle"),
-  explaining: slot("sk-19", "wide", "explaining", "/images/b1-02.webp", "A physiotherapist explaining a spine model to a patient"),
-  mriReview: slot("sk-20", "4x5", "mri-review", "/images/b1-10.webp", "A physiotherapist reviewing an MRI scan with a patient"),
-  visitWelcome: webpSlot("sk-22", "wide", "visit-welcome", "/images/b2-02.webp", "Sukrit Debnath welcoming patients at the OptraCare reception"),
-  successMoment: slot("sk-23", "wide", "success-moment", "/images/b2-03.webp", "A physiotherapist and patient high-fiving in the rehab gym"),
-  planHandover: slot("sk-24", "wide", "plan-handover", "/images/b1-07.webp", "A physiotherapist showing a phone-based treatment plan to a patient"),
+  team: slot(
+    "sk-02",
+    "4x5",
+    "team-founder-portrait",
+    "/images/b1-13.webp",
+    "Sukrit Debnath seated in the OptraCare clinic",
+  ),
+  visitReception: slot(
+    "sk-04",
+    "wide",
+    "visit-reception",
+    "/images/b2-05.webp",
+    "Sukrit Debnath at the OptraCare reception counter",
+  ),
+  backPain: slot(
+    "sk-06",
+    "4x5",
+    "back-pain-plan",
+    "/images/b1-05.webp",
+    "A physiotherapist treating a patient’s lower back on a treatment table",
+  ),
+  neckPain: slot(
+    "sk-07",
+    "4x5",
+    "neck-pain-plan",
+    "/images/b1-04.webp",
+    "A physiotherapist assessing a seated patient’s neck",
+  ),
+  sciatica: slot(
+    "sk-08",
+    "4x5",
+    "sciatica-plan",
+    "/images/b1-05.webp",
+    "A physiotherapist performing a straight leg raise test",
+  ),
+  frozenShoulder: slot(
+    "sk-09",
+    "4x5",
+    "frozen-shoulder-plan",
+    "/images/b1-05.webp",
+    "A physiotherapist guiding a patient’s arm lift",
+  ),
+  kneePain: slot(
+    "sk-10",
+    "4x5",
+    "knee-pain-plan",
+    "/images/b1-10.webp",
+    "A physiotherapist coaching a seated knee exercise",
+  ),
+  acl: slot(
+    "sk-12",
+    "4x5",
+    "acl-plan",
+    "/images/b1-10.webp",
+    "A physiotherapist coaching a single-leg squat",
+  ),
+  returnToSport: slot(
+    "sk-13",
+    "wide",
+    "return-to-sport",
+    "/images/b1-09.webp",
+    "A patient performing lateral hops during return-to-sport training",
+  ),
+  running: slot(
+    "sk-14",
+    "4x5",
+    "running-plan",
+    "/images/b1-10.webp",
+    "A physiotherapist reviewing treadmill running with a patient",
+  ),
+  gym: slot(
+    "sk-15",
+    "4x5",
+    "gym-plan",
+    "/images/b2-07.webp",
+    "A physiotherapist coaching a goblet squat in the rehab gym",
+  ),
+  shoulderInjuries: slot(
+    "sk-16",
+    "4x5",
+    "shoulder-injuries-plan",
+    "/images/b1-05.webp",
+    "A physiotherapist guiding a cricket player’s shoulder movement",
+  ),
+  ankle: slot(
+    "sk-17",
+    "4x5",
+    "ankle-plan",
+    "/images/b1-10.webp",
+    "A physiotherapist applying tape to a patient’s ankle",
+  ),
+  explaining: slot(
+    "sk-19",
+    "wide",
+    "explaining",
+    "/images/b1-02.webp",
+    "A physiotherapist explaining a spine model to a patient",
+  ),
+  mriReview: slot(
+    "sk-20",
+    "4x5",
+    "mri-review",
+    "/images/b1-10.webp",
+    "A physiotherapist reviewing an MRI scan with a patient",
+  ),
+  visitWelcome: webpSlot(
+    "sk-22",
+    "wide",
+    "visit-welcome",
+    "/images/b2-02.webp",
+    "Sukrit Debnath welcoming patients at the OptraCare reception",
+  ),
+  successMoment: slot(
+    "sk-23",
+    "wide",
+    "success-moment",
+    "/images/b2-03.webp",
+    "A physiotherapist and patient high-fiving in the rehab gym",
+  ),
+  planHandover: slot(
+    "sk-24",
+    "wide",
+    "plan-handover",
+    "/images/b1-07.webp",
+    "A physiotherapist showing a phone-based treatment plan to a patient",
+  ),
 } satisfies Record<string, ImageSlot>;
 
 export const pendingAiImageSlots = [

@@ -1,11 +1,11 @@
 ---
 route: /myth-physical-therapy-is-only-for-injuries-and-accidents/
-seo_title: 'Myth: Physiotherapy Is Only for Injuries | OptraCare'
+seo_title: "Myth: Physiotherapy Is Only for Injuries | OptraCare"
 meta_description: >-
   Physiotherapy helps with long-term pain, posture, sport, surgery prep and
   healthy ageing, not only accidents. Here is who it helps.
-nav_label: 'Myth: physiotherapy is only for injuries and accidents'
-h1: 'Myth: physiotherapy is only for injuries and accidents'
+nav_label: "Myth: physiotherapy is only for injuries and accidents"
+h1: "Myth: physiotherapy is only for injuries and accidents"
 words_in_preview: 1560
 source_html: data/pages/myth-physical-therapy-is-only-for-injuries-and-accidents.json
 ---
@@ -80,7 +80,7 @@ If something has bothered you for more than a few weeks, keeps coming back, or s
 A lot of injuries we treat could have been avoided. A runner increases distance too quickly. A new gym member adds weight faster than their tendons adapt. A desk worker ignores a stiff neck until it becomes a daily headache. A short assessment can spot weak links before they cause trouble.
 
 | Situation                  | What a physio checks                   | Why it helps               |
-|----------------------------|----------------------------------------|----------------------------|
+| -------------------------- | -------------------------------------- | -------------------------- |
 | Starting a new sport       | Strength, mobility, previous injuries  | A safer build-up plan      |
 | Long hours at a desk       | Workstation, neck and back, breaks     | Fewer aches and headaches  |
 | Training for a run or trek | Load, footwear, knee and ankle control | Lower injury risk          |
@@ -149,11 +149,11 @@ Yes. Physiotherapy is a safe and helpful option for back and pelvic pain in preg
 
 This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor. In an emergency call [108](tel:108) or [112](tel:112).
 
-## Related *conditions.*
+## Related _conditions._
 
 [Condition guide**Back pain**Low back ache, stiffness and flare-ups. What helps and when to worry.](back-pain.html)[Condition guide**Neck pain**Desk neck, stiff necks and headaches that start in the neck.](neck-pain.html)[Condition guide**Knee pain**Arthritis, kneecap pain and everyday knee trouble.](knee-pain.html)
 
-## More from the *patient guide.*
+## More from the _patient guide._
 
 [](identifying-and-treating-pain-from-nerve-tension.html)
 
@@ -181,7 +181,7 @@ Read the guide
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -199,7 +199,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

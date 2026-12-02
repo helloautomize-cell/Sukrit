@@ -56,7 +56,7 @@ Try today: break sitting every 20 to 30 minutes and walk for two minutes.
 
 Before anything else
 
-## Is this sciatica *an emergency?*
+## Is this sciatica _an emergency?_
 
 Sciatica is usually safe to treat, but a few signs mean the nerves need urgent medical attention. Please read these carefully.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 Follow the nerve
 
-## Where it hurts *tells a story.*
+## Where it hurts _tells a story._
 
 The sciatic nerve runs from the low back to the foot. Where you feel symptoms helps us guess which nerve root is irritated. Tap a zone.
 
@@ -102,7 +102,7 @@ A guide only. Your exam confirms which nerve is involved.
 
 A day with sciatica
 
-## Small changes, *big relief.*
+## Small changes, _big relief._
 
 Sciatica responds to how you sit, sleep and move. Drag through the day to see where small tweaks calm the nerve.
 
@@ -146,7 +146,7 @@ On your side with a pillow between your knees, or on your back with a pillow und
 
 Tap a card
 
-## Sciatica myths, *flipped.*
+## Sciatica myths, _flipped._
 
 Fear and rest are two of the biggest reasons sciatica drags on. Here is the honest version.
 
@@ -174,7 +174,7 @@ We call it centralising. When leg pain retreats towards the spine, the nerve is 
 
 At OptraCare
 
-## How we treat *sciatica.*
+## How we treat _sciatica._
 
 The goal is to calm the nerve first, then build a back and hips strong enough to keep it calm.
 
@@ -214,7 +214,7 @@ Return to running, gym or long travel with a plan for any flare-ups.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Nerve pain recovers more slowly than muscle pain. These are typical ranges, not promises.
 
@@ -232,11 +232,11 @@ Back to sport
 
 Week 0481216+
 
-**Usually 6 to 8 sessions**over four to eight weeks. 
+**Usually 6 to 8 sessions**over four to eight weeks.
 
 Skip the small talk
 
-## Tell us about *your leg pain.*
+## Tell us about _your leg pain._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -266,7 +266,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -274,7 +274,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -284,11 +284,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What actually causes sciatica?
 
@@ -318,7 +318,7 @@ Is sciatica the same as a slipped disc?
 
 Not exactly. A disc problem is one common cause of sciatica, but narrowing of the spinal canal, joint changes and tight buttock muscles can also irritate the nerve. Sciatica describes the symptoms, not the cause, so we look for what is behind it.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Back pain**Low back ache and flare-ups](back-pain.html)[Related condition**Slipped disc**Disc bulges and nerve irritation](slipped-disc.html)[Treatment**Exercise therapy**The exercise plan that keeps it away](exercise-therapy.html)
 
@@ -328,7 +328,7 @@ Not exactly. A disc problem is one common cause of sciatica, but narrowing of th
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -346,7 +346,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

@@ -4,15 +4,8 @@ import { useEffect, useState } from "react";
 import { useConsent } from "@/lib/consent";
 
 export function CookieBanner() {
-  const {
-    consent,
-    initialise,
-    accept,
-    decline,
-    saveCustom,
-    openSettings,
-    closeSettings,
-  } = useConsent();
+  const { consent, initialise, accept, decline, saveCustom, openSettings, closeSettings } =
+    useConsent();
   const [analytics, setAnalytics] = useState(false);
 
   useEffect(() => {
@@ -70,7 +63,11 @@ export function CookieBanner() {
               <button className="btn btn-ghost" type="button" onClick={closeSettings}>
                 Back
               </button>
-              <button className="btn btn-primary" type="button" onClick={() => saveCustom(analytics)}>
+              <button
+                className="btn btn-primary"
+                type="button"
+                onClick={() => saveCustom(analytics)}
+              >
                 Save choices
               </button>
             </div>

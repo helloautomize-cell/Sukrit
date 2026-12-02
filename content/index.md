@@ -1,6 +1,6 @@
 ---
 route: /
-seo_title: 'Physiotherapy in Koramangala, Bengaluru | OptraCare'
+seo_title: "Physiotherapy in Koramangala, Bengaluru | OptraCare"
 meta_description: >-
   Spine, joint and sports physiotherapy in Koramangala, Bengaluru. One-to-one
   sessions, same-day appointments and no referral needed. Book a call back.
@@ -14,7 +14,7 @@ source_html: data/pages/index.json
 
 Ortho Sports Clinic Koramangala, Bengaluru
 
-# Pain that stops your *day.* Injuries that stop your *game.*
+# Pain that stops your _day._ Injuries that stop your _game._
 
 Physiotherapy for back, neck and joint pain, and for sports injuries. One team, one clinic on 80 Feet Road, and a plan you can understand.
 
@@ -38,15 +38,15 @@ ACL rehabRunner's kneeAnkle sprainShoulder dislocationHamstring strainTennis elb
 
 Start here
 
-## Which one *sounds like you?*
+## Which one _sounds like you?_
 
 Tap a path. Hover to see where it leads. The rest of the page tunes itself to your choice.
 
-![A physiotherapist checks a seated patient's neck and upper back](img/gate-spine.webp) Posture assessment 01 Advanced Physiotherapy Spine & Joint *Care* “It hurts when I sit, sleep or bend.” *Back painNeck painSciaticaSlipped discFrozen shoulderAfter surgery* This is me
+![A physiotherapist checks a seated patient's neck and upper back](img/gate-spine.webp) Posture assessment 01 Advanced Physiotherapy Spine & Joint _Care_ “It hurts when I sit, sleep or bend.” _Back painNeck painSciaticaSlipped discFrozen shoulderAfter surgery_ This is me
 
 or
 
-![A physiotherapist guides a wall squat with an exercise ball](img/gate-sports.webp) Movement assessment 02 Sports Physiotherapy Sports *Physiotherapy* “I got hurt playing and want to get back.” *Knee & ACLShoulderRunningGym injuriesAnkle sprainReturn to sport* This is me
+![A physiotherapist guides a wall squat with an exercise ball](img/gate-sports.webp) Movement assessment 02 Sports Physiotherapy Sports _Physiotherapy_ “I got hurt playing and want to get back.” _Knee & ACLShoulderRunningGym injuriesAnkle sprainReturn to sport_ This is me
 
 Both paths share one roof and one team.
 
@@ -62,7 +62,7 @@ Back pain is rarely just a back problem. We look at how you sit, sleep, lift and
 
 Two stories, one clinic
 
-## Meet Priya and Arjun. *Same stairs,* different finish lines.
+## Meet Priya and Arjun. _Same stairs,_ different finish lines.
 
 Scroll through a week in their lives. One sits at a desk all day, the other plays every weekend. Both end up at the same clinic.
 
@@ -118,7 +118,7 @@ Priya and Arjun are illustrated examples, not real patients. Every recovery is d
 
 Your turn
 
-## Tell us in *one line.*
+## Tell us in _one line._
 
 My lower backneckshoulderkneehipankle or footelbow or wrist hurts when I sit at my deskbend or liftlie down to sleepwalk or climb stairsrunplay my sporttrain at the gymrecover after surgery .
 
@@ -142,7 +142,7 @@ We check how you sit, bend and move, then treat the cause as well as the pain.
 
 The recovery path
 
-## Four stages. *Your* finish line.
+## Four stages. _Your_ finish line.
 
 **Pain**** **Strength****
 
@@ -206,7 +206,7 @@ Example goals only. Your goals are set with your physiotherapist after your asse
 
 Why people choose us
 
-## Small clinic. *Serious* rehab.
+## Small clinic. _Serious_ rehab.
 
 ![The rehab gym with green turf and an exercise word wall](img/b1-09.webp)
 
@@ -224,7 +224,7 @@ Every vertebra in the logo is a stage of rehab.
 
 Private rooms
 
-Home physiotherapy Can't travel after surgery? We come to you across most of Bangalore. 
+Home physiotherapy Can't travel after surgery? We come to you across most of Bangalore.
 
 Find us First floor, above RBL Bank, 80 Feet Road, Koramangala. Lift available. [Directions](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
 
@@ -232,7 +232,7 @@ One teamThe same physios for desk pain and sports injuries. PA
 
 Your first visit
 
-## One hour, *minute by minute.*
+## One hour, _minute by minute._
 
 Wear loose clothes and bring any scans or reports. No referral needed.
 
@@ -246,7 +246,7 @@ Wear loose clothes and bring any scans or reports. No referral needed.
 
 3.  35 to 50 min**We explain**
 
-    What we found, in plain words, and treatment usually begins the same day. 
+    What we found, in plain words, and treatment usually begins the same day.
 
 4.  50 to 60 min**You take a plan**
 
@@ -260,7 +260,7 @@ We listen
 
 Treatments
 
-## The tools *in the room.*
+## The tools _in the room._
 
 [See all 9 treatments](treatments.html)
 
@@ -302,7 +302,7 @@ Insoles printed to your foot scan, for runners and anyone with foot, knee or bac
 
 Walk through the clinic
 
-## A real clinic, *photographed as it is.*
+## A real clinic, _photographed as it is._
 
 Swipe the photos or pick a room. Every picture here was taken at our Koramangala clinic.
 
@@ -314,7 +314,7 @@ MPT
 
 Your physiotherapist
 
-## Physios who treat *both.*
+## Physios who treat _both._
 
 Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play.
 
@@ -324,11 +324,9 @@ MPT, Masters in Physiotherapy
 Focus  
 Sports and musculoskeletal
 
-Registration  
+Registration
 
-
-Languages  
-
+Languages
 
 i.**Find the cause**We look past the sore spot to how you sit, move and train.
 
@@ -336,11 +334,11 @@ ii.**Say it plainly**You understand what is wrong and why each step helps.
 
 iii.**Hand it back to you**Every plan ends with exercises you can do on your own.
 
-![The OptraCare team of five physiotherapists giving a thumbs up](img/b2-03.webp)The OptraCare team 
+![The OptraCare team of five physiotherapists giving a thumbs up](img/b2-03.webp)The OptraCare team
 
 Visit us
 
-## One clinic, *two spaces side by side.*
+## One clinic, _two spaces side by side._
 
 ![The red building front with the OptraCare sign above RBL Bank](img/b2-02.webp)
 
@@ -350,18 +348,18 @@ Visit us
 
 14, First Floor, 80 Feet Road, above RBL Bank, 4th Block, Koramangala, Bengaluru 560034
 
-The clinic and its second space sit next to each other on the same stretch of 80 Feet Road, so every visit, scan review and rehab session happens in one place. 
+The clinic and its second space sit next to each other on the same stretch of 80 Feet Road, so every visit, scan review and rehab session happens in one place.
 
 - Lift
 - Rehab gym
 - Private rooms
-- Parking 
+- Parking
 
 [Book a visit](#book)[Get directions](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -371,7 +369,7 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Before you book
 
-## Questions people *ask first.*
+## Questions people _ask first._
 
 Call or WhatsApp**+91 95913 67577**
 
@@ -400,9 +398,9 @@ Loose, comfortable clothes you can move in. Shorts help for knee and hip problem
 
 Can you treat me at home?
 
-Yes, home physiotherapy is available across most of Bangalore for people who cannot travel, such as after surgery. 
+Yes, home physiotherapy is available across most of Bangalore for people who cannot travel, such as after surgery.
 
-Reviewed by Sukrit Debnath, MPT · Last reviewed 
+Reviewed by Sukrit Debnath, MPT · Last reviewed
 
 ![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
@@ -410,7 +408,7 @@ Reviewed by Sukrit Debnath, MPT · Last reviewed
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -428,7 +426,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

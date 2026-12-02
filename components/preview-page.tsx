@@ -43,7 +43,10 @@ function pushEvent(event: string, extra: Record<string, unknown> = {}) {
 
 function storedUtm() {
   try {
-    return JSON.parse(window.sessionStorage.getItem("optracare-utm") || "{}") as Record<string, string>;
+    return JSON.parse(window.sessionStorage.getItem("optracare-utm") || "{}") as Record<
+      string,
+      string
+    >;
   } catch {
     return {};
   }
@@ -94,7 +97,10 @@ function showSuccess(form: HTMLFormElement, panel: HTMLElement | null, url: stri
   panel.setAttribute("aria-live", "polite");
   const again = panel.querySelector<HTMLAnchorElement>("[data-wa-again]");
   if (again) again.href = url;
-  panel.scrollIntoView({ block: "nearest", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  panel.scrollIntoView({
+    block: "nearest",
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+  });
   panel.focus({ preventScroll: true });
 }
 
@@ -113,7 +119,9 @@ function setupCallbackForm(slug: string) {
   const wanted = concernBySlug[slug];
   const concern = form.elements.namedItem("c") as HTMLSelectElement | null;
   if (wanted && concern) {
-    const option = [...concern.options].find((item) => item.text === wanted || item.text.toLowerCase().includes(wanted.toLowerCase()));
+    const option = [...concern.options].find(
+      (item) => item.text === wanted || item.text.toLowerCase().includes(wanted.toLowerCase()),
+    );
     if (option) concern.value = option.text;
   }
   fillHidden(form);
@@ -143,15 +151,16 @@ function setupCallbackForm(slug: string) {
       form.querySelector<HTMLElement>("[aria-invalid='true']")?.focus();
       return;
     }
-    const message = [
-      "Hello OptraCare, please call me back.",
-      "I would like the 25% first-session offer.",
-      `Name: ${name}`,
-      `Mobile: +91 ${digits(phone)}`,
-      `Concern: ${String(data.get("c") || "")}`,
-      `Best time: ${String(data.get("t") || "")}`,
-      `Page: ${values.page}`,
-    ].join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
+    const message =
+      [
+        "Hello OptraCare, please call me back.",
+        "I would like the 25% first-session offer.",
+        `Name: ${name}`,
+        `Mobile: +91 ${digits(phone)}`,
+        `Concern: ${String(data.get("c") || "")}`,
+        `Best time: ${String(data.get("t") || "")}`,
+        `Page: ${values.page}`,
+      ].join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
     const url = waUrl(message);
     if (!honey) openWhatsApp(url);
     pushEvent("callback_request", { form_type: "callback_whatsapp" });
@@ -176,7 +185,8 @@ function setupAppointmentForm() {
   const date = form.elements.namedItem("date") as HTMLInputElement | null;
   if (date) {
     const now = new Date();
-    const iso = (day: Date) => `${day.getFullYear()}-${String(day.getMonth() + 1).padStart(2, "0")}-${String(day.getDate()).padStart(2, "0")}`;
+    const iso = (day: Date) =>
+      `${day.getFullYear()}-${String(day.getMonth() + 1).padStart(2, "0")}-${String(day.getDate()).padStart(2, "0")}`;
     const max = new Date(now);
     max.setDate(max.getDate() + 60);
     date.min = iso(now);
@@ -201,10 +211,20 @@ function setupAppointmentForm() {
     const consent = data.get("consent") === "on";
     const honey = String(data.get("company") || "");
     const adultValid = age >= 18 || (data.get("under18") === "on" && guardian.length >= 2);
-    const valid = name.length >= 2 && validPhone(phone) && age >= 0 && age <= 110 && reason.length >= 2 && day.valid && consent && adultValid;
+    const valid =
+      name.length >= 2 &&
+      validPhone(phone) &&
+      age >= 0 &&
+      age <= 110 &&
+      reason.length >= 2 &&
+      day.valid &&
+      consent &&
+      adultValid;
     if (error) {
       error.hidden = valid;
-      error.textContent = day.sunday ? "The clinic is closed on Sundays. Please choose Monday to Saturday." : "Please check the highlighted details and try again.";
+      error.textContent = day.sunday
+        ? "The clinic is closed on Sundays. Please choose Monday to Saturday."
+        : "Please check the highlighted details and try again.";
     }
     form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
     if (!valid) {
@@ -222,18 +242,23 @@ function setupAppointmentForm() {
       form.querySelector<HTMLElement>("[aria-invalid='true']")?.focus();
       return;
     }
-    const message = [
-      "Hello OptraCare, I would like to book an appointment.",
-      `Name: ${name}`,
-      `Mobile: +91 ${digits(phone)}`,
-      `Age: ${age} ${String(data.get("ageUnit") || "years")}`,
-      age < 18 ? `Guardian: ${guardian}` : "",
-      `Reason: ${reason}`,
-      `Preferred date: ${picked}`,
-      `Time of day: ${String(data.get("timeOfDay") || "")}`,
-      String(data.get("city") || "").trim() ? `City: ${String(data.get("city") || "").trim()}` : "",
-      `Page: ${values.page}`,
-    ].filter(Boolean).join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
+    const message =
+      [
+        "Hello OptraCare, I would like to book an appointment.",
+        `Name: ${name}`,
+        `Mobile: +91 ${digits(phone)}`,
+        `Age: ${age} ${String(data.get("ageUnit") || "years")}`,
+        age < 18 ? `Guardian: ${guardian}` : "",
+        `Reason: ${reason}`,
+        `Preferred date: ${picked}`,
+        `Time of day: ${String(data.get("timeOfDay") || "")}`,
+        String(data.get("city") || "").trim()
+          ? `City: ${String(data.get("city") || "").trim()}`
+          : "",
+        `Page: ${values.page}`,
+      ]
+        .filter(Boolean)
+        .join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
     const url = waUrl(message);
     if (!honey) openWhatsApp(url);
     pushEvent("callback_request", { form_type: "appointment_whatsapp" });
@@ -277,12 +302,15 @@ function setupLazyMap() {
       }
     });
     if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver((entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          observer.disconnect();
-          load();
-        }
-      }, { rootMargin: "500px 0px" });
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting)) {
+            observer.disconnect();
+            load();
+          }
+        },
+        { rootMargin: "500px 0px" },
+      );
       observer.observe(map);
     } else load();
   });
@@ -318,11 +346,19 @@ export function PreviewRuntime({ script, slug }: { script: string; slug: string 
           timeouts.push(id);
           return id;
         }) as typeof window.setTimeout;
-        window.addEventListener = ((type: string, listener: EventListenerOrEventListenerObject, options?: unknown) => {
+        window.addEventListener = ((
+          type: string,
+          listener: EventListenerOrEventListenerObject,
+          options?: unknown,
+        ) => {
           winListeners.push([type, listener, options]);
           realWinAdd(type, listener, options as AddEventListenerOptions);
         }) as typeof window.addEventListener;
-        document.addEventListener = ((type: string, listener: EventListenerOrEventListenerObject, options?: unknown) => {
+        document.addEventListener = ((
+          type: string,
+          listener: EventListenerOrEventListenerObject,
+          options?: unknown,
+        ) => {
           docListeners.push([type, listener, options]);
           realDocAdd(type, listener, options as AddEventListenerOptions);
         }) as typeof document.addEventListener;

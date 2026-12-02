@@ -1,11 +1,11 @@
 ---
 route: /therapy-found-effective-for-carpal-tunnel-syndrome/
-seo_title: 'Carpal Tunnel Syndrome: What Actually Helps | OptraCare'
+seo_title: "Carpal Tunnel Syndrome: What Actually Helps | OptraCare"
 meta_description: >-
   Tingling fingers and a weak grip? The treatments with good evidence for carpal
   tunnel syndrome, and when to see a specialist.
-nav_label: 'Carpal tunnel syndrome: what actually helps'
-h1: 'Carpal tunnel syndrome: what actually helps'
+nav_label: "Carpal tunnel syndrome: what actually helps"
+h1: "Carpal tunnel syndrome: what actually helps"
 words_in_preview: 1551
 source_html: data/pages/therapy-found-effective-for-carpal-tunnel-syndrome.json
 ---
@@ -14,7 +14,7 @@ source_html: data/pages/therapy-found-effective-for-carpal-tunnel-syndrome.json
 
 Hands and desk work
 
-# Carpal tunnel syndrome:*what actually helps*
+# Carpal tunnel syndrome:_what actually helps_
 
 Tingling fingers at night, a clumsy grip, shaking your hand to wake it up? That is the classic picture of carpal tunnel syndrome. The good news: most mild to moderate cases improve without surgery. Here is what the evidence supports.
 
@@ -66,7 +66,7 @@ Carpal tunnel syndrome is common and often has several contributing factors rath
 For mild to moderate carpal tunnel syndrome, guidelines recommend trying conservative care first. The treatments with the most support are listed below.
 
 | Treatment                       | What it does                                                           | Evidence                                                     |
-|---------------------------------|------------------------------------------------------------------------|--------------------------------------------------------------|
+| ------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------ |
 | Night wrist splint              | Keeps the wrist straight while you sleep, easing pressure on the nerve | Good for symptom relief, especially at night                 |
 | Activity and desk changes       | Reduces time in bent-wrist and forceful grip positions                 | Helpful, low risk                                            |
 | Nerve and tendon gliding        | Gentle movements that help the nerve and tendons slide                 | Promising, used alongside other care                         |
@@ -148,11 +148,11 @@ Gentle nerve and tendon gliding, plus grip and forearm strength once symptoms se
 
 This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor. In an emergency call [108](tel:108) or [112](tel:112).
 
-## Related *conditions.*
+## Related _conditions._
 
 [Condition guide**Repetitive strain injury**Wrist, elbow and thumb pain from work and screens.](repetitive-strain-injury.html)[Condition guide**Neck pain**Desk neck, stiff necks and headaches that start in the neck.](neck-pain.html)[Condition guide**Gym injuries**Lifting tweaks and smart swaps to keep training.](gym-injuries.html)
 
-## More from the *patient guide.*
+## More from the _patient guide._
 
 [](identifying-and-treating-pain-from-nerve-tension.html)
 
@@ -180,7 +180,7 @@ Read the guide
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -198,7 +198,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

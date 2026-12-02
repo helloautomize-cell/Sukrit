@@ -27,14 +27,25 @@ export function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
             const last = index === allItems.length - 1;
             return (
               <li key={`${item.label}-${index}`}>
-                {item.href && !last ? <Link href={item.href}>{item.label}</Link> : <span aria-current={last ? "page" : undefined}>{item.label}</span>}
-                {!last ? <span className="crumb-sep" aria-hidden="true">/</span> : null}
+                {item.href && !last ? (
+                  <Link href={item.href}>{item.label}</Link>
+                ) : (
+                  <span aria-current={last ? "page" : undefined}>{item.label}</span>
+                )}
+                {!last ? (
+                  <span className="crumb-sep" aria-hidden="true">
+                    /
+                  </span>
+                ) : null}
               </li>
             );
           })}
         </ol>
       </nav>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </>
   );
 }

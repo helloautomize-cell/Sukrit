@@ -56,7 +56,7 @@ Try today: slide your hand up a wall with a towel, only into mild discomfort.
 
 Before anything else
 
-## Is this shoulder pain *something else?*
+## Is this shoulder pain _something else?_
 
 Frozen shoulder is common and safe to treat, but some shoulder pain needs a doctor first. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside a *frozen shoulder.*
+## Inside a _frozen shoulder._
 
 Understanding what is happening in the joint makes the slow recovery easier to live with.
 
@@ -108,7 +108,7 @@ The body slowly remodels the capsule. With regular, well judged movement, the ti
 
 Three phases
 
-## Where are you *on the journey?*
+## Where are you _on the journey?_
 
 Frozen shoulder moves through three overlapping phases. Knowing yours tells you what to expect and how hard to push.
 
@@ -126,7 +126,7 @@ Phase lengths are commonly reported ranges and vary a lot between people.
 
 A day with a frozen shoulder
 
-## Little ways to *make it easier.*
+## Little ways to _make it easier._
 
 Small changes cut pain through the day while the joint recovers. Drag along the day.
 
@@ -170,7 +170,7 @@ A pillow under the arm keeps the shoulder supported and helps you sleep.
 
 Tap a card
 
-## Frozen shoulder myths, *flipped.*
+## Frozen shoulder myths, _flipped._
 
 Old advice tells you either to rest it completely or to force it. Both can slow recovery.
 
@@ -198,7 +198,7 @@ Diabetes, thyroid problems and a period of not using the arm are common triggers
 
 At OptraCare
 
-## How we treat *frozen shoulder.*
+## How we treat _frozen shoulder._
 
 We match treatment to the phase you are in, so you never do too much too soon.
 
@@ -238,7 +238,7 @@ Strength for reaching, lifting and sport, with a plan to keep it.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Frozen shoulder is slow. These are typical ranges, not promises.
 
@@ -256,11 +256,11 @@ Everyday reaches easy
 
 Week 0481216+
 
-**Usually 8 to 12 sessions**spread over three to four months, gentle at first. 
+**Usually 8 to 12 sessions**spread over three to four months, gentle at first.
 
 Skip the small talk
 
-## Tell us about *your shoulder.*
+## Tell us about _your shoulder._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -290,7 +290,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -298,7 +298,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -308,11 +308,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What is frozen shoulder?
 
@@ -346,7 +346,7 @@ What exercises can I do at home?
 
 Pendulum swings, table slides, assisted lifts with a stick and towel stretches behind the back are common starting points. We choose the ones that suit your phase and show you how far to go.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Neck pain**Desk neck, headaches, stiffness](neck-pain.html)[Treatment**Manual therapy**Hands-on joint mobilisation](manual-therapy.html)[Treatment**Cold laser therapy**Calm pain in the early phase](cold-laser-therapy.html)
 
@@ -356,7 +356,7 @@ Pendulum swings, table slides, assisted lifts with a stick and towel stretches b
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -374,7 +374,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

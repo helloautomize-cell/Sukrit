@@ -23,7 +23,7 @@ A fine, sterile needle reaches a tight knot deep in the muscle that hands can't,
 ![A physiotherapist examines a patient's neck and shoulder](img/b1-04.webp)
 
 Session  
-30 to 45 min 
+30 to 45 min
 
 Needles  
 Single-use, sterile
@@ -38,31 +38,28 @@ In one sentence Dry needling uses a fine needle to reach a tight knot deep in a 
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Find the knot**
+1.  **Find the knot**
     Your physio presses along the muscle to find the tight, tender band that is causing your pain.
-2.  
-    **Needle in**
+2.  **Needle in**
     A thin needle goes into the knot. You may feel a quick twitch as the muscle reacts. That twitch is a good sign.
-3.  
-    **The muscle lets go**
+3.  **The muscle lets go**
     The knot relaxes, blood flows back in and the pain settles. Stretches then keep it loose.
 
 Muscle tension
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b2-09.webp)**Neck & shoulder tension**](#)[![](img/b1-07.webp)**Back pain**](#)[![](img/b2-01.webp)**Tennis elbow**](#)[![](img/b1-16.webp)**Sports muscle strains**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 40 min 
+**0**of 40 min
 
 0 to 10 minCheck-in and assessment
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 3/5*
 
@@ -163,7 +160,7 @@ Soreness that feels like a bruise or a hard workout is normal and usually fades 
 Dry needling is one of several ways to release a tight, painful muscle. This is how it compares with the two we are asked about most.
 
 |              | Dry needling                                    | Acupuncture                       | Deep tissue massage                |
-|--------------|-------------------------------------------------|-----------------------------------|------------------------------------|
+| ------------ | ----------------------------------------------- | --------------------------------- | ---------------------------------- |
 | Based on     | Muscle anatomy and trigger points found on exam | Traditional points and meridians  | Feel of the muscle under the hands |
 | How deep     | Straight into the tight band of muscle          | Usually shallower                 | Surface pressure only              |
 | How it feels | Brief twitch and ache                           | Mild tingle or heaviness          | Firm pressure, can be sore         |
@@ -183,7 +180,7 @@ If you have neck and shoulder tension from desk work, a stubborn knot in the bac
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -193,11 +190,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Is it the same as acupuncture?
 
@@ -209,7 +206,7 @@ The needle is very thin, so most people barely feel it go in. The twitch can fee
 
 Are the needles reused?
 
-Never. Every needle is sterile, used once and thrown away safely. 
+Never. Every needle is sterile, used once and thrown away safely.
 
 How many sessions will I need?
 
@@ -233,7 +230,7 @@ Loose clothes that let us reach the area, such as a vest top for the neck and sh
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -245,7 +242,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -263,7 +260,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

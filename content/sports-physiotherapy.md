@@ -14,7 +14,7 @@ source_html: data/pages/sports-physiotherapy.json
 
 Back in the game Koramangala
 
-# Sports *Physiotherapy.*
+# Sports _Physiotherapy._
 
 Sprains, tears and overuse injuries, treated by physios who think like coaches. We get you moving again, build you back up, then test you before you go back to play.
 
@@ -37,7 +37,7 @@ Movement assessment, example readings
 
 Find your sport
 
-## Every sport breaks you *in its own way.*
+## Every sport breaks you _in its own way._
 
 Football
 
@@ -115,7 +115,7 @@ Lifting tweaks, back strain and the form fixes that let you load again.
 
 Return to sport
 
-## Ready to play? *We test it.*
+## Ready to play? _We test it._
 
 Feeling better is not the same as being ready. Before you go back, we compare your injured side with your healthy side. Most return-to-sport guides look for about 90%.
 
@@ -149,7 +149,7 @@ Example results, for illustration. Your physio sets your own targets. Cleared to
 
 Your way back
 
-## Five steps from injury *to match day.*
+## Five steps from injury _to match day._
 
 Step 1
 
@@ -203,7 +203,7 @@ Load
 
 Built around athletes
 
-## More than rest *and ice.*
+## More than rest _and ice._
 
 Custom 3D-printed insoles
 
@@ -258,7 +258,7 @@ These injuries need a medical check, and maybe an X-ray, before physiotherapy. I
 
 The complete guide
 
-## Sports injuries, *from first day to full return.*
+## Sports injuries, _from first day to full return._
 
 How sports injuries happen, what to do straight after one, and how to get back to your game without it coming back. A practical guide for runners, cricketers, footballers, badminton players and gym-goers.
 
@@ -279,7 +279,7 @@ Common triggers include a sudden increase in training, a new sport or surface, a
 Sports injuries fall into two broad groups, and they are handled differently.
 
 |                 | Sudden injury                                | Overuse injury                                           |
-|-----------------|----------------------------------------------|----------------------------------------------------------|
+| --------------- | -------------------------------------------- | -------------------------------------------------------- |
 | How it starts   | One moment: a twist, a tackle, a bad landing | Builds up over weeks, often with no clear start          |
 | Common examples | Ankle sprain, hamstring strain, ACL tear     | Runner's knee, shin splints, tennis elbow, Achilles pain |
 | Early signs     | Sharp pain, swelling, sometimes a pop        | Ache during or after training that slowly gets worse     |
@@ -381,7 +381,7 @@ If an injury is stopping you from training or playing, book an assessment. We wi
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -391,11 +391,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I have to stop training?
 
@@ -415,7 +415,7 @@ Usually not. If your assessment suggests a tear or a fracture, we will tell you 
 
 Can my coach be involved?
 
-With your permission, we can share your plan and your progress with your coach, so training and rehab work together. 
+With your permission, we can share your plan and your progress with your coach, so training and rehab work together.
 
 ![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
@@ -423,7 +423,7 @@ With your permission, we can share your plan and your progress with your coach, 
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -441,7 +441,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

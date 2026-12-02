@@ -14,7 +14,7 @@ source_html: data/pages/medical-disclaimer.json
 
 Legal and trust
 
-# Medical *disclaimer.*
+# Medical _disclaimer._
 
 Our pages are written to help you understand your body and your options. They are a starting point for a conversation with a physiotherapist, not a replacement for one.
 
@@ -22,15 +22,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***For learning, not self-diagnosis**
+_1_**For learning, not self-diagnosis**
 
 Two people with the same back pain can need very different plans.
 
-*2***Stop if it feels wrong**
+_2_**Stop if it feels wrong**
 
 Sharp, spreading or worsening pain during an exercise means stop and ask us.
 
-*3***Emergencies come first**
+_3_**Emergencies come first**
 
 Call 108 or 112 for an emergency. WhatsApp is not watched around the clock.
 
@@ -82,7 +82,7 @@ Pages about conditions and treatments are written in plain language and reviewed
 
 Questions about this page: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

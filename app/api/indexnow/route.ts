@@ -9,7 +9,9 @@ export async function GET(request: Request) {
   }
 
   const host = `https://${site.domain}`;
-  const urlList = contentPages.filter((page) => page.slug !== "404").map((page) => `${host}${page.route}`);
+  const urlList = contentPages
+    .filter((page) => page.slug !== "404")
+    .map((page) => `${host}${page.route}`);
   const response = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
     headers: { "content-type": "application/json; charset=utf-8" },
@@ -22,5 +24,8 @@ export async function GET(request: Request) {
     cache: "no-store",
   });
 
-  return NextResponse.json({ submitted: urlList.length, status: response.status }, { status: response.ok ? 200 : 502 });
+  return NextResponse.json(
+    { submitted: urlList.length, status: response.status },
+    { status: response.ok ? 200 : 502 },
+  );
 }

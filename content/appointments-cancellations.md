@@ -1,7 +1,7 @@
 ---
 route: /appointments-cancellations/
-seo_title: 'Appointments, Cancellations and Refunds | OptraCare'
-meta_description: 'How booking, rescheduling, cancellations and refunds work at OptraCare.'
+seo_title: "Appointments, Cancellations and Refunds | OptraCare"
+meta_description: "How booking, rescheduling, cancellations and refunds work at OptraCare."
 nav_label: Appointments and cancellations
 h1: Appointments and changes.
 words_in_preview: 540
@@ -12,7 +12,7 @@ source_html: data/pages/appointments-cancellations.json
 
 Legal and trust
 
-# Appointments *and changes.*
+# Appointments _and changes._
 
 Life happens. Here is how to book, move or cancel a session without any fuss, at the clinic or at home.
 
@@ -20,15 +20,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***Book in one message**
+_1_**Book in one message**
 
 WhatsApp your name, what hurts and a time. We reply to confirm.
 
-*2***Move it early**
+_2_**Move it early**
 
 Let us know as soon as you can so someone else in pain can take the slot.
 
-*3***Packages stay flexible**
+_3_**Packages stay flexible**
 
 Unused prepaid sessions do not vanish when life gets busy.
 
@@ -48,7 +48,7 @@ Book on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). Tell us your
 
 ## 02Clinic hours
 
-Monday to Saturday, 8 am to 8 pm. Sunday by appointment.  A first visit takes about 60 minutes; follow-up sessions about 45 minutes .
+Monday to Saturday, 8 am to 8 pm. Sunday by appointment. A first visit takes about 60 minutes; follow-up sessions about 45 minutes .
 
 ## 03Changing or cancelling
 
@@ -72,7 +72,7 @@ Session fees are paid at the clinic, or to the physiotherapist after a home visi
 
 We give an itemised receipt for every payment. Some insurers and employer schemes cover outpatient physiotherapy; ask us for the documents you need .
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

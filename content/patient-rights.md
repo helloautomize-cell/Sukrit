@@ -3,7 +3,7 @@ route: /patient-rights/
 seo_title: Patient Rights and Responsibilities | OptraCare
 meta_description: Your rights as an OptraCare patient and what we ask of you in return.
 nav_label: Patient rights
-h1: 'Your rights, our promises.'
+h1: "Your rights, our promises."
 words_in_preview: 582
 source_html: data/pages/patient-rights.json
 ---
@@ -12,7 +12,7 @@ source_html: data/pages/patient-rights.json
 
 Legal and trust
 
-# Your rights, *our promises.*
+# Your rights, _our promises._
 
 Physiotherapy is hands-on and personal. You should always know what is being done, why, and that you can say stop at any moment.
 
@@ -20,15 +20,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***Nothing without your consent**
+_1_**Nothing without your consent**
 
 We explain each technique first, and you can say no or stop at any time.
 
-*2***A chaperone if you want one**
+_2_**A chaperone if you want one**
 
 Ask for a same-gender physio or bring someone with you. No reason needed.
 
-*3***Your records, your copy**
+_3_**Your records, your copy**
 
 Ask for your assessment notes and exercise plan whenever you need them.
 
@@ -44,7 +44,7 @@ Ask a real person. We will explain any part of this page in plain words.
 
 ## 01About this page
 
-OptraCare Ortho Sports Clinic follows the Charter of Patients' Rights published by the Ministry of Health and Family Welfare, Government of India, and the professional standards for physiotherapists. 
+OptraCare Ortho Sports Clinic follows the Charter of Patients' Rights published by the Ministry of Health and Family Welfare, Government of India, and the professional standards for physiotherapists.
 
 ## 02Your rights
 
@@ -72,9 +72,9 @@ Before a hands-on technique we will tell you what it is, why we suggest it, what
 
 ## 05Raising a concern
 
-If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern within  and reply in full within .
+If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern within and reply in full within .
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

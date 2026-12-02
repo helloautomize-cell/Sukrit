@@ -12,7 +12,7 @@ source_html: data/pages/team.json
 
 [Home](index.html)/Team
 
-In clinic this week 
+In clinic this week
 
 # The people who*will treat you.*
 
@@ -50,11 +50,11 @@ MPT
 
 Leading the clinic
 
-## Sukrit *Debnath.*
+## Sukrit _Debnath._
 
 Co-founder and Chief Physiotherapist
 
-Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play. He leads the clinical team, reviews the plans, and still treats patients every week. 
+Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play. He leads the clinical team, reviews the plans, and still treats patients every week.
 
 Degree**MPT, Masters in Physiotherapy**
 
@@ -66,7 +66,7 @@ Registration****
 
 The team
 
-## Meet your *physiotherapists.*
+## Meet your _physiotherapists._
 
 Tap a card to see what each physio focuses on. Names and details are being confirmed with the clinic.
 
@@ -86,7 +86,7 @@ Everyone who walks up our stairs should understand why they hurt, see that they 
 
 How we work
 
-## Six habits, *every session.*
+## Six habits, _every session._
 
 **One to one, always**
 
@@ -120,7 +120,7 @@ Spine and joint care and sports physio, with one team and one shared plan.
 
 Where we work
 
-## Inside the *clinic.*
+## Inside the _clinic._
 
 Every photo was taken at our Koramangala clinic. Drag the strip or hover to pause.
 
@@ -150,13 +150,13 @@ Our sign, lit up
 
 Qualifications
 
-## What the letters *mean.*
+## What the letters _mean._
 
 Physiotherapists are not medical doctors, so we do not use "Dr." in front of our names. Here is what our qualifications do mean.
 
 BPT
 
-**Bachelor of Physiotherapy.** A four and a half year degree including a clinical internship. Every physio on our team has one. 
+**Bachelor of Physiotherapy.** A four and a half year degree including a clinical internship. Every physio on our team has one.
 
 MPT
 
@@ -164,15 +164,15 @@ MPT
 
 Reg.
 
-**Registration.** Physiotherapists register with the relevant council. We will list each number here. 
+**Registration.** Physiotherapists register with the relevant council. We will list each number here.
 
 CPD
 
-**Ongoing learning.** Courses and in-house case reviews keep our methods current. 
+**Ongoing learning.** Courses and in-house case reviews keep our methods current.
 
 About OptraCare
 
-## A small clinic, *run the careful way.*
+## A small clinic, _run the careful way._
 
 How we choose who treats you, how we keep learning, and what you can expect from every physiotherapist on our team.
 
@@ -238,7 +238,7 @@ We want to know what works for you and what does not. If something about your vi
 ## What you can expect from us
 
 |            | What we always do                          | What we never do                        |
-|------------|--------------------------------------------|-----------------------------------------|
+| ---------- | ------------------------------------------ | --------------------------------------- |
 | Explaining | Tell you what is wrong in plain words      | Hide behind jargon or scare you         |
 | Planning   | Give you a clear plan and a rough timeline | Book endless sessions with no end point |
 | Treating   | Use treatments with a clear reason         | Use a machine just because we have it   |
@@ -248,7 +248,7 @@ If you ever feel we are not living up to this, tell us. We would rather hear it 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -258,11 +258,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## About *our team.*
+## About _our team._
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can I choose my physiotherapist?
 
@@ -290,7 +290,7 @@ Any of our physios can assess you, but for sports injuries we usually book you w
 
 Are you hiring?
 
-We are always happy to hear from good physiotherapists. Send us a message with your CV. 
+We are always happy to hear from good physiotherapists. Send us a message with your CV.
 
 ![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
@@ -298,7 +298,7 @@ We are always happy to hear from good physiotherapists. Send us a message with y
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -316,7 +316,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

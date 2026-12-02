@@ -56,7 +56,7 @@ Try today: reduce your bowling or throwing volume and avoid painful full-effort 
 
 Before anything else
 
-## Is this shoulder *an emergency?*
+## Is this shoulder _an emergency?_
 
 Most sports shoulder pain is safe to treat with us. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside an *athlete's shoulder.*
+## Inside an _athlete's shoulder._
 
 The shoulder trades stability for range, which is why it is easy to overload.
 
@@ -108,7 +108,7 @@ After a dislocation the capsule and labrum that hold the ball in can be stretche
 
 Which injury?
 
-## Four common *shoulder injuries.*
+## Four common _shoulder injuries._
 
 Shoulder injuries feel similar but are treated differently. Tap one to see how it typically shows up. Getting the diagnosis right on day one means your rehab targets the real problem, so you lose less training time and avoid the trial and error that keeps many athletes out for months longer than needed.
 
@@ -126,7 +126,7 @@ A guide only. Your assessment confirms which structures are involved.
 
 A training week
 
-## Keep training, *smartly.*
+## Keep training, _smartly._
 
 You rarely need to stop completely. Drag through the week to see how we adjust training.
 
@@ -170,7 +170,7 @@ Rest, sleep and gentle mobility. Recovery is when tendons adapt.
 
 Tap a card
 
-## Shoulder myths, *flipped.*
+## Shoulder myths, _flipped._
 
 Rest-only advice and scan reports often slow athletes down.
 
@@ -198,7 +198,7 @@ We test strength and power before clearing you for full sport.
 
 At OptraCare
 
-## How we rehab *a shoulder.*
+## How we rehab _a shoulder._
 
 Calm it, strengthen it, then train it for your sport.
 
@@ -238,7 +238,7 @@ Throwing, smashing or pressing progressions and strength testing.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges, not promises.
 
@@ -256,11 +256,11 @@ Full sport
 
 Week 0481216+
 
-**Usually 4 to 8 sessions**over six to ten weeks. 
+**Usually 4 to 8 sessions**over six to ten weeks.
 
 Skip the small talk
 
-## Tell us about *your shoulder.*
+## Tell us about _your shoulder._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -290,7 +290,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -298,7 +298,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -308,11 +308,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What is shoulder impingement?
 
@@ -358,7 +358,7 @@ Do you see weekend players or only professionals?
 
 Everyone. Most of the athletes we see play for fun, fitness or their club, and they get the same testing and plan.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Frozen shoulder**Stiff, painful shoulder](frozen-shoulder.html)[Treatment**Shockwave therapy**For stubborn tendon pain](shockwave-therapy.html)[Treatment**Strength and conditioning**Train for your sport](strength-and-conditioning.html)
 
@@ -368,7 +368,7 @@ Everyone. Most of the athletes we see play for fun, fitness or their club, and t
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -386,7 +386,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

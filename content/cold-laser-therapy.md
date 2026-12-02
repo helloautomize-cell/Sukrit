@@ -23,7 +23,7 @@ Low-level laser light passes through the skin to injured tissue, where it helps 
 ![A physiotherapist uses a cold laser device on a patient's neck](img/b1-02.webp)
 
 Session  
-5 to 10 min per area 
+5 to 10 min per area
 
 Feels like  
 Nothing, or slight warmth
@@ -38,31 +38,28 @@ In one sentence Cold laser shines low-level light through the skin into injured 
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Inflamed tissue**
+1.  **Inflamed tissue**
     After an injury or strain, the tissue under the skin gets swollen and sensitive, and it hurts to move.
-2.  
-    **Light goes in**
+2.  **Light goes in**
     The probe rests on the skin and sends low-level light into the tissue. You feel nothing, or a faint warmth.
-3.  
-    **Swelling settles**
+3.  **Swelling settles**
     Cells use the light energy to repair. Swelling and pain ease, so you can start moving and strengthening sooner.
 
 Swelling
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b2-09.webp)**Neck and back pain**](#)[![](img/b2-01.webp)**Tendon pain**](#)[![](img/b2-06.webp)**Swelling after a sprain**](#)[![](img/b1-05.webp)**Arthritis pain**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 30 min 
+**0**of 30 min
 
 0 to 5 minCheck-in
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 1/5*
 
@@ -181,7 +178,7 @@ Laser is most useful early, when pain or swelling stops you doing your exercises
 Cold laser is a gentle tool, and it is usually one part of a plan rather than the whole plan. Here is how it compares with two other common ways of easing pain and swelling.
 
 |                   | Cold laser                                           | Ice and rest                              | Pain tablets                                     |
-|-------------------|------------------------------------------------------|-------------------------------------------|--------------------------------------------------|
+| ----------------- | ---------------------------------------------------- | ----------------------------------------- | ------------------------------------------------ |
 | What it does      | Light energy helps tissue calm down and repair       | Cools the area and dulls pain for a while | Reduces pain and swelling through the whole body |
 | How it feels      | Nothing, or slight warmth                            | Cold, then numb                           | Nothing during, may upset the stomach            |
 | How long it lasts | Builds over a course of sessions                     | Minutes to hours                          | Hours, while you keep taking them                |
@@ -205,11 +202,11 @@ If pain or swelling is stopping you from moving, book an assessment. We will tel
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Is cold laser safe?
 
@@ -221,7 +218,7 @@ No. That is why it is called cold laser. Most people feel nothing, or a slight w
 
 How many sessions will I need?
 
-It depends on the problem. Laser is usually used in the early sessions to calm pain while other treatments do the long-term work. 
+It depends on the problem. Laser is usually used in the early sessions to calm pain while other treatments do the long-term work.
 
 Why do I need to wear goggles?
 
@@ -245,7 +242,7 @@ Rarely. It eases pain and swelling so you can move. Strength and movement work a
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -257,7 +254,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -275,7 +272,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

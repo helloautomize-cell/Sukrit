@@ -5,14 +5,14 @@ meta_description: >-
   ACL tear or knee twist? Rehab before and after surgery, strength testing and a
   staged return to sport, at OptraCare, Koramangala.
 nav_label: ACL and knee injuries
-h1: 'A twist, a pop, and now what?'
+h1: "A twist, a pop, and now what?"
 words_in_preview: 1779
 source_html: data/pages/acl-knee-injuries.json
 ---
 
 [Home](index.html)/[Sports Physio](sports-physiotherapy.html)/ACL and knee injuries
 
-# A twist, a pop,*and now what?*
+# A twist, a pop,_and now what?_
 
 ACL tears, meniscus injuries and other sports knee injuries are scary, but a clear plan gets most people back to the game. Pick the moment that sounds like yours and we will explain what usually comes next.
 
@@ -56,7 +56,7 @@ Try today: rest, ice, compression and elevation, crutches if you cannot walk nor
 
 Before anything else
 
-## Does this knee *need urgent care?*
+## Does this knee _need urgent care?_
 
 Many knee injuries are safe to start treating with us. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside an *injured knee.*
+## Inside an _injured knee._
 
 Three structures take most of the strain in sports knee injuries.
 
@@ -108,7 +108,7 @@ The MCL and LCL on each side resist sideways force, often from a tackle. Most MC
 
 Return to sport
 
-## The tests between *you and the pitch.*
+## The tests between _you and the pitch._
 
 We do not clear you by the calendar alone. Tap each milestone to see what you need to pass before moving on. Passing tests, not just counting weeks, keeps your new ligament safe.
 
@@ -128,7 +128,7 @@ Typical criteria after ACL reconstruction. Your plan is tailored to your surgery
 
 Your first two weeks
 
-## What to do *right now.*
+## What to do _right now._
 
 The early days shape the whole recovery. Drag through the timeline.
 
@@ -172,7 +172,7 @@ With your scan and our tests, you choose rehab first or surgery with prehab.
 
 Tap a card
 
-## Knee injury myths, *flipped.*
+## Knee injury myths, _flipped._
 
 Fast recovery promises and old advice cause a lot of re-injuries.
 
@@ -200,7 +200,7 @@ A brace may help early confidence but is not a substitute for training.
 
 At OptraCare
 
-## How we rehab *a knee injury.*
+## How we rehab _a knee injury._
 
 Criteria, not just calendar dates, decide when you move to the next stage.
 
@@ -240,7 +240,7 @@ Cutting, sport drills and testing against the other leg before full play.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges for different knee injuries, not promises.
 
@@ -258,11 +258,11 @@ Full sport
 
 Week 0481216+
 
-**Usually 4 to 8 sessions**over four to eight weeks. 
+**Usually 4 to 8 sessions**over four to eight weeks.
 
 Skip the small talk
 
-## Tell us about *your knee injury.*
+## Tell us about _your knee injury._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -292,7 +292,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -300,7 +300,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -310,11 +310,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 How do I know if I tore my ACL?
 
@@ -348,7 +348,7 @@ Can I play with a torn ACL?
 
 Some people return to straight-line sports with a well-rehabbed knee. Pivoting sports with a torn ACL risk further damage to the meniscus and cartilage, so we discuss it carefully.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Knee pain**Arthritis and everyday knee pain](knee-pain.html)[Treatment**Post-surgery rehab**Structured rehab after an operation](post-surgery-rehab.html)[Treatment**Strength and conditioning**Build a stronger leg](strength-and-conditioning.html)
 
@@ -358,7 +358,7 @@ Some people return to straight-line sports with a well-rehabbed knee. Pivoting s
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -376,7 +376,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

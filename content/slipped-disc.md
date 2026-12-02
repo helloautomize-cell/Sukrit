@@ -56,7 +56,7 @@ Try today: gentle walking and lying on your front for a few minutes if it eases 
 
 Before anything else
 
-## Is this disc problem *urgent?*
+## Is this disc problem _urgent?_
 
 Most disc problems are safe to treat with physiotherapy. A few signs need urgent care. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 MRI decoder
 
-## What your scan *actually says.*
+## What your scan _actually says._
 
 Radiology reports use words that sound frightening. Tap a word to read it in plain language. Most of these findings are common, and many are seen in people who have no pain at all.
 
@@ -106,7 +106,7 @@ A plain language guide. Always discuss your own report with your physio or docto
 
 A day with a sore disc
 
-## Protect it *without babying it.*
+## Protect it _without babying it._
 
 Discs like movement and dislike long bending. Drag through the day to see how to stay active without flaring it.
 
@@ -150,7 +150,7 @@ Find the position that eases your symptoms. A pillow under or between the knees 
 
 Tap a card
 
-## Disc myths, *flipped.*
+## Disc myths, _flipped._
 
 The words "slipped disc" make people afraid to move. Here is what really happens.
 
@@ -178,7 +178,7 @@ They are a normal part of ageing and often painless.
 
 At OptraCare
 
-## How we treat *a disc problem.*
+## How we treat _a disc problem._
 
 First calm it, then load it gradually, so the disc and the muscles around it grow stronger.
 
@@ -218,7 +218,7 @@ Sport, travel and heavier lifting with a flare-up plan.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Disc problems take patience. These are typical ranges, not promises.
 
@@ -236,11 +236,11 @@ Heavy lifting and sport
 
 Week 0481216+
 
-**Usually 6 to 8 sessions**over six to eight weeks. 
+**Usually 6 to 8 sessions**over six to eight weeks.
 
 Skip the small talk
 
-## Tell us about *your disc.*
+## Tell us about _your disc._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -270,7 +270,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -278,7 +278,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -288,11 +288,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can a slipped disc heal on its own?
 
@@ -330,7 +330,7 @@ Is yoga good for a slipped disc?
 
 Gentle yoga can help once the flare settles, especially poses that keep the spine long. Deep forward bends and strong twists are best left until later. Tell your instructor about the disc and show them your plan from us.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Sciatica**Pain running down the leg](sciatica.html)[Related condition**Back pain**Low back ache and flare-ups](back-pain.html)[Treatment**Strength and conditioning**Build a back you can trust](strength-and-conditioning.html)
 
@@ -340,7 +340,7 @@ Gentle yoga can help once the flare settles, especially poses that keep the spin
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -358,7 +358,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

@@ -5,7 +5,7 @@ meta_description: >-
   The same physiotherapy care at home for people who cannot travel, after
   surgery or a fall. Areas covered and how home visits work.
 nav_label: Home physiotherapy
-h1: 'Home physiotherapy the same care, in your own space.'
+h1: "Home physiotherapy the same care, in your own space."
 words_in_preview: 1668
 source_html: data/pages/home-physiotherapy.json
 ---
@@ -23,10 +23,10 @@ When getting to the clinic is hard, after surgery, with limited mobility, or for
 ![A physiotherapist assessing an older woman's shoulder](img/b1-05.webp)
 
 Session  
-45 to 60 min 
+45 to 60 min
 
 Areas  
-South and central Bangalore 
+South and central Bangalore
 
 Brings  
 Portable equipment
@@ -38,31 +38,28 @@ In one sentence Recovery should not stop because the clinic is hard to reach, so
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Book a home visit**
+1.  **Book a home visit**
     Message or call us. We check your needs, your area and a time that works for you and your family.
-2.  
-    **Your physio comes to you**
+2.  **Your physio comes to you**
     A physiotherapist arrives with portable equipment and assesses you in the space you actually live in.
-3.  
-    **Rehab in your space**
+3.  **Rehab in your space**
     Exercises are built around your home, your stairs and your routine, so they fit your real day.
 
 Independence
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b1-10.webp)**After surgery**](#)[![](img/b1-05.webp)**Older adults and balance**](#)[![](img/b2-07.webp)**Limited mobility**](#)[![](img/b1-07.webp)**Back pain flare-ups**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 50 min 
+**0**of 50 min
 
 0 to 5 minCheck-in with you and family
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 2/5*
 
@@ -184,7 +181,7 @@ Every plan is different. After surgery, your physio also follows your surgeon's 
 ## Home or clinic?
 
 |                    | Home visits                               | Clinic sessions                                    |
-|--------------------|-------------------------------------------|----------------------------------------------------|
+| ------------------ | ----------------------------------------- | -------------------------------------------------- |
 | Best when          | Travel is hard, painful or unsafe         | You can travel comfortably                         |
 | Equipment          | Portable kit, plus what is in your home   | Full rehab area, gym and technology like shockwave |
 | Real-life practice | Stairs, bathroom and bed in your own home | Simulated tasks in the clinic                      |
@@ -206,15 +203,15 @@ Message us on WhatsApp with your location and what you need, and we will confirm
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Which areas do you cover?
 
-We cover areas around Koramangala and nearby parts of south and central Bangalore. Message us with your location and we will confirm. 
+We cover areas around Koramangala and nearby parts of south and central Bangalore. Message us with your location and we will confirm.
 
 Is home physio as good as clinic physio?
 
@@ -230,11 +227,11 @@ Yes, and it often helps. Family can learn how to support exercises safely betwee
 
 How often will the physio visit?
 
-It depends on your needs. After surgery it is often two to three times a week at first, then less as you improve. 
+It depends on your needs. After surgery it is often two to three times a week at first, then less as you improve.
 
 Is there an extra charge for home visits?
 
-Home visits usually cost more than clinic sessions because of travel. We will tell you the fee before you book. 
+Home visits usually cost more than clinic sessions because of travel. We will tell you the fee before you book.
 
 Do I need a doctor's referral?
 
@@ -246,7 +243,7 @@ If anything worries us during a visit, we will tell you straight away and help y
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -258,7 +255,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -276,7 +273,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

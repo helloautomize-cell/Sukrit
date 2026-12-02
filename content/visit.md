@@ -1,6 +1,6 @@
 ---
 route: /visit/
-seo_title: 'Visit and Book | OptraCare, 80 Feet Road, Koramangala'
+seo_title: "Visit and Book | OptraCare, 80 Feet Road, Koramangala"
 meta_description: >-
   Find OptraCare above RBL Bank, 80 Feet Road, Koramangala. Hours, directions,
   parking, what to bring and how to book your first visit.
@@ -14,7 +14,7 @@ source_html: data/pages/visit.json
 
 **Open today**8 am to 8 pm
 
-# Come and see us.*Booking takes a minute.*
+# Come and see us._Booking takes a minute._
 
 One clinic, on the first floor above RBL Bank on 80 Feet Road, Koramangala. Message us on WhatsApp, call, or walk up the stairs. We will find you a time that works.
 
@@ -27,7 +27,7 @@ Landmark
 Above RBL Bank
 
 Hours  
-Mon to Sat, 8 am to 8 pm 
+Mon to Sat, 8 am to 8 pm
 
 ![The red building on 80 Feet Road with the Optra Care sign above RBL Bank](img/b2-02.webp)
 
@@ -35,7 +35,7 @@ Mon to Sat, 8 am to 8 pm
 
 Finding us
 
-## From the road to *reception.*
+## From the road to _reception._
 
 Five photos, taken at our door, so you know exactly what to look for on your first visit.
 
@@ -63,7 +63,7 @@ The Optra Care name runs across the first floor. If you can see it from the pave
 
 ### Take the stairs up
 
-The entrance stairs lead straight to the first floor. If stairs are hard for you, tell us when you book and we will help. 
+The entrance stairs lead straight to the first floor. If stairs are hard for you, tell us when you book and we will help.
 
 ![The reception and waiting area with wooden floor and chairs](img/b2-05.webp)05
 
@@ -73,7 +73,7 @@ Our team will welcome you, check your details and take you through to your physi
 
 Booking
 
-## Three ways in. *No forms.*
+## Three ways in. _No forms._
 
 [](#book)
 
@@ -100,8 +100,6 @@ Call during clinic hours and we will book you in on the call.
 Clinic hours
 
 ### Open now
-
-
 
 1.  **Mon**8 am to 8 pm
 2.  **Tue**8 am to 8 pm
@@ -133,7 +131,7 @@ You can book directly. No doctor's letter is needed to see a physiotherapist.
 
 Your first visit
 
-## From hello to a plan, *in about an hour.*
+## From hello to a plan, _in about an hour._
 
 1.  1Before**Message or call**
 
@@ -151,7 +149,7 @@ Your first visit
 
     What is wrong, what will help, how long it should take, and exercises to start today.
 
-Timings are a guide 
+Timings are a guide
 
 Simplified map, not to scale
 
@@ -163,13 +161,13 @@ Address
 
 Copy address
 
-- **First floor**Reached by stairs from the street. 
-- **Parking**Two-wheeler and street parking nearby. 
-- **Second space next door**Part of the same clinic. Reception will guide you. 
+- **First floor**Reached by stairs from the street.
+- **Parking**Two-wheeler and street parking nearby.
+- **Second space next door**Part of the same clinic. Reception will guide you.
 
 Visiting guide
 
-## Everything about your visit, *in one place.*
+## Everything about your visit, _in one place._
 
 How booking works, getting here, what happens on the day and after. If something is not answered here, message us and a real person will reply.
 
@@ -256,11 +254,11 @@ Your health information stays private. Your notes are only seen by the clinician
 
 Questions
 
-## Before you *come in.*
+## Before you _come in._
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need an appointment?
 
@@ -272,23 +270,23 @@ No. You can book directly with a physiotherapist. If you have seen a doctor, bri
 
 How long is the first appointment?
 
-Plan for about an hour. Follow-up sessions are usually shorter. 
+Plan for about an hour. Follow-up sessions are usually shorter.
 
 How can I pay?
 
-We accept common payment methods, including UPI and cards. 
+We accept common payment methods, including UPI and cards.
 
 Can I claim on health insurance?
 
-Some policies cover outpatient physiotherapy. We can give you an itemised receipt to submit to your insurer. 
+Some policies cover outpatient physiotherapy. We can give you an itemised receipt to submit to your insurer.
 
 What if I need to cancel or move my time?
 
-Message us on WhatsApp as early as you can, and we will find another time. 
+Message us on WhatsApp as early as you can, and we will find another time.
 
 Which languages do your physios speak?
 
-Our team speaks English and other local languages. Tell us your preference when you book. 
+Our team speaks English and other local languages. Tell us your preference when you book.
 
 Can someone come with me?
 

@@ -5,7 +5,7 @@ meta_description: >-
   Manual therapy, exercise therapy, dry needling, shockwave, cold laser,
   insoles, home visits and more. See what each does and who it suits.
 nav_label: Treatments
-h1: 'Hands, tools and training.'
+h1: "Hands, tools and training."
 words_in_preview: 1718
 source_html: data/pages/treatments.json
 ---
@@ -14,7 +14,7 @@ source_html: data/pages/treatments.json
 
 9 treatments one plan
 
-# Hands, tools and *training.*
+# Hands, tools and _training._
 
 No single machine fixes pain. We combine hands-on care, the right technology and exercise you can keep doing, chosen for your body after a proper assessment.
 
@@ -34,7 +34,7 @@ No single machine fixes pain. We combine hands-on care, the right technology and
 
 Treatment finder
 
-## Tell us two things. *See what usually helps.*
+## Tell us two things. _See what usually helps._
 
 **Where is it?**
 
@@ -64,7 +64,7 @@ A guide only. Your physio chooses after your assessment.
 
 All treatments
 
-## What each one *actually does.*
+## What each one _actually does._
 
 All
 
@@ -78,7 +78,7 @@ At home
 
 Why we always add exercise
 
-## Treatment calms it. *Strength keeps it away.*
+## Treatment calms it. _Strength keeps it away._
 
 Hands-on care and technology ease pain fast. Exercise is what stops it coming back. Drag the line to see both halves of your plan.
 
@@ -90,7 +90,7 @@ Calm itLaser, manual therapy, needling Build itExercise, strength, routine
 
 Inside the clinic
 
-## The tools, *explained simply.*
+## The tools, _explained simply._
 
 ![Treatment bays at the clinic](img/b1-15.webp)**Shockwave**Sound waves that wake up slow-healing tendons, like a stubborn heel or elbow.
 
@@ -112,7 +112,7 @@ Home physiotherapy
 
 KoramangalaHSR LayoutBTM LayoutEjipuraIndiranagar
 
-For people who can't travel, like after surgery or for older parents. 
+For people who can't travel, like after surgery or for older parents.
 
 Post-surgery rehab
 
@@ -122,7 +122,7 @@ Post-surgery rehab
 
 Safe by design
 
-## We check first. *Every time.*
+## We check first. _Every time._
 
 Some treatments are not right for everyone. Before needling, shockwave or laser, your physio asks about:
 
@@ -135,7 +135,7 @@ Some treatments are not right for everyone. Before needling, shockwave or laser,
 
 The complete guide
 
-## How we choose *the right treatment for you.*
+## How we choose _the right treatment for you._
 
 Nine treatments, one plan. Here is what each one does, how they fit together and what to expect from a course of care at OptraCare.
 
@@ -150,7 +150,7 @@ On this page
 Each treatment has a job. Some calm pain so you can move, and some build the strength that stops pain coming back. Most plans use two or three of them together.
 
 |                           | What it does                                                                      | Feels like                                                | Often used for                                        |
-|---------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------|-------------------------------------------------------|
+| ------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------- | ----------------------------------------------------- |
 | Manual therapy            | Joint mobilisation and soft tissue work to ease pain and free stiff joints        | Firm but comfortable pressure and gentle stretching       | Back pain, neck pain, frozen shoulder, stiff joints   |
 | Dry needling              | Fine sterile needles that release tight knots in a muscle                         | A quick twitch or dull ache that settles within a day     | Muscle knots, neck and shoulder tension, tennis elbow |
 | Exercise therapy          | Exercises chosen for your body that build strength and control, step by step      | Hard work in a good way. We start easy and progress       | Back pain, knee pain, after injury, posture           |
@@ -232,7 +232,7 @@ All nine treatments are available at our Koramangala clinic, above RBL Bank on 8
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -242,11 +242,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can I choose a treatment myself?
 
@@ -274,7 +274,7 @@ No. You can book directly with us. If you have reports or a surgeon's plan, brin
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -292,7 +292,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

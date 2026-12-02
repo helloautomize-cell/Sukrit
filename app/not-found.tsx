@@ -29,14 +29,20 @@ const tips = [
 ] as const;
 
 export default function NotFound() {
-  const message = encodeURIComponent("Hello OptraCare, I cannot find a page on your website. Can you help me?");
+  const message = encodeURIComponent(
+    "Hello OptraCare, I cannot find a page on your website. Can you help me?",
+  );
   return (
     <main id="top">
       <section className="nf">
         <Breadcrumbs items={[{ label: "Page not found" }]} />
         <svg className="nf-art" viewBox="0 0 560 240" role="img" aria-label="404">
-          <text x="0" y="200">4</text>
-          <text x="378" y="200">4</text>
+          <text x="0" y="200">
+            4
+          </text>
+          <text x="378" y="200">
+            4
+          </text>
           <ellipse className="nf-sh" cx="280" cy="214" rx="64" ry="9" fill="#000" />
           <g className="nf-ball">
             <circle cx="280" cy="140" r="72" fill="#5FE07A" />
@@ -82,7 +88,13 @@ export default function NotFound() {
       <section className="nf-tip" aria-label="Helpful pages">
         {tips.map(([title, text, href, image]) => (
           <Link prefetch={false} href={href} key={href}>
-            <Image src={image} alt="" width={420} height={260} sizes="(max-width: 800px) 100vw, 33vw" />
+            <Image
+              src={image}
+              alt=""
+              width={420}
+              height={260}
+              sizes="(max-width: 800px) 100vw, 33vw"
+            />
             <b>{title}</b>
             <small>{text}</small>
           </Link>

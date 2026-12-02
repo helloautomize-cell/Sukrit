@@ -31,9 +31,11 @@ export function Analytics() {
 
   useEffect(() => {
     window.dataLayer = window.dataLayer || [];
-    window.gtag = window.gtag || ((...args: unknown[]) => {
-      window.dataLayer?.push(args as unknown as Record<string, unknown>);
-    });
+    window.gtag =
+      window.gtag ||
+      ((...args: unknown[]) => {
+        window.dataLayer?.push(args as unknown as Record<string, unknown>);
+      });
     window.gtag("consent", "update", {
       analytics_storage: consent.analytics ? "granted" : "denied",
       ad_storage: "denied",
@@ -59,8 +61,10 @@ export function Analytics() {
       const href = target instanceof HTMLAnchorElement ? target.href : "";
       if (href.startsWith("tel:")) emit("call_click", { placement: placement(target) });
       else if (href.includes("wa.me")) emit("whatsapp_click", { placement: placement(target) });
-      else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps")) emit("directions_click", { placement: placement(target) });
-      else if (href.includes("#book") || href.includes("#callback")) emit("book_click", { placement: placement(target) });
+      else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps"))
+        emit("directions_click", { placement: placement(target) });
+      else if (href.includes("#book") || href.includes("#callback"))
+        emit("book_click", { placement: placement(target) });
     };
     document.addEventListener("click", click, true);
     return () => document.removeEventListener("click", click, true);

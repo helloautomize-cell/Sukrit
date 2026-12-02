@@ -14,7 +14,9 @@ export type PreviewPageAssets = {
 export function getPreviewAssets(slug: string): PreviewPageAssets {
   const cached = cache.get(slug);
   if (cached) return cached;
-  const assets = JSON.parse(fs.readFileSync(path.join(pagesDir, `${slug}.json`), "utf8")) as PreviewPageAssets;
+  const assets = JSON.parse(
+    fs.readFileSync(path.join(pagesDir, `${slug}.json`), "utf8"),
+  ) as PreviewPageAssets;
   cache.set(slug, assets);
   return assets;
 }

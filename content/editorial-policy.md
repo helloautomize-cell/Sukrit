@@ -14,7 +14,7 @@ source_html: data/pages/editorial-policy.json
 
 Legal and trust
 
-# How we *write.*
+# How we _write._
 
 Every page on this site is written for one reader: a person in pain who wants a straight answer. This is how we keep that promise.
 
@@ -22,15 +22,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***Plain words, real facts**
+_1_**Plain words, real facts**
 
 No miracle cures, no "best clinic" claims, no paid reviews.
 
-*2***Checked by a physio**
+_2_**Checked by a physio**
 
 Clinical pages are reviewed by our lead physiotherapist before they go live.
 
-*3***Real photos**
+_3_**Real photos**
 
 Every photo of the clinic and team is real. No stock models pretending to be us.
 
@@ -83,7 +83,7 @@ We do not accept payment or sponsorship for content, and we do not promote brand
 
 To report an error or ask about a page: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

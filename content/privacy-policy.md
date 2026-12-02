@@ -14,7 +14,7 @@ source_html: data/pages/privacy-policy.json
 
 Legal and trust
 
-# Privacy *policy.*
+# Privacy _policy._
 
 What we collect when you book or visit, why we need it, and how you stay in control of it. Written to follow the Digital Personal Data Protection Act, 2023.
 
@@ -22,15 +22,15 @@ Last updated 5 min readPlain language
 
 ## The short version
 
-*1***Nothing is stored by this website**
+_1_**Nothing is stored by this website**
 
 You book on WhatsApp or by phone. The site has no form that saves your details.
 
-*2***Used only for your care**
+_2_**Used only for your care**
 
 Your details are used to arrange sessions, treat you and reply to you. Never sold, never used for ads.
 
-*3***You stay in control**
+_3_**You stay in control**
 
 Ask to see, correct or delete your data at any time, and withdraw consent as easily as you gave it.
 
@@ -53,7 +53,7 @@ This policy covers this website, booking on WhatsApp or by phone, and home visit
 ## 02What we collect, and why
 
 | Where                                     | What                                                                                                          | Why                                                     |
-|-------------------------------------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
 | Booking on WhatsApp or by phone           | Your name, phone number, what hurts, and a time that suits you                                                | To arrange your session and reply to you                |
 | At the clinic or a home visit             | Health history, assessment findings, scan or surgery reports you share, your exercise plan and progress notes | To assess you, treat you safely and track your recovery |
 | Home visits                               | Your address and directions to your home                                                                      | So the physiotherapist can reach you                    |
@@ -74,7 +74,7 @@ Sometimes a short video of you squatting, running or lifting helps us see how yo
 
 ## 05Cookies and analytics
 
-The site uses only the storage it needs to work, such as remembering your text size choice. Google Analytics loads only after you allow it on the cookie banner, and you can change your choice any time from Cookie settings in the footer. 
+The site uses only the storage it needs to work, such as remembering your text size choice. Google Analytics loads only after you allow it on the cookie banner, and you can change your choice any time from Cookie settings in the footer.
 
 The Google map is a third-party embed. It loads when you scroll to it and sets its own cookies under Google's policy.
 
@@ -85,7 +85,7 @@ The Google map is a third-party embed. It loads when you scroll to it and sets i
 - Your insurer or employer scheme, only if you ask us to support a claim.
 - Authorities, only when the law requires it.
 
-Service providers who help run the website  process data only on our instructions.
+Service providers who help run the website process data only on our instructions.
 
 ## 07How long we keep it
 
@@ -114,7 +114,7 @@ We protect records with access controls, passwords and secure storage . If a bre
 
 Privacy contact: Sukrit Debnath, Co-founder , [+91 95913 67577](tel:+919591367577), . When we change this policy, we update the date at the top. For important changes, we show a notice on the website.
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

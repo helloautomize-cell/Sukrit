@@ -5,7 +5,7 @@ meta_description: >-
   Physio-led strength and conditioning to make you harder to injure and better
   at your sport. Testing, programmes and coaching.
 nav_label: Strength & conditioning
-h1: 'Strength & conditioning harder to injure, better at your sport.'
+h1: "Strength & conditioning harder to injure, better at your sport."
 words_in_preview: 1739
 source_html: data/pages/strength-and-conditioning.json
 ---
@@ -23,10 +23,10 @@ Gym-based training planned by a physiotherapist, so you get stronger, faster and
 ![A physiotherapist guiding a plank exercise with suspension straps](img/b1-16.webp)
 
 Session  
-45 to 60 min 
+45 to 60 min
 
 Course  
-8 to 12 week blocks 
+8 to 12 week blocks
 
 Feels like  
 A good, hard training session
@@ -38,31 +38,28 @@ In one sentence The best way to avoid the next injury is to build a body that ca
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Test how you move**
+1.  **Test how you move**
     We test strength, power, balance and movement quality, and compare your left and right sides.
-2.  
-    **Load builds week by week**
+2.  **Load builds week by week**
     Your programme adds weight, speed and difficulty in planned steps, with lighter weeks so your body can adapt.
-3.  
-    **Stronger, harder to injure**
+3.  **Stronger, harder to injure**
     You finish with strength to spare, good technique, and numbers that show it.
 
 Robustness
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b1-16.webp)**Returning to sport**](#)[![](img/b1-10.webp)**Recurring injuries**](#)[![](img/b2-06.webp)**Runners**](#)[![](img/b1-12.webp)**Getting stronger safely**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 60 min 
+**0**of 60 min
 
 0 to 10 minMovement prep
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 3/5*
 
@@ -183,7 +180,7 @@ These are tracked over time, so you can see the change for yourself.
 There are many ways to get stronger. The difference is in how the training is planned and who is watching.
 
 |                | Physio-led S&C                                            | Gym on your own                      | Group fitness class           |
-|----------------|-----------------------------------------------------------|--------------------------------------|-------------------------------|
+| -------------- | --------------------------------------------------------- | ------------------------------------ | ----------------------------- |
 | Starts with    | Testing your strength and past injuries                   | Whatever programme you find          | The same workout for everyone |
 | Coaching       | One to one, every rep checked                             | None                                 | Shared between the group      |
 | Injury history | Planned around it                                         | Often ignored                        | Rarely considered             |
@@ -205,7 +202,7 @@ If you are coming back from an injury, keep getting hurt, or simply want to get 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -215,11 +212,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 How is this different from a personal trainer?
 
@@ -251,11 +248,11 @@ No. We teach every lift from the start and only add weight when your technique i
 
 Can you work with my coach?
 
-Yes, with your permission we can share your plan and progress so your training and sport stay in step. 
+Yes, with your permission we can share your plan and progress so your training and sport stay in step.
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -267,7 +264,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -285,7 +282,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

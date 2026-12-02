@@ -56,7 +56,7 @@ Try today: keep walking, avoid long sitting, and skip heavy hinges for now.
 
 Before anything else
 
-## Is this gym injury *serious?*
+## Is this gym injury _serious?_
 
 Most gym tweaks are safe to treat with us. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Why lifters *get hurt.*
+## Why lifters _get hurt._
 
 Gym injuries usually come from the same three things.
 
@@ -108,7 +108,7 @@ Poor sleep, low food intake and training the same body part too often leave tiss
 
 Smart swaps
 
-## Train around it, *not through it.*
+## Train around it, _not through it._
 
 Tap the lift that hurts to see a common swap that usually keeps you training while the injury settles. You keep your strength and your routine.
 
@@ -130,7 +130,7 @@ Common swaps only. We tailor them to your injury and goals.
 
 Training around an injury
 
-## You do not have *to stop.*
+## You do not have _to stop._
 
 Drag through a training week to see how we adjust it.
 
@@ -174,7 +174,7 @@ Sleep, protein and an easy walk.
 
 Tap a card
 
-## Gym myths, *flipped.*
+## Gym myths, _flipped._
 
 Fear of lifting causes more harm than lifting itself.
 
@@ -202,7 +202,7 @@ Load and recovery matter as much as form.
 
 At OptraCare
 
-## How we treat *lifters.*
+## How we treat _lifters._
 
 We speak your language: sets, reps, RPE and programmes.
 
@@ -242,7 +242,7 @@ Return to your normal programme with smarter load management.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges, not promises.
 
@@ -260,11 +260,11 @@ Back to full load
 
 Week 0481216+
 
-**Usually 2 to 4 sessions**over two to four weeks. 
+**Usually 2 to 4 sessions**over two to four weeks.
 
 Skip the small talk
 
-## Tell us about *your gym injury.*
+## Tell us about _your gym injury._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -294,7 +294,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -302,7 +302,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -312,11 +312,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I stop going to the gym?
 
@@ -366,7 +366,7 @@ Can you work with my coach or trainer?
 
 Yes. With your permission we share the plan with your coach, so your programme and rehab work together instead of against each other.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Back pain**Low back ache and flare-ups](back-pain.html)[Related condition**Shoulder injuries**Dislocation, rotator cuff, impingement](shoulder-injuries.html)[Treatment**Strength and conditioning**Train smarter](strength-and-conditioning.html)
 
@@ -376,7 +376,7 @@ Yes. With your permission we share the plan with your coach, so your programme a
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -394,7 +394,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

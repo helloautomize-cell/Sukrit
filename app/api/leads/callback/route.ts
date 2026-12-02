@@ -6,7 +6,10 @@ export async function POST(request: Request) {
   if (String(formData.get("company") || "").trim()) return new NextResponse(null, { status: 204 });
   const parsed = parseCallbackForm(formData);
   if (!parsed.success) {
-    return NextResponse.json({ error: "Please check the form details and try again." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Please check the form details and try again." },
+      { status: 400 },
+    );
   }
   return NextResponse.redirect(waUrl(callbackMessage(parsed.data)), 303);
 }

@@ -5,7 +5,7 @@ meta_description: >-
   Rehab after knee, hip, shoulder and spine surgery, week by week, in line with
   your surgeon's plan. Includes prehab before surgery.
 nav_label: Post-surgery rehab
-h1: 'Post-surgery rehab your surgeon''s plan, week by week.'
+h1: "Post-surgery rehab your surgeon's plan, week by week."
 words_in_preview: 2074
 source_html: data/pages/post-surgery-rehab.json
 ---
@@ -23,10 +23,10 @@ Surgery fixes the structure. Rehab gets it working again. We follow your surgeon
 ![A physiotherapist assessing a patient's knee on a treatment bed](img/b1-10.webp)
 
 Session  
-45 min 
+45 min
 
 Course  
-Usually 8 to 24 weeks 
+Usually 8 to 24 weeks
 
 Starts  
 Often within days of surgery
@@ -38,31 +38,28 @@ In one sentence The operation is only half the job, and what you do in the weeks
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Protect and settle**
+1.  **Protect and settle**
     In the first weeks we control swelling and pain, protect the repair and get the joint moving gently.
-2.  
-    **Bend and strengthen**
+2.  **Bend and strengthen**
     Range of movement returns step by step, and strength work starts as soon as your surgeon allows.
-3.  
-    **Back to life**
+3.  **Back to life**
     Walking, stairs, work and sport come back in stages, each one unlocked by tests rather than guesswork.
 
 Function
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b1-10.webp)**ACL reconstruction**](#)[![](img/b1-05.webp)**Knee replacement**](#)[![](img/b2-09.webp)**Shoulder repair**](#)[![](img/b1-07.webp)**Fracture recovery**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 45 min 
+**0**of 45 min
 
 0 to 5 minCheck swelling, wound and pain
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 3/5*
 
@@ -130,7 +127,7 @@ Your discharge summary, operation notes, any rehab protocol or exercise sheet fr
 Every operation heals on its own clock. These are typical ranges we see when rehab is done well. Your surgeon's protocol always comes first, and we adjust to it.
 
 |                    | Walking unaided | Driving      | Desk work    | Sport or heavy work        |
-|--------------------|-----------------|--------------|--------------|----------------------------|
+| ------------------ | --------------- | ------------ | ------------ | -------------------------- |
 | Knee replacement   | 2 to 6 weeks    | 4 to 6 weeks | 4 to 8 weeks | 3 to 6 months (low impact) |
 | ACL reconstruction | 2 to 4 weeks    | 2 to 6 weeks | 1 to 3 weeks | 9 to 12 months             |
 | Hip replacement    | 2 to 6 weeks    | 4 to 6 weeks | 3 to 6 weeks | 3 to 6 months (low impact) |
@@ -232,7 +229,7 @@ Hitting these milestones on time keeps your recovery on track. If one is lagging
 There is more than one way to do rehab. The right choice depends on your surgery, your support at home and how easily you can travel.
 
 |             | Clinic rehab                     | Home visits                              | Exercise sheet only       |
-|-------------|----------------------------------|------------------------------------------|---------------------------|
+| ----------- | -------------------------------- | ---------------------------------------- | ------------------------- |
 | Best for    | Most people once they can travel | The first weeks, or when travel is hard  | Very minor procedures     |
 | Equipment   | Full rehab area and gym          | What we bring, and what you have at home | None                      |
 | Supervision | One to one, every session        | One to one, every session                | Little or none            |
@@ -259,7 +256,7 @@ If you have surgery coming up or have just had it, message us. Starting rehab at
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -269,19 +266,19 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 How soon after surgery should I start?
 
-Often within days, sometimes the next day for a knee or hip replacement. Your surgeon decides the timing, and we follow their protocol. 
+Often within days, sometimes the next day for a knee or hip replacement. Your surgeon decides the timing, and we follow their protocol.
 
 Can you come to my home after surgery?
 
-Yes. If getting to the clinic is hard in the early weeks, we can start with home visits and move to the clinic when you are ready. 
+Yes. If getting to the clinic is hard in the early weeks, we can start with home visits and move to the clinic when you are ready.
 
 Do I need a letter from my surgeon?
 
@@ -305,11 +302,11 @@ Please do not. Feeling fine is not the same as being strong. Weak muscles around
 
 Will you talk to my surgeon?
 
-Yes, if you would like us to. We can share progress and raise any concerns. 
+Yes, if you would like us to. We can share progress and raise any concerns.
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -321,7 +318,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -339,7 +336,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

@@ -12,7 +12,7 @@ source_html: data/pages/terms-of-use.json
 
 Legal and trust
 
-# Terms of *use.*
+# Terms of _use._
 
 The simple rules for using this website. If something here is unclear, ask us and we will explain it in plain words.
 
@@ -20,15 +20,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***Information, not a diagnosis**
+_1_**Information, not a diagnosis**
 
 The site explains conditions and care. Only an assessment can tell you what is going on.
 
-*2***Booking is confirmed by a reply**
+_2_**Booking is confirmed by a reply**
 
 A request becomes an appointment once we reply with a time.
 
-*3***Our content is ours**
+_3_**Our content is ours**
 
 Share links and print pages for yourself. Ask before reusing text or photos.
 
@@ -72,13 +72,13 @@ The site links to WhatsApp, Google Maps and other services. We are not responsib
 
 ## 07Limits of liability
 
-We work to keep the site accurate and current, but cannot promise it is free of errors at all times. To the extent the law allows, the clinic is not liable for loss caused by relying on the site instead of an assessment. 
+We work to keep the site accurate and current, but cannot promise it is free of errors at all times. To the extent the law allows, the clinic is not liable for loss caused by relying on the site instead of an assessment.
 
 ## 08Governing law and contact
 
-These terms are governed by the laws of India. Courts in Bengaluru, Karnataka, have jurisdiction.  Questions about these terms: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
+These terms are governed by the laws of India. Courts in Bengaluru, Karnataka, have jurisdiction. Questions about these terms: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

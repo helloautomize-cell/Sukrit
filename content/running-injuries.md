@@ -5,14 +5,14 @@ meta_description: >-
   Runner's knee, shin splints, heel and Achilles pain. Gait checks, load
   planning and strength work to keep you running. Koramangala.
 nav_label: Running injuries
-h1: 'Love running, hate the niggles?'
+h1: "Love running, hate the niggles?"
 words_in_preview: 1799
 source_html: data/pages/running-injuries.json
 ---
 
 [Home](index.html)/[Sports Physio](sports-physiotherapy.html)/Running injuries
 
-# Love running,*hate the niggles?*
+# Love running,_hate the niggles?_
 
 Runner's knee, shin splints, heel pain and Achilles trouble stop more runners than anything else. Almost all of them come from doing a bit too much, too soon. Pick the one that sounds like yours.
 
@@ -56,7 +56,7 @@ Try today: cut your long run by a third and add hip and thigh strength twice a w
 
 Before anything else
 
-## Is this running pain *more than a niggle?*
+## Is this running pain _more than a niggle?_
 
 Most running pain is load related and safe to treat. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Why runners *get hurt.*
+## Why runners _get hurt._
 
 Running injuries are rarely bad luck. They follow a pattern.
 
@@ -108,7 +108,7 @@ Shoes and running style get the blame, but they are rarely the main cause. We lo
 
 The 10 percent check
 
-## Did you do *too much, too soon?*
+## Did you do _too much, too soon?_
 
 Most running injuries follow a sudden jump in training. Tap the change you made in the last month to see why it matters and what we would do.
 
@@ -130,7 +130,7 @@ General guidance. Your assessment shapes the plan.
 
 A smarter running week
 
-## Keep running *while you recover.*
+## Keep running _while you recover._
 
 Drag through the week to see how we rebuild a runner.
 
@@ -174,7 +174,7 @@ Sleep and food are when tissues actually adapt.
 
 Tap a card
 
-## Running myths, *flipped.*
+## Running myths, _flipped._
 
 Most advice runners get in the park is wrong.
 
@@ -202,7 +202,7 @@ Changing your form is only worth it for specific problems.
 
 At OptraCare
 
-## How we treat *runners.*
+## How we treat _runners._
 
 We look at the person, the training and the tissue.
 
@@ -242,7 +242,7 @@ Build mileage, speed work and hills back in safely.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges, not promises.
 
@@ -260,11 +260,11 @@ Full training
 
 Week 0481216+
 
-**Usually 3 to 5 sessions**over three to six weeks. 
+**Usually 3 to 5 sessions**over three to six weeks.
 
 Skip the small talk
 
-## Tell us about *your running injury.*
+## Tell us about _your running injury._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -294,7 +294,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -302,7 +302,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -312,11 +312,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can I keep running?
 
@@ -366,7 +366,7 @@ Do you treat walkers too?
 
 Yes. Many of the same injuries affect people who walk long distances or trek.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Knee pain**Arthritis and everyday knee pain](knee-pain.html)[Related condition**Ankle sprain**Rolled ankles that keep giving way](ankle-sprain.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)
 
@@ -376,7 +376,7 @@ Yes. Many of the same injuries affect people who walk long distances or trek.
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -394,7 +394,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

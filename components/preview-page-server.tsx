@@ -13,7 +13,16 @@ export function PreviewPage({ slug }: { slug: string }) {
   const imageSizes = priorityImage ? attr(priorityImage, "sizes") : "";
   return (
     <>
-      {imageSrc ? <link rel="preload" as="image" href={imageSrc} imageSrcSet={imageSrcset || undefined} imageSizes={imageSizes || undefined} fetchPriority="high" /> : null}
+      {imageSrc ? (
+        <link
+          rel="preload"
+          as="image"
+          href={imageSrc}
+          imageSrcSet={imageSrcset || undefined}
+          imageSizes={imageSizes || undefined}
+          fetchPriority="high"
+        />
+      ) : null}
       <style dangerouslySetInnerHTML={{ __html: assets.css }} />
       <main id="top" dangerouslySetInnerHTML={{ __html: assets.html }} />
       <div dangerouslySetInnerHTML={{ __html: assets.symbols }} />

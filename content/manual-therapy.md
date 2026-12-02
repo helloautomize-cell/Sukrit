@@ -23,7 +23,7 @@ Your physio uses precise, gentle movements on your joints and muscles to ease pa
 ![A physiotherapist moves an older patient's shoulder through its range](img/b2-07.webp)
 
 Session  
-30 to 45 min 
+30 to 45 min
 
 Feels like  
 Firm, comfortable pressure
@@ -38,31 +38,28 @@ In one sentence Manual therapy uses skilled, gentle movements of your joints and
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **A stiff joint**
+1.  **A stiff joint**
     The joint has lost its glide. The tissue around it is tight, so it only moves a little before it hurts.
-2.  
-    **Gentle glides**
+2.  **Gentle glides**
     Your physio moves the joint in small, rhythmic glides. These calm pain and stretch the tight tissue around it.
-3.  
-    **Movement comes back**
+3.  **Movement comes back**
     The joint moves further with less pain. Exercises then keep that new range for good.
 
 Range of motion
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b1-07.webp)**Back pain**](#)[![](img/b1-04.webp)**Neck stiffness**](#)[![](img/b2-09.webp)**Frozen shoulder**](#)[![](img/b1-10.webp)**Stiffness after surgery**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 40 min 
+**0**of 40 min
 
 0 to 10 minAssessment
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 2/5*
 
@@ -183,7 +180,7 @@ Mild soreness, like after a good stretch, is normal and fades within a day.
 Many kinds of hands-on treatment look similar from the outside. The difference is in who does it, how they decide what to do and what happens around it. Here is how physiotherapy manual therapy compares with two things people often try first.
 
 |                    | Physio manual therapy                           | Massage                               | Self-stretching at home        |
-|--------------------|-------------------------------------------------|---------------------------------------|--------------------------------|
+| ------------------ | ----------------------------------------------- | ------------------------------------- | ------------------------------ |
 | Starts with        | A full assessment of joints, muscles and nerves | Your description of where it is tight | Advice from friends or videos  |
 | Main target        | The joint or tissue that is actually stiff      | Mostly the muscles                    | Whatever feels tight           |
 | What comes with it | Exercises and a plan to keep the gains          | Usually nothing after the session     | Depends on what you find       |
@@ -205,7 +202,7 @@ If stiffness or pain is limiting how you move, book an assessment. We will show 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -215,11 +212,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Is manual therapy the same as a massage?
 
@@ -255,7 +252,7 @@ Loose, comfortable clothes. A vest top helps for the neck and shoulders, and sho
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -267,7 +264,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -285,7 +282,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

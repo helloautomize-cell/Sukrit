@@ -23,10 +23,10 @@ Exercises chosen for your body, your pain and your goals, and progressed week by
 ![A physiotherapist guiding a patient through a wall squat with an exercise ball](img/b1-12.webp)
 
 Session  
-30 to 45 min 
+30 to 45 min
 
 Course  
-4 to 8 weeks, plus home work 
+4 to 8 weeks, plus home work
 
 Feels like  
 Hard work, in a good way
@@ -38,31 +38,28 @@ In one sentence Pain often means your body is being asked for more than it can h
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Find the gap**
+1.  **Find the gap**
     Your physio tests your strength, movement and control to see where your body falls short of what your day asks of it.
-2.  
-    **Small steps up**
+2.  **Small steps up**
     You start with exercises you can do comfortably, then add a little more load, range or speed each week.
-3.  
-    **Above the line**
+3.  **Above the line**
     Once your body can handle more than your everyday demand, pain has less reason to show up, and flare-ups get rarer.
 
 Strength
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b1-07.webp)**Lower back pain**](#)[![](img/b1-10.webp)**Knee pain**](#)[![](img/b1-04.webp)**Neck and posture**](#)[![](img/b1-16.webp)**Getting back after injury**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 40 min 
+**0**of 40 min
 
 0 to 5 minCheck-in and review
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 3/5*
 
@@ -179,7 +176,7 @@ The next morning is the real test. If you feel the same or better than the day b
 Exercise is not the only way to treat pain, but it is the one that tends to keep working after treatment stops.
 
 |                   | Exercise therapy                              | Rest                                       | Passive treatment only                   |
-|-------------------|-----------------------------------------------|--------------------------------------------|------------------------------------------|
+| ----------------- | --------------------------------------------- | ------------------------------------------ | ---------------------------------------- |
 | What it does      | Raises what your body can handle              | Lowers the load for a while                | Eases pain in the short term             |
 | How long it lasts | Builds over weeks and stays if you keep going | Pain often returns when you get busy again | Effect usually fades within days         |
 | Your part         | Active. You do the work, we guide it          | Waiting                                    | Lying still while someone treats you     |
@@ -201,7 +198,7 @@ If pain keeps coming back, or you want to get stronger after an injury, book an 
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -211,11 +208,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 I have pain. Won't exercise make it worse?
 
@@ -251,7 +248,7 @@ Yes, and they often benefit the most. Strength and balance training help with jo
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -263,7 +260,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -281,7 +278,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

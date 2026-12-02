@@ -12,8 +12,14 @@ const trustBadgeSchema = z.object({
 const dayHoursSchema = z.object({
   day: z.enum(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]),
   shortDay: z.string().min(3).max(3),
-  opens: z.string().regex(/^\d{2}:\d{2}$/).nullable(),
-  closes: z.string().regex(/^\d{2}:\d{2}$/).nullable(),
+  opens: z
+    .string()
+    .regex(/^\d{2}:\d{2}$/)
+    .nullable(),
+  closes: z
+    .string()
+    .regex(/^\d{2}:\d{2}$/)
+    .nullable(),
   closed: z.boolean(),
   confirmed: z.boolean(),
 });
@@ -88,15 +94,22 @@ export const siteSchema = z.object({
   }),
   trustBadges: z.array(trustBadgeSchema).length(5),
   legalLastUpdated: optionalFact,
-  serviceArea: optionalFact,
+  serviceArea: z.array(z.string().min(1)),
   agencyCredit: z.object({
-    beforeLink: z.literal("Built & Marketed by "),
+    beforeLink: z.literal("Powered by "),
     name: z.literal("Automize Media Labs"),
     href: z.literal("https://www.automizemedialabs.com/"),
   }),
 });
 
-const mondayToSaturday = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
+const mondayToSaturday = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+] as const;
 const shortDays = {
   Monday: "Mon",
   Tuesday: "Tue",
@@ -126,16 +139,16 @@ export const site = siteSchema.parse({
     note: "One clinic in Koramangala. The second room next door belongs to the same clinic; there is no other branch.",
   },
   geo: {
-    latitude: null,
-    longitude: null,
-    confirmation: "",
+    latitude: 12.9332433,
+    longitude: 77.6311646,
+    confirmation: "Pin resolved from the Google Business listing",
   },
   contact: {
     phoneDisplay: "+91 95913 67577",
     phoneE164: "+919591367577",
     whatsappDigits: "919591367577",
-    confirmed: false,
-    email: "",
+    confirmed: true,
+    email: "info@optracare.com",
   },
   hours: [
     ...mondayToSaturday.map((day) => ({
@@ -144,7 +157,7 @@ export const site = siteSchema.parse({
       opens: "08:00",
       closes: "20:00",
       closed: false,
-      confirmed: false,
+      confirmed: true,
     })),
     {
       day: "Sunday" as const,
@@ -152,11 +165,11 @@ export const site = siteSchema.parse({
       opens: null,
       closes: null,
       closed: true,
-      confirmed: false,
+      confirmed: true,
     },
   ],
   hoursDisplay: "Monday to Saturday, 8 am to 8 pm. Sunday closed.",
-  hoursConfirmed: false,
+  hoursConfirmed: true,
   emergency: {
     label: "Medical emergency? Call 108 or 112.",
     numbers: ["108", "112"],
@@ -168,13 +181,13 @@ export const site = siteSchema.parse({
       role: "Co-founder and Chief Physiotherapist",
       professionalTitle: "Physiotherapist",
       registration: "",
-      languages: "",
+      languages: "English",
     },
     otherNames: "",
   },
   founding: {
-    year: "",
-    experienceYears: "",
+    year: "2014",
+    experienceYears: "17",
   },
   social: {
     instagramHandle: "optracare",
@@ -191,19 +204,46 @@ export const site = siteSchema.parse({
   offer: {
     percent: 25,
     label: "25% Off your first session",
-    terms: "",
+    terms:
+      "Valid for new patients on their first session only. One offer per patient. Cannot be combined with other discounts or offers. Mention the offer when booking to claim it. The clinic reserves the right to modify or withdraw the offer at any time.",
   },
   trustBadges: [
-    { id: "rating", label: "4.9★ Google rating", confirmed: false, enabled: true },
+    { id: "rating", label: "4.9★ Google rating", confirmed: true, enabled: true },
     { id: "certified", label: "Certified MSK physios", confirmed: true, enabled: true },
     { id: "same-day", label: "Same-day appointments", confirmed: true, enabled: true },
-    { id: "patients", label: "4000+ patients recovered", confirmed: false, enabled: true },
+    { id: "patients", label: "4000+ patients recovered", confirmed: true, enabled: true },
     { id: "no-referral", label: "No referral needed", confirmed: true, enabled: true },
   ],
   legalLastUpdated: "27 Nov 2026",
-  serviceArea: "",
+  serviceArea: [
+    "Bengaluru",
+    "Koramangala",
+    "HSR Layout",
+    "BTM Layout",
+    "Electronic City",
+    "Indiranagar",
+    "Whitefield",
+    "JP Nagar",
+    "Jayanagar",
+    "Marathahalli",
+    "Bellandur",
+    "Sarjapur Road",
+    "Banashankari",
+    "Malleshwaram",
+    "Rajajinagar",
+    "Hebbal",
+    "Yelahanka",
+    "Bommanahalli",
+    "Madiwala",
+    "Ejipura",
+    "Domlur",
+    "Ulsoor",
+    "Richmond Town",
+    "Wilson Garden",
+    "Bannerghatta Road",
+  ],
   agencyCredit: {
-    beforeLink: "Built & Marketed by ",
+    beforeLink: "Powered by ",
     name: "Automize Media Labs",
     href: "https://www.automizemedialabs.com/",
   },

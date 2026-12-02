@@ -23,46 +23,43 @@ How your feet take load changes how load travels up your ankles, knees, hips and
 ![A physiotherapist working with a patient's feet resting on an exercise ball](img/b2-06.webp)
 
 Assessment  
-45 to 60 min 
+45 to 60 min
 
 Ready in  
-About 1 to 2 weeks 
+About 1 to 2 weeks
 
 Feels like  
 Firm support, then normal
 
 Includes  
-A fitting and a follow-up 
+A fitting and a follow-up
 
 In one sentence Every step sends load up through your body, and a small change under your foot can change how that load reaches your knees and back.
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Find the uneven load**
+1.  **Find the uneven load**
     We watch you stand, walk and run, and look at where your feet take too much pressure or roll in too far.
-2.  
-    **Scan your feet**
+2.  **Scan your feet**
     A 3D scan captures the exact shape of each foot, so the insole fits you and nobody else.
-3.  
-    **Load evened out**
+3.  **Load evened out**
     Your printed insoles support the right places, so pressure spreads more evenly with every step.
 
 Pressure balance
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b2-06.webp)**Heel pain and plantar fasciitis**](#)[![](img/b1-10.webp)**Flat feet**](#)[![](img/b1-16.webp)**Knee pain in runners**](#)[![](img/b2-05.webp)**Long days on your feet**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 45 min 
+**0**of 45 min
 
 0 to 10 minTalk and history
 
@@ -74,7 +71,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 First days*Discomfort 2/5*
 
@@ -177,7 +174,7 @@ Some awareness under the arch at first is normal. Blisters, sharp pain or new pa
 ## Custom insoles compared with other options
 
 |            | 3D-printed insoles                     | Shop-bought insoles              | Supportive shoes only           |
-|------------|----------------------------------------|----------------------------------|---------------------------------|
+| ---------- | -------------------------------------- | -------------------------------- | ------------------------------- |
 | Made for   | Your feet, from a scan                 | An average foot                  | An average foot                 |
 | Support    | Placed where your feet need it         | General arch support             | Built into the shoe             |
 | Assessment | Full movement and foot check           | None                             | None                            |
@@ -201,11 +198,11 @@ If heel, foot, shin or knee pain keeps coming back, book an assessment. We will 
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need insoles if I have flat feet?
 
@@ -217,7 +214,7 @@ Shop insoles are made in standard sizes and shapes. 3D-printed insoles are desig
 
 How long until they are ready?
 
-Usually around one to two weeks after your scan. We will confirm the date when you book. 
+Usually around one to two weeks after your scan. We will confirm the date when you book.
 
 Will they fit in my shoes?
 
@@ -225,7 +222,7 @@ They are designed for the shoes you wear most, such as trainers, work shoes or r
 
 How long do they last?
 
-With everyday use they usually last a year or more. Runners covering long distances may need them checked sooner. 
+With everyday use they usually last a year or more. Runners covering long distances may need them checked sooner.
 
 Do I still need exercises?
 
@@ -237,11 +234,11 @@ Sometimes, for specific problems. We would assess first and only recommend them 
 
 What if they feel uncomfortable?
 
-Some getting used to is normal. If something still rubs or hurts after the first two weeks, come back and we will adjust them. 
+Some getting used to is normal. If something still rubs or hurts after the first two weeks, come back and we will adjust them.
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -253,7 +250,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -271,7 +268,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

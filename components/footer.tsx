@@ -56,9 +56,7 @@ export function Footer() {
                 Open in Google Maps
               </a>
             </p>
-            <p style={{ fontSize: ".95rem" }}>
-              {site.hoursDisplay}
-            </p>
+            <p style={{ fontSize: ".95rem" }}>{site.hoursDisplay}</p>
             <p style={{ fontSize: ".95rem" }}>
               <a href={telHref}>{site.contact.phoneDisplay}</a>
             </p>
@@ -68,7 +66,9 @@ export function Footer() {
             <ul>
               {spineLinks.map(([label, href]) => (
                 <li key={href}>
-                  <Link prefetch={false} href={href}>{label}</Link>
+                  <Link prefetch={false} href={href}>
+                    {label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -78,7 +78,9 @@ export function Footer() {
             <ul>
               {sportsLinks.map(([label, href]) => (
                 <li key={href}>
-                  <Link prefetch={false} href={href}>{label}</Link>
+                  <Link prefetch={false} href={href}>
+                    {label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -88,7 +90,11 @@ export function Footer() {
             <ul>
               {patientLinks.map(([label, href]) => (
                 <li key={href}>
-                  <Link prefetch={false} href={href} {...(label === "Cookie settings" ? { "data-cookie-settings": true } : {})}>
+                  <Link
+                    prefetch={false}
+                    href={href}
+                    {...(label === "Cookie settings" ? { "data-cookie-settings": true } : {})}
+                  >
                     {label}
                   </Link>
                 </li>
@@ -105,8 +111,8 @@ export function Footer() {
         </nav>
         <div className="f-bottom">
           <span>
-            © 2026 OptraCare Ortho Sports Clinic. Information on this site is for education and
-            does not replace an examination.
+            © 2026 OptraCare Ortho Sports Clinic. Information on this site is for education and does
+            not replace an examination.
           </span>
           <span>
             {site.agencyCredit.beforeLink}

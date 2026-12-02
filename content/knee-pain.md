@@ -56,7 +56,7 @@ Try today: lead with the good leg going up and the sore leg going down.
 
 Before anything else
 
-## Does this knee *need a doctor?*
+## Does this knee _need a doctor?_
 
 Most knee pain is safe to treat with physiotherapy. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside a *sore knee.*
+## Inside a _sore knee._
 
 Knee pain has a few common sources. Knowing which one you have shapes the plan.
 
@@ -108,7 +108,7 @@ The menisci are shock absorbers and the ligaments hold the knee steady. Twisting
 
 Load meter
 
-## What your knee *carries.*
+## What your knee _carries._
 
 Different activities put very different loads through the knee joint. Tap an activity to see the commonly quoted range in multiples of your body weight. Strong thigh and hip muscles share that load and protect the joint.
 
@@ -130,7 +130,7 @@ Approximate ranges from biomechanics studies. They vary with speed, technique an
 
 A day on your knees
 
-## Small swaps, *happier knees.*
+## Small swaps, _happier knees._
 
 Knees like regular, moderate load. Drag through the day to see easy swaps.
 
@@ -174,7 +174,7 @@ If the knee is swollen, raise it on a cushion and ice it for 15 minutes.
 
 Tap a card
 
-## Knee pain myths, *flipped.*
+## Knee pain myths, _flipped._
 
 Many people stop moving because of what they have been told about their knees.
 
@@ -202,7 +202,7 @@ Depth and load are adjusted to what your knee can handle.
 
 At OptraCare
 
-## How we treat *knee pain.*
+## How we treat _knee pain._
 
 Find the cause, calm the joint, then build legs that protect it.
 
@@ -242,7 +242,7 @@ Stairs, squats, walking distance and sport, with a long-term plan.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges, not promises. Arthritis needs ongoing strength, not a one-time fix.
 
@@ -260,11 +260,11 @@ Strength and sport
 
 Week 0481216+
 
-**Usually 4 to 8 sessions**over four to six weeks. 
+**Usually 4 to 8 sessions**over four to six weeks.
 
 Skip the small talk
 
-## Tell us about *your knee.*
+## Tell us about _your knee._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -294,7 +294,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -302,7 +302,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -312,11 +312,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Is walking good for knee arthritis?
 
@@ -354,7 +354,7 @@ Is it too late to start exercising with arthritis?
 
 No. People of every age, including those in their seventies and eighties, get stronger and less sore with the right exercise. We start at your level and build gradually.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**ACL and knee injuries**Twists, tears and surgery rehab](acl-knee-injuries.html)[Treatment**Exercise therapy**Strength plans that work](exercise-therapy.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)
 
@@ -364,7 +364,7 @@ No. People of every age, including those in their seventies and eighties, get st
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -382,7 +382,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

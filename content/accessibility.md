@@ -5,7 +5,7 @@ meta_description: >-
   How we make the OptraCare website usable for everyone, and how to tell us
   about a problem.
 nav_label: Accessibility
-h1: 'Easy to use, for everyone.'
+h1: "Easy to use, for everyone."
 words_in_preview: 535
 source_html: data/pages/accessibility.json
 ---
@@ -14,7 +14,7 @@ source_html: data/pages/accessibility.json
 
 Legal and trust
 
-# Easy to use, *for everyone.*
+# Easy to use, _for everyone._
 
 People come to us because moving is hard. Getting to us, and using this website, should not be.
 
@@ -22,15 +22,15 @@ Last updated 2 min readPlain language
 
 ## The short version
 
-*1***Bigger text, one tap**
+_1_**Bigger text, one tap**
 
 The A+ switch at the top makes all text larger, and remembers your choice.
 
-*2***Works with a keyboard**
+_2_**Works with a keyboard**
 
 Every page can be used without a mouse, with a clear focus outline.
 
-*3***Can't manage the stairs?**
+_3_**Can't manage the stairs?**
 
 We are on the first floor. Ask about a home visit instead.
 
@@ -50,7 +50,7 @@ We want every patient and family member to be able to use this website, includin
 
 ## 02The standard we follow
 
-The site is built to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. 
+The site is built to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA.
 
 ## 03What we have done
 
@@ -64,7 +64,7 @@ The site is built to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at
 
 ## 04Getting into the clinic
 
-The clinic is on the first floor at 80 Feet Road, above RBL Bank.  If stairs are difficult for you after surgery or an injury, tell us when you book. We can plan your first sessions as [home visits](home-physiotherapy.html), or help you up on arrival.
+The clinic is on the first floor at 80 Feet Road, above RBL Bank. If stairs are difficult for you after surgery or an injury, tell us when you book. We can plan your first sessions as [home visits](home-physiotherapy.html), or help you up on arrival.
 
 ## 05Known limits
 
@@ -75,7 +75,7 @@ The clinic is on the first floor at 80 Feet Road, above RBL Bank.  If stairs are
 
 If any part of the site is hard to use, call [+91 95913 67577](tel:+919591367577) or send a [WhatsApp](#) message and we will help you book or find what you need. Please tell us which page and what went wrong, so we can fix it.
 
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch. 
+This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

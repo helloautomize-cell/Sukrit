@@ -56,7 +56,7 @@ Try today: protect it, ice and elevate it, and start moving the foot gently with
 
 Before anything else
 
-## Is it a sprain *or a fracture?*
+## Is it a sprain _or a fracture?_
 
 Doctors use the Ottawa ankle rules to decide who needs an X-ray. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside a *sprained ankle.*
+## Inside a _sprained ankle._
 
 A sprain is more than a sore ligament. That is why it keeps coming back without rehab.
 
@@ -108,7 +108,7 @@ When the foot twists outward, the ligament between the shin bones can be hurt. T
 
 Grade your sprain
 
-## How bad *is it?*
+## How bad _is it?_
 
 Sprains are graded by how much the ligament is damaged. Tap a grade to see what it usually looks like. The grade guides how fast you can progress, but every grade benefits from balance and strength work.
 
@@ -126,7 +126,7 @@ A guide only. A clinical exam confirms the grade.
 
 The first two weeks
 
-## Day by day *after a sprain.*
+## Day by day _after a sprain._
 
 Early, active care gives the best result. Drag through the timeline.
 
@@ -170,7 +170,7 @@ Hopping, cutting and sport drills once balance and strength are back.
 
 Tap a card
 
-## Ankle sprain myths, *flipped.*
+## Ankle sprain myths, _flipped._
 
 Most re-sprains come from stopping care as soon as the pain goes.
 
@@ -198,7 +198,7 @@ Ligaments heal slowly and need careful loading.
 
 At OptraCare
 
-## How we rehab *an ankle sprain.*
+## How we rehab _an ankle sprain._
 
 Four stages, each with a test before the next.
 
@@ -238,7 +238,7 @@ Cutting, landing and sport drills, with taping or bracing as needed.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Typical ranges by sprain grade, not promises.
 
@@ -256,11 +256,11 @@ Full sport
 
 Week 0481216+
 
-**Usually 2 to 4 sessions**over two to three weeks. 
+**Usually 2 to 4 sessions**over two to three weeks.
 
 Skip the small talk
 
-## Tell us about *your ankle.*
+## Tell us about _your ankle._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -290,7 +290,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -298,7 +298,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -308,11 +308,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need an X-ray?
 
@@ -358,7 +358,7 @@ Should I see you even for a mild sprain?
 
 Yes, one or two sessions early can set up the balance and strength plan that stops the next sprain.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Running injuries**Shin, knee and heel pain](running-injuries.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)[Treatment**Exercise therapy**Balance and strength plans](exercise-therapy.html)
 
@@ -368,7 +368,7 @@ Yes, one or two sessions early can set up the balance and strength plan that sto
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -386,7 +386,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

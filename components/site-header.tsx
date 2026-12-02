@@ -105,7 +105,10 @@ export function UtilityBar() {
         </Link>
         <span className="sp" />
         <span>
-          Call <a href={telHref}><b>{site.contact.phoneDisplay}</b></a>
+          Call{" "}
+          <a href={telHref}>
+            <b>{site.contact.phoneDisplay}</b>
+          </a>
         </span>
         <TextSizeSwitch />
       </div>
@@ -129,7 +132,12 @@ function FeatureLink({
   index: number;
 }) {
   return (
-    <Link prefetch={false} className="nd-feat" href={href} style={{ "--i": index } as React.CSSProperties}>
+    <Link
+      prefetch={false}
+      className="nd-feat"
+      href={href}
+      style={{ "--i": index } as React.CSSProperties}
+    >
       <Image src={image} alt="" fill sizes="250px" />
       <span className="nd-fx">
         <small>{tag}</small>
@@ -145,7 +153,12 @@ function FeatureLink({
 
 function ConditionPanel({ group }: { group: ConditionNavGroup }) {
   return (
-    <div className="nd-p nc-p" id={`nd-p-${group.key}`} role="region" aria-label={`${group.label} conditions`}>
+    <div
+      className="nd-p nc-p"
+      id={`nd-p-${group.key}`}
+      role="region"
+      aria-label={`${group.label} conditions`}
+    >
       <div className="nd-in">
         <div>
           <p className="nd-gl">
@@ -154,7 +167,8 @@ function ConditionPanel({ group }: { group: ConditionNavGroup }) {
           </p>
           <div className="nc-grid">
             {group.items.map((item, index) => (
-              <Link prefetch={false}
+              <Link
+                prefetch={false}
                 className="nd-i nc-i"
                 data-g={group.key}
                 href={item.href}
@@ -194,7 +208,11 @@ function ConditionPanel({ group }: { group: ConditionNavGroup }) {
 }
 
 function TreatmentsPanel() {
-  const columns: Array<Array<keyof typeof treatmentGroupLabels>> = [["hands", "home"], ["move"], ["tech"]];
+  const columns: Array<Array<keyof typeof treatmentGroupLabels>> = [
+    ["hands", "home"],
+    ["move"],
+    ["tech"],
+  ];
   let index = 0;
   return (
     <div className="nd-p" id="nd-p" role="region" aria-label="Treatments">
@@ -213,7 +231,8 @@ function TreatmentsPanel() {
                     .map((item) => {
                       const itemIndex = index++;
                       return (
-                        <Link prefetch={false}
+                        <Link
+                          prefetch={false}
                           className="nd-i"
                           data-g={group}
                           href={item.href}
@@ -321,8 +340,9 @@ function DesktopDropdown({
 function MobileItems({ close }: { close: () => void }) {
   const pathname = usePathname();
   const initial =
-    conditionGroups.find((group) => pathname === group.hubHref || group.items.some((item) => item.href === pathname))?.key ||
-    (treatments.some((item) => item.href === pathname) ? "treatments" : "");
+    conditionGroups.find(
+      (group) => pathname === group.hubHref || group.items.some((item) => item.href === pathname),
+    )?.key || (treatments.some((item) => item.href === pathname) ? "treatments" : "");
   const [open, setOpen] = useState(initial);
 
   function toggle(key: string) {
@@ -333,7 +353,12 @@ function MobileItems({ close }: { close: () => void }) {
     <nav className="mm-nav" aria-label="Mobile">
       {conditionGroups.map((group) => (
         <div key={group.key}>
-          <button className="mm-l mm-acc" type="button" aria-expanded={open === group.key} onClick={() => toggle(group.key)}>
+          <button
+            className="mm-l mm-acc"
+            type="button"
+            aria-expanded={open === group.key}
+            onClick={() => toggle(group.key)}
+          >
             <span className="d" style={{ background: group.dotColor }} />
             {group.label}
             <ChevronIcon />
@@ -341,7 +366,14 @@ function MobileItems({ close }: { close: () => void }) {
           <div className="mm-tr">
             <div>
               {group.items.map((item) => (
-                <Link prefetch={false} className="mm-i" data-g={group.key} href={item.href} key={item.href} onClick={close}>
+                <Link
+                  prefetch={false}
+                  className="mm-i"
+                  data-g={group.key}
+                  href={item.href}
+                  key={item.href}
+                  onClick={close}
+                >
                   <span className="nd-ic">
                     <NavLineIcon name={item.icon} />
                   </span>
@@ -359,14 +391,26 @@ function MobileItems({ close }: { close: () => void }) {
         </div>
       ))}
       <div>
-        <button className="mm-l mm-acc" type="button" aria-expanded={open === "treatments"} onClick={() => toggle("treatments")}>
+        <button
+          className="mm-l mm-acc"
+          type="button"
+          aria-expanded={open === "treatments"}
+          onClick={() => toggle("treatments")}
+        >
           Treatments
           <ChevronIcon />
         </button>
         <div className="mm-tr">
           <div>
             {treatments.map((item) => (
-              <Link prefetch={false} className="mm-i" data-g={item.group} href={item.href} key={item.href} onClick={close}>
+              <Link
+                prefetch={false}
+                className="mm-i"
+                data-g={item.group}
+                href={item.href}
+                key={item.href}
+                onClick={close}
+              >
                 <span className="nd-ic">
                   <NavLineIcon name={item.icon} />
                 </span>
@@ -409,9 +453,9 @@ function MobileMenu({ open, close }: { open: boolean; close: () => void }) {
       if (event.key !== "Tab") return;
       const sheet = document.querySelector<HTMLElement>(".mm-sh");
       if (!sheet) return;
-      const focusable = [...sheet.querySelectorAll<HTMLElement>("a[href], button:not([disabled])")].filter(
-        (element) => element.offsetParent !== null,
-      );
+      const focusable = [
+        ...sheet.querySelectorAll<HTMLElement>("a[href], button:not([disabled])"),
+      ].filter((element) => element.offsetParent !== null);
       if (!focusable.length) return;
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
@@ -433,13 +477,28 @@ function MobileMenu({ open, close }: { open: boolean; close: () => void }) {
   if (!open) return null;
 
   return (
-    <div className="mm on" id="mm" onClick={(event) => event.target === event.currentTarget && close()}>
+    <div
+      className="mm on"
+      id="mm"
+      onClick={(event) => event.target === event.currentTarget && close()}
+    >
       <div className="mm-sh" role="dialog" aria-modal="true" aria-label="Menu">
         <div className="mm-top">
           <Image src="/brand/optracare-logo-colour.svg" alt="OptraCare" width={2560} height={897} />
-          <button className="mm-x" type="button" aria-label="Close menu" onClick={close} ref={closeRef}>
+          <button
+            className="mm-x"
+            type="button"
+            aria-label="Close menu"
+            onClick={close}
+            ref={closeRef}
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" />
+              <path
+                d="M6 6l12 12M18 6 6 18"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+              />
             </svg>
           </button>
         </div>
@@ -466,8 +525,14 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [shrunk, setShrunk] = useState(false);
   const [lastPathname, setLastPathname] = useState(pathname);
-  const spineActive = useIsCurrent([conditionGroups[0].hubHref, ...conditionGroups[0].items.map((item) => item.href)]);
-  const sportsActive = useIsCurrent([conditionGroups[1].hubHref, ...conditionGroups[1].items.map((item) => item.href)]);
+  const spineActive = useIsCurrent([
+    conditionGroups[0].hubHref,
+    ...conditionGroups[0].items.map((item) => item.href),
+  ]);
+  const sportsActive = useIsCurrent([
+    conditionGroups[1].hubHref,
+    ...conditionGroups[1].items.map((item) => item.href),
+  ]);
   const treatmentsActive = useIsCurrent(["/treatments/", ...treatments.map((item) => item.href)]);
 
   if (lastPathname !== pathname) {
@@ -501,21 +566,57 @@ export function SiteHeader() {
     <>
       <header className={`top${shrunk ? " shrunk" : ""}`} id="hdr">
         <div className="hbar">
-          <Link prefetch={false} className="logo" href="/" aria-label="OptraCare Ortho Sports Clinic, home">
-            <Image src="/brand/optracare-logo-colour.svg" alt="OptraCare Ortho Sports Clinic" width={2560} height={897} priority />
+          <Link
+            prefetch={false}
+            className="logo"
+            href="/"
+            aria-label="OptraCare Ortho Sports Clinic, home"
+          >
+            <Image
+              src="/brand/optracare-logo-colour.svg"
+              alt="OptraCare Ortho Sports Clinic"
+              width={2560}
+              height={897}
+              priority
+            />
           </Link>
           <nav className="main" aria-label="Main">
-            <DesktopDropdown id="spine" label="Spine & Joint Care" dotColor="var(--blue)" active={spineActive} open={open} onOpenChange={setOpen}>
+            <DesktopDropdown
+              id="spine"
+              label="Spine & Joint Care"
+              dotColor="var(--blue)"
+              active={spineActive}
+              open={open}
+              onOpenChange={setOpen}
+            >
               <ConditionPanel group={conditionGroups[0]} />
             </DesktopDropdown>
-            <DesktopDropdown id="sports" label="Sports Physio" dotColor="var(--green-logo)" active={sportsActive} open={open} onOpenChange={setOpen}>
+            <DesktopDropdown
+              id="sports"
+              label="Sports Physio"
+              dotColor="var(--green-logo)"
+              active={sportsActive}
+              open={open}
+              onOpenChange={setOpen}
+            >
               <ConditionPanel group={conditionGroups[1]} />
             </DesktopDropdown>
-            <DesktopDropdown id="treatments" label="Treatments" active={treatmentsActive} open={open} onOpenChange={setOpen}>
+            <DesktopDropdown
+              id="treatments"
+              label="Treatments"
+              active={treatmentsActive}
+              open={open}
+              onOpenChange={setOpen}
+            >
               <TreatmentsPanel />
             </DesktopDropdown>
             {mainLinks.map((link) => (
-              <Link prefetch={false} key={link.href} href={link.href} className={pathname === link.href ? "cur" : undefined}>
+              <Link
+                prefetch={false}
+                key={link.href}
+                href={link.href}
+                className={pathname === link.href ? "cur" : undefined}
+              >
                 {link.label}
               </Link>
             ))}
@@ -530,7 +631,12 @@ export function SiteHeader() {
               <ArrowRightIcon className="ico" />
             </a>
           </div>
-          <button className="btn btn-ghost menu-btn" type="button" aria-label="Open menu" onClick={() => setMenuOpen(true)}>
+          <button
+            className="btn btn-ghost menu-btn"
+            type="button"
+            aria-label="Open menu"
+            onClick={() => setMenuOpen(true)}
+          >
             <MenuIcon />
             Menu
           </button>
@@ -577,7 +683,13 @@ export function MobileActionBar() {
       </a>
       <a href={waHref} target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round" />
+          <path
+            d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.9"
+            strokeLinejoin="round"
+          />
         </svg>
         WhatsApp
       </a>

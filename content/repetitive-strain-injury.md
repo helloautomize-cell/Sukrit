@@ -1,11 +1,11 @@
 ---
 route: /repetitive-strain-injury/
-seo_title: 'RSI, Wrist and Elbow Pain Physiotherapy | OptraCare'
+seo_title: "RSI, Wrist and Elbow Pain Physiotherapy | OptraCare"
 meta_description: >-
   Wrist, elbow, thumb or hand pain from work and screens. See how RSI develops
   and how physiotherapy and desk changes help. Koramangala.
 nav_label: Repetitive strain injury
-h1: 'Wrist, elbow or hand worn down by work.'
+h1: "Wrist, elbow or hand worn down by work."
 words_in_preview: 1775
 source_html: data/pages/repetitive-strain-injury.json
 ---
@@ -56,7 +56,7 @@ Try today: keep the wrist straight while typing and pause for 30 seconds every 2
 
 Before anything else
 
-## Is this hand pain *something serious?*
+## Is this hand pain _something serious?_
 
 Most RSI is safe to treat with physiotherapy. Tick anything that applies.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 What is going on
 
-## Inside an *overloaded arm.*
+## Inside an _overloaded arm._
 
 RSI is not one condition. It is a few tissues that get irritated by too much of the same thing.
 
@@ -108,7 +108,7 @@ Small forearm and hand muscles work all day at a desk, often without a pause. Th
 
 Desk check
 
-## Is your desk *hurting you?*
+## Is your desk _hurting you?_
 
 Tap each part of your setup to see what to look for. Small changes here make a big difference to RSI, and most cost nothing at all.
 
@@ -130,7 +130,7 @@ General guidance. We can check your setup in detail during your assessment.
 
 A workday with RSI
 
-## Where the strain *adds up.*
+## Where the strain _adds up._
 
 RSI is built from thousands of small movements. Drag through the day to see where to make swaps.
 
@@ -174,7 +174,7 @@ Gaming, cooking and texting all count. Notice which ones flare symptoms.
 
 Tap a card
 
-## RSI myths, *flipped.*
+## RSI myths, _flipped._
 
 Resting completely or wearing a brace forever often keeps RSI going.
 
@@ -202,7 +202,7 @@ Early treatment and good habits stop it coming back.
 
 At OptraCare
 
-## How we treat *repetitive strain.*
+## How we treat _repetitive strain._
 
 Find the overloaded tissue, adjust your day, then build capacity.
 
@@ -242,7 +242,7 @@ A plan for busy weeks and a short routine to keep tendons strong.
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Tendons adapt slowly. These are typical ranges, not promises.
 
@@ -260,11 +260,11 @@ Strength restored
 
 Week 0481216+
 
-**Usually 4 to 6 sessions**over four to six weeks. 
+**Usually 4 to 6 sessions**over four to six weeks.
 
 Skip the small talk
 
-## Tell us about *your hand or arm.*
+## Tell us about _your hand or arm._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -294,7 +294,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -302,7 +302,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -312,11 +312,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What exactly is RSI?
 
@@ -358,7 +358,7 @@ Do you treat the neck as well?
 
 Often yes. Nerve and muscle problems in the neck and shoulder can add to arm and hand symptoms, so we always check them.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Neck pain**Desk neck and headaches](neck-pain.html)[Treatment**Dry needling**Release tight forearm muscles](dry-needling.html)[Treatment**Shockwave therapy**For stubborn tendon pain](shockwave-therapy.html)
 
@@ -368,7 +368,7 @@ Often yes. Nerve and muscle problems in the neck and shoulder can add to arm and
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -386,7 +386,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

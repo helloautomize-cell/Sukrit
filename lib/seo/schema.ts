@@ -90,6 +90,11 @@ export function websiteNode(): SchemaNode {
   };
 }
 
+function areaServedList(): SchemaNode[] {
+  if (!site.serviceArea.length) return [{ "@type": "City", name: site.address.city }];
+  return site.serviceArea.map((name) => ({ "@type": "City", name }) as SchemaNode);
+}
+
 export function organizationNode(): SchemaNode {
   return {
     "@type": "Organization",
@@ -101,6 +106,8 @@ export function organizationNode(): SchemaNode {
     description: site.description,
     logo: imageObject(logoPath, `${site.name} logo`),
     telephone: site.contact.phoneE164,
+    email: site.contact.email || undefined,
+    foundingDate: site.founding.year ? `${site.founding.year}-01` : undefined,
     sameAs: [site.social.instagramUrl, site.maps.googleBusinessUrl],
     founder: ref(IDS.physiotherapist),
     location: ref(IDS.clinic),
@@ -109,7 +116,7 @@ export function organizationNode(): SchemaNode {
       contactType: "patient appointments",
       telephone: site.contact.phoneE164,
       url: absoluteUrl("/visit/"),
-      areaServed: { "@type": "City", name: site.address.city },
+      areaServed: areaServedList(),
     },
   };
 }
@@ -128,6 +135,7 @@ export function clinicNode(): SchemaNode {
     ),
     logo: imageObject(logoPath, `${site.name} logo`),
     telephone: site.contact.phoneE164,
+    email: site.contact.email || undefined,
     address: {
       "@type": "PostalAddress",
       streetAddress: `${site.address.line1}, ${site.address.landmark}, ${site.address.area}`,
@@ -155,10 +163,7 @@ export function clinicNode(): SchemaNode {
         closes: day.closes,
       })),
     medicalSpecialty: "https://schema.org/Physiotherapy",
-    areaServed: {
-      "@type": "City",
-      name: site.address.city,
-    },
+    areaServed: areaServedList(),
     availableService: treatmentSlugs.map((slug) => ({
       "@type": treatmentSchemaType(slug),
       "@id": treatmentEntityId(slug),
@@ -174,7 +179,7 @@ export function clinicNode(): SchemaNode {
       contactType: "patient appointments",
       telephone: site.contact.phoneE164,
       url: absoluteUrl("/visit/"),
-      areaServed: { "@type": "City", name: site.address.city },
+      areaServed: areaServedList(),
     },
   };
 }
@@ -188,7 +193,7 @@ export function physiotherapistNode(): SchemaNode {
     familyName: "Debnath",
     honorificSuffix: site.team.lead.qualification,
     jobTitle: site.team.lead.role,
-    description: `${site.team.lead.name}, ${site.team.lead.qualification}, is ${site.team.lead.role} at ${site.name} in ${site.address.city}.`,
+    description: `${site.team.lead.name}, ${site.team.lead.qualification}, is ${site.team.lead.role} at ${site.name} in ${site.address.city}.${site.founding.experienceYears ? ` Over ${site.founding.experienceYears} years of clinical experience since 2009.` : ""}`,
     url: absoluteUrl("/team/"),
     image: imageObject(leadImagePath, `${site.team.lead.name}, ${site.team.lead.qualification}`),
     worksFor: ref(IDS.clinic),
@@ -202,6 +207,9 @@ export function physiotherapistNode(): SchemaNode {
       credentialCategory: "degree",
       name: site.team.lead.qualification,
     },
+    knowsLanguage: site.team.lead.languages
+      ? site.team.lead.languages.split(",").map((language) => language.trim())
+      : undefined,
     knowsAbout: [
       "Physiotherapy",
       "Sports injury rehabilitation",

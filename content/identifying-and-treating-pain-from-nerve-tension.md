@@ -1,11 +1,11 @@
 ---
 route: /identifying-and-treating-pain-from-nerve-tension/
-seo_title: 'Nerve Tension Pain: Signs and What Helps | OptraCare'
+seo_title: "Nerve Tension Pain: Signs and What Helps | OptraCare"
 meta_description: >-
   How to tell if pain is coming from a tight or irritated nerve, simple
   self-checks, and the physiotherapy that actually helps.
-nav_label: 'Nerve tension pain: how to spot it and what actually helps'
-h1: 'Nerve tension pain: how to spot it and what actually helps'
+nav_label: "Nerve tension pain: how to spot it and what actually helps"
+h1: "Nerve tension pain: how to spot it and what actually helps"
 words_in_preview: 1825
 source_html: data/pages/identifying-and-treating-pain-from-nerve-tension.json
 ---
@@ -14,7 +14,7 @@ source_html: data/pages/identifying-and-treating-pain-from-nerve-tension.json
 
 Spine and nerves
 
-# Nerve tension pain:*how to spot it and what actually helps*
+# Nerve tension pain:_how to spot it and what actually helps_
 
 Burning, tingling or a deep pull that does not behave like a normal muscle ache? Your nerves might be the ones complaining. Here is how nerve tension works, how to recognise it, and how physiotherapy settles it.
 
@@ -68,7 +68,7 @@ Two or more ticks suggest a nerve may be involved. A physiotherapy assessment ca
 ## Where nerve tension shows up most
 
 | Nerve            | Common symptoms                                       | Often linked to                                         |
-|------------------|-------------------------------------------------------|---------------------------------------------------------|
+| ---------------- | ----------------------------------------------------- | ------------------------------------------------------- |
 | Sciatic nerve    | Buttock and back-of-leg pain, sometimes into the foot | Low back disc problems, long sitting, tight hip muscles |
 | Median nerve     | Tingling in the thumb and first fingers               | Carpal tunnel syndrome, long hours of typing            |
 | Ulnar nerve      | Tingling in the ring and little fingers               | Leaning on elbows, sleeping with elbows bent            |
@@ -149,11 +149,11 @@ Usually not. A scan helps if there is significant weakness, red flags, or no imp
 
 This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor. In an emergency call [108](tel:108) or [112](tel:112).
 
-## Related *conditions.*
+## Related _conditions._
 
 [Condition guide**Sciatica**Pain running down the leg, why it happens and how it settles.](sciatica.html)[Condition guide**Slipped disc**What disc bulges really mean, and why most heal without surgery.](slipped-disc.html)[Condition guide**Neck pain**Desk neck, stiff necks and headaches that start in the neck.](neck-pain.html)
 
-## More from the *patient guide.*
+## More from the _patient guide._
 
 [](myth-physical-therapy-is-only-for-injuries-and-accidents.html)
 
@@ -181,7 +181,7 @@ Read the guide
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -199,7 +199,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

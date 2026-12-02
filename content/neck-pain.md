@@ -56,7 +56,7 @@ Try today: lift the screen to eye level and take a two minute movement break eve
 
 Before anything else
 
-## Is this neck pain *something serious?*
+## Is this neck pain _something serious?_
 
 Most neck pain is mechanical and safe to treat with physiotherapy. Tick anything that applies so you know whether to see a doctor first.
 
@@ -84,7 +84,7 @@ This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
 Try it
 
-## What your head *really weighs.*
+## What your head _really weighs._
 
 An adult head weighs about 5 kg. Tilt it forward and the effective load on your neck rises sharply. Slide to see the often-quoted estimates.
 
@@ -104,7 +104,7 @@ Estimates from a widely cited 2014 modelling study. Real loads vary from person 
 
 A day in the life of your neck
 
-## Where the strain *sneaks in.*
+## Where the strain _sneaks in._
 
 Neck pain is rarely about one bad moment. It is the sum of small positions through the day. Drag along the day and see where small changes help.
 
@@ -148,7 +148,7 @@ Propped on one elbow, chin down. Put the phone away 30 minutes before sleep, you
 
 Tap a card
 
-## Neck pain myths, *flipped.*
+## Neck pain myths, _flipped._
 
 A lot of what people hear about neck pain makes them more careful than they need to be. Here is what the evidence actually says.
 
@@ -176,7 +176,7 @@ Disc bulges and wear appear on scans of many people with no pain at all. A clini
 
 At OptraCare
 
-## How we treat *neck pain.*
+## How we treat _neck pain._
 
 Every plan starts with finding what is driving your pain, then building a neck that copes with your work and your life.
 
@@ -216,7 +216,7 @@ We taper visits and give you a plan for flare-ups, so you know exactly what to d
 
 Honest timelines
 
-## How long will *it take?*
+## How long will _it take?_
 
 Recovery depends on how long the pain has been there and what is driving it. These are typical ranges, not promises.
 
@@ -234,11 +234,11 @@ Strength and confidence
 
 Week 0481216+
 
-**Usually 3 to 6 sessions**over two to five weeks, with daily home exercise. 
+**Usually 3 to 6 sessions**over two to five weeks, with daily home exercise.
 
 Skip the small talk
 
-## Tell us about *your neck.*
+## Tell us about _your neck._
 
 Three taps and your message is ready. It helps us give you the right physio and the right amount of time on day one.
 
@@ -268,7 +268,7 @@ On and off for years
 
 /10
 
-![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour 
+![](logo/optracare-logo-white.svg)**OptraCare**Usually replies within the hour
 
 Thanks for the details. A physiotherapist will reply with a time. If anything gets worse quickly, please call us.
 
@@ -276,7 +276,7 @@ Thanks for the details. A physiotherapist will reply with a time. If anything ge
 
 On Instagram
 
-## Inside the clinic, *every week.*
+## Inside the clinic, _every week._
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
@@ -286,11 +286,11 @@ Real sessions, real exercises and real recoveries from our Koramangala rehab flo
 
 Questions
 
-## What people *ask us.*
+## What people _ask us._
 
 ![Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I use heat or ice on a stiff neck?
 
@@ -316,7 +316,7 @@ Do I need a referral?
 
 No. You can book directly with us. If anything in the assessment needs a doctor, we will tell you and help you arrange it.
 
-## Keep *reading.*
+## Keep _reading._
 
 [Related condition**Back pain**Low back ache, stiffness and flare-ups](back-pain.html)[Treatment**Dry needling**Release stubborn muscle knots](dry-needling.html)[Treatment**Manual therapy**Hands-on care for stiff joints](manual-therapy.html)
 
@@ -326,7 +326,7 @@ No. You can book directly with us. If anything in the assessment needs a doctor,
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -344,7 +344,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

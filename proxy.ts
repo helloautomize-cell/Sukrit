@@ -40,7 +40,11 @@ export function proxy(request: NextRequest) {
   }
 
   if (path.endsWith(".md")) {
-    const slug = path.replace(/^\//, "").replace(/\.md\/?$/, "").replace(/\/$/, "") || "index";
+    const slug =
+      path
+        .replace(/^\//, "")
+        .replace(/\.md\/?$/, "")
+        .replace(/\/$/, "") || "index";
     url.pathname = `/api/md/${slug}/`;
     url.search = "";
     return NextResponse.rewrite(url);

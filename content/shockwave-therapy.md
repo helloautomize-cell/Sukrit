@@ -23,10 +23,10 @@ Strong sound wave pulses reach a tendon that has stopped healing and give it the
 ![A private treatment room with a treatment bed and equipment trolley](img/b2-04.webp)
 
 Session  
-15 to 20 min 
+15 to 20 min
 
 Course  
-3 to 5 sessions 
+3 to 5 sessions
 
 Feels like  
 Strong, fast tapping
@@ -38,31 +38,28 @@ In one sentence Shockwave sends strong sound wave pulses into a tendon that has 
 
 Step by step
 
-## How it *works.*
+## How it _works._
 
-1.  
-    **Find the sore spot**
+1.  **Find the sore spot**
     Your physio finds the most tender part of the tendon by pressing and by testing how it handles load.
-2.  
-    **Pulses go in**
+2.  **Pulses go in**
     The applicator sends quick sound wave pulses through the skin into the tendon. You feel strong tapping for a few minutes.
-3.  
-    **Healing restarts**
+3.  **Healing restarts**
     The pulses trigger fresh blood flow and repair. Over the following weeks the tendon gets stronger and less painful.
 
 Tendon healing
 
 Who it helps
 
-## Often used *for.*
+## Often used _for._
 
 [![](img/b2-06.webp)**Heel pain and plantar fasciitis**](#)[![](img/b2-01.webp)**Tennis and golfer's elbow**](#)[![](img/b1-10.webp)**Jumper's knee**](#)[![](img/b2-09.webp)**Shoulder tendon pain**](#)
 
 Your session
 
-## Minute *by minute.*
+## Minute _by minute._
 
-**0**of 30 min 
+**0**of 30 min
 
 0 to 5 minCheck-in and finding the spot
 
@@ -72,7 +69,7 @@ Your session
 
 What you may feel
 
-## No surprises, *before or after.*
+## No surprises, _before or after._
 
 During*Discomfort 4/5*
 
@@ -176,7 +173,7 @@ Some soreness or redness over the area is normal and settles within a day or two
 Shockwave is rarely the only answer. It sits alongside other options, and the right choice depends on how long you have had the pain and what you need to get back to. This is how the common choices for a stubborn tendon compare.
 
 |                      | Shockwave + loading                    | Rest and pain tablets        | Steroid injection                                    |
-|----------------------|----------------------------------------|------------------------------|------------------------------------------------------|
+| -------------------- | -------------------------------------- | ---------------------------- | ---------------------------------------------------- |
 | Aim                  | Restart healing and rebuild the tendon | Calm the pain while you wait | Switch off pain quickly                              |
 | How fast             | Gradual, over 6 to 12 weeks            | Short relief, often returns  | Fast, often within days                              |
 | Effect on the tendon | Helps it repair and get stronger       | No change to the tendon      | Repeated shots may weaken it                         |
@@ -198,11 +195,11 @@ If you have heel, elbow, knee or shoulder tendon pain that has dragged on for mo
 
 Questions
 
-## Before you *book.*
+## Before you _book._
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026 
+Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Does shockwave hurt?
 
@@ -210,7 +207,7 @@ It can be uncomfortable for a few minutes, especially over the sorest spot. Your
 
 How many sessions will I need?
 
-Most courses are three to five sessions, about a week apart. Your physio will tell you after your assessment. 
+Most courses are three to five sessions, about a week apart. Your physio will tell you after your assessment.
 
 Is it the same as the shockwave used for kidney stones?
 
@@ -238,7 +235,7 @@ Yes, when used by a trained physiotherapist on the right patient. We check for t
 
 Often combined with
 
-## Works best *together.*
+## Works best _together._
 
 [All treatments](treatments.html)
 
@@ -250,7 +247,7 @@ Often combined with
 
 **25% off** your first session Free 2 minute call back
 
-## Not sure where to start? *We will call you.*
+## Not sure where to start? _We will call you._
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
 
@@ -268,7 +265,7 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with *one conversation.*
+## Start with _one conversation._
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 

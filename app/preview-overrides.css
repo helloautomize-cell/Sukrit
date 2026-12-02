@@ -1,4 +1,16 @@
-.statement .w{color:#79879A}
-.statement .w.lit{color:var(--ink)}
-.rp-steps button b{opacity:1}
-.f-grid .f-h{font:800 .76rem var(--f-display);letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:0 0 14px}
+.statement .w {
+  color: #79879a;
+}
+.statement .w.lit {
+  color: var(--ink);
+}
+.rp-steps button b {
+  opacity: 1;
+}
+.f-grid .f-h {
+  font: 800 0.76rem var(--f-display);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0 0 14px;
+}
