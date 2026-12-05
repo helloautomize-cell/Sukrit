@@ -130,7 +130,7 @@ export function clinicNode(): SchemaNode {
     description: site.description,
     url: `${SITE_URL}/`,
     image: imageObject(
-      "/images/ai/h-01-hero-desktop.jpg",
+      "/images/ai/h-01-hero-desktop.webp",
       `Sukrit Debnath in the treatment room at ${site.name}`,
     ),
     logo: imageObject(logoPath, `${site.name} logo`),
