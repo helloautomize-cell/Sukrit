@@ -188,6 +188,14 @@ em.ac {
 .btn-ghost::before {
   background: var(--paper-2);
 }
+.bigcta .btn-ghost::before {
+  background: #fff;
+}
+.bigcta .btn-ghost:hover,
+.bigcta .btn-ghost:focus-visible {
+  color: var(--blue) !important;
+  border-color: #fff !important;
+}
 .btn-wa {
   background: var(--green);
   color: #fff;

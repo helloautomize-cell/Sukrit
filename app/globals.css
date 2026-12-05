@@ -2345,8 +2345,7 @@ header .btn {
     left: auto;
     display: flex;
     flex-direction: column;
-    align-items: stretch;
-    width: 158px;
+    align-items: center;
     gap: 12px;
     padding: 0;
     border-radius: 0;
@@ -2375,17 +2374,53 @@ header .btn {
   }
 
   .mbar-fixed .mb-book {
+    padding: 0 24px 0 20px;
     background: var(--blue);
   }
 
   .mbar-fixed .mb-wa {
+    position: relative;
+    width: 56px;
+    padding: 0;
+    font-size: 0;
     background: #25d366;
+  }
+
+  .mbar-fixed .mb-wa::after {
+    content: "Chat on WhatsApp";
+    position: absolute;
+    right: calc(100% + 12px);
+    top: 50%;
+    padding: 9px 14px;
+    border-radius: 999px;
+    background: var(--ink);
+    color: #fff;
+    font: 700 0.85rem var(--f-display);
+    white-space: nowrap;
+    box-shadow: 0 12px 26px -12px rgba(10, 42, 94, 0.6);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(8px, -50%);
+    transition:
+      opacity 0.25s,
+      transform 0.3s var(--ease);
+  }
+
+  .mbar-fixed .mb-wa:hover::after,
+  .mbar-fixed .mb-wa:focus-visible::after {
+    opacity: 1;
+    transform: translate(0, -50%);
   }
 
   .mbar-fixed a svg {
     flex: none;
     width: 22px;
     height: 22px;
+  }
+
+  .mbar-fixed .mb-wa svg {
+    width: 28px;
+    height: 28px;
   }
 
   .mbar-fixed.is-hidden {
