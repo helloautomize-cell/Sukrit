@@ -2762,17 +2762,110 @@ details p {
   z-index: -1;
   opacity: 0.9;
 }
-.bigcta .rings circle {
+.bigcta .rings circle,
+.bigcta .rings path {
   fill: none;
-  stroke: rgba(255, 255, 255, 0.14);
+}
+.bigcta .rings .rg {
+  stroke: rgba(255, 255, 255, 0.12);
+  stroke-width: 1.5;
+}
+.bigcta .rings .rg.dash {
+  stroke-dasharray: 2 10;
+  stroke-linecap: round;
+  stroke: rgba(255, 255, 255, 0.28);
   stroke-width: 2;
 }
-.bigcta .rings .sp {
+.bigcta .rings .pl {
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 2;
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0;
+  animation: ctaping 4.5s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+.bigcta .rings .pl.d2 {
+  animation-delay: 1.5s;
+}
+.bigcta .rings .pl.d3 {
+  animation-delay: 3s;
+}
+.bigcta .rings .orb {
+  transform-origin: 310px 310px;
+  animation: orbit 16s linear infinite;
+}
+.bigcta .rings .orb.rev {
+  animation-duration: 24s;
+  animation-direction: reverse;
+}
+.bigcta .rings .arc {
   stroke: var(--panel-green);
   stroke-width: 3;
-  stroke-dasharray: 40 1200;
-  animation: orbit 9s linear infinite;
-  transform-origin: 310px 310px;
+  stroke-linecap: round;
+  stroke-dasharray: 220 1225;
+  opacity: 0.9;
+}
+.bigcta .rings .dot.g {
+  fill: var(--panel-green);
+  filter: drop-shadow(0 0 8px rgba(91, 230, 120, 0.8));
+}
+.bigcta .rings .dot.w {
+  fill: #fff;
+}
+.bigcta .rings .dot.s {
+  opacity: 0.6;
+}
+.bigcta .rings .core {
+  fill: rgba(255, 255, 255, 0.1);
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 1.5;
+}
+.bigcta .rings .bub path {
+  fill: #fff;
+}
+.bigcta .rings .bub circle {
+  fill: var(--blue);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ctadot 1.4s ease-in-out infinite;
+}
+.bigcta .rings .bub circle:nth-of-type(2) {
+  animation-delay: 0.18s;
+}
+.bigcta .rings .bub circle:nth-of-type(3) {
+  animation-delay: 0.36s;
+}
+@keyframes ctaping {
+  0% {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(3.4);
+    opacity: 0;
+  }
+}
+@keyframes ctadot {
+  0%,
+  60%,
+  100% {
+    transform: none;
+    opacity: 0.45;
+  }
+  30% {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bigcta .rings .pl,
+  .bigcta .rings .orb,
+  .bigcta .rings .bub circle {
+    animation: none;
+  }
 }
 @keyframes orbit {
   to {
