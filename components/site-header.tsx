@@ -678,15 +678,15 @@ export function MobileActionBar() {
 
   return (
     <nav className={`mbar-fixed${hidden ? " is-hidden" : ""}`} aria-label="Quick actions">
-      <a href={bookHref(pathname)}>
+      <a className="mb-book" href={bookHref(pathname)}>
         <CalendarIcon />
         Book
       </a>
-      <a href={telHref}>
+      <a className="mb-call" href={telHref}>
         <PhoneIcon />
         Call
       </a>
-      <a href={waHref} target="_blank" rel="noopener">
+      <a className="mb-wa" href={waHref} target="_blank" rel="noopener" aria-label="WhatsApp">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path
             d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"

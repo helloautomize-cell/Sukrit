@@ -2336,6 +2336,65 @@ header .btn {
   }
 }
 
+/* desktop floating actions */
+@media (min-width: 1025px) {
+  .mbar-fixed {
+    top: auto;
+    right: max(24px, env(safe-area-inset-right, 0px));
+    bottom: 24px;
+    left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    padding: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+  }
+
+  .mbar-fixed .mb-call {
+    display: none;
+  }
+
+  .mbar-fixed a {
+    min-height: 56px;
+    flex-direction: row;
+    gap: 10px;
+    border-radius: 999px;
+    box-shadow: 0 16px 34px -14px rgba(10, 42, 94, 0.55);
+    font-size: 0.95rem;
+    transition:
+      transform 0.3s var(--ease),
+      box-shadow 0.3s var(--ease);
+  }
+
+  .mbar-fixed a:hover {
+    transform: translateY(-3px);
+  }
+
+  .mbar-fixed .mb-book {
+    padding: 0 22px 0 18px;
+    background: var(--blue);
+  }
+
+  .mbar-fixed .mb-wa {
+    width: 56px;
+    padding: 0;
+    font-size: 0;
+    background: #25d366;
+  }
+
+  .mbar-fixed .mb-wa svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .mbar-fixed.is-hidden {
+    transform: translateY(160%);
+  }
+}
+
 /* breadcrumbs */
 .crumbs {
   color: var(--ink-2);
