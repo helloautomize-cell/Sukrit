@@ -2381,6 +2381,7 @@ header .btn {
   .mbar-fixed .mb-wa {
     position: relative;
     width: 56px;
+    gap: 0;
     padding: 0;
     font-size: 0;
     background: #25d366;
