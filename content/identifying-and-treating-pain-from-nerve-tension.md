@@ -26,7 +26,7 @@ Reviewed by**Sukrit Debnath, MPT**Updated 28 Nov 2026 · 9 min read
 
 In this guide[Your nerves are built to move](#your-nerves-are-built-to-move)[What nerve tension feels like](#what-nerve-tension-feels-like)[Where nerve tension shows up most](#where-nerve-tension-shows-up-most)[Why it happens](#why-it-happens)[How we assess nerve tension](#how-we-assess-nerve-tension)[What actually helps](#what-actually-helps)[How long does it take?](#how-long-does-it-take)[When to see a doctor straight away](#when-to-see-a-doctor-straight-away)**
 
-[25% off your first session**Book a call back**](#callback)
+[**Book a call back**](#callback)
 
 **In 30 seconds**
 
@@ -112,7 +112,7 @@ Treatment aims to take pressure off the nerve, restore its ability to slide, and
 
 Many people try to "stretch out" a pulling feeling. With nerve tension this often makes things worse, because a sensitive nerve dislikes being pulled. Glides are gentler and more effective. Ask us to show you the right one for your nerve.
 
-**25% off** your first session**Want a physio to look at it properly?**
+**Want a physio to look at it properly?**
 
 One assessment tells you what is going on and what will help. No referral needed, same-day slots often available.
 
@@ -179,15 +179,15 @@ Read the guide
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

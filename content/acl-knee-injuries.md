@@ -16,7 +16,7 @@ source_html: data/pages/acl-knee-injuries.json
 
 ACL tears, meniscus injuries and other sports knee injuries are scary, but a clear plan gets most people back to the game. Pick the moment that sounds like yours and we will explain what usually comes next.
 
-[25%Off your first session](#callback)[Call now](tel:+919591367577)
+[Book a call back](#callback)[Call now](tel:+919591367577)
 
 - **4.9★** Google rating
 - Certified MSK physios
@@ -354,15 +354,15 @@ Some people return to straight-line sports with a well-rehabbed knee. Pivoting s
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

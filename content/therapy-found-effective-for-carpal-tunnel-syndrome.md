@@ -26,7 +26,7 @@ Reviewed by**Sukrit Debnath, MPT**Updated 28 Nov 2026 · 9 min read
 
 In this guide[What is carpal tunnel syndrome?](#what-is-carpal-tunnel-syndrome)[The classic signs](#the-classic-signs)[Who gets it?](#who-gets-it)[What the research supports](#what-the-research-supports)[How physiotherapy helps](#how-physiotherapy-helps)[Simple changes that help today](#simple-changes-that-help-today)[How long does recovery take?](#how-long-does-recovery-take)[When to get help quickly](#when-to-get-help-quickly)**
 
-[25% off your first session**Book a call back**](#callback)
+[**Book a call back**](#callback)
 
 **In 30 seconds**
 
@@ -93,7 +93,7 @@ A simple splint that holds the wrist in a straight, neutral position is one of t
     **Build capacity**
     Progressive hand, forearm and shoulder strength so the wrist copes with work and hobbies.
 
-**25% off** your first session**Want a physio to look at it properly?**
+**Want a physio to look at it properly?**
 
 One assessment tells you what is going on and what will help. No referral needed, same-day slots often available.
 
@@ -178,15 +178,15 @@ Read the guide
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

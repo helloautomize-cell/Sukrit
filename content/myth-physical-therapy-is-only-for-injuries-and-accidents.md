@@ -26,7 +26,7 @@ Reviewed by**Sukrit Debnath, MPT**Updated 28 Nov 2026 · 8 min read
 
 In this guide[Where the myth comes from](#where-the-myth-comes-from)[Nine things physiotherapy helps with, injury or not](#nine-things-physiotherapy-helps-with-injury-or-not)[Prevention is cheaper than cure](#prevention-is-cheaper-than-cure)[What a physio session actually looks like](#what-a-physio-session-actually-looks-like)[Physiotherapy and your doctor](#physiotherapy-and-your-doctor)[Other myths we hear often](#other-myths-we-hear-often)**
 
-[25% off your first session**Book a call back**](#callback)
+[**Book a call back**](#callback)
 
 **In 30 seconds**
 
@@ -106,7 +106,7 @@ An ache has lasted more than three or four weeksIt keeps coming back every few m
 
 If you ticked any of these, a single assessment can save you months of guessing. No referral needed.
 
-**25% off** your first session**Want a physio to look at it properly?**
+**Want a physio to look at it properly?**
 
 One assessment tells you what is going on and what will help. No referral needed, same-day slots often available.
 
@@ -179,15 +179,15 @@ Read the guide
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

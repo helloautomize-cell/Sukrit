@@ -80,13 +80,7 @@ export const siteSchema = z.object({
     embedUrl: optionalFact,
   }),
   features: z.object({
-    offer: z.boolean(),
     trustBadges: z.boolean(),
-  }),
-  offer: z.object({
-    percent: z.literal(25),
-    label: z.literal("25% Off your first session"),
-    terms: optionalFact,
   }),
   trustBadges: z.array(trustBadgeSchema).length(5),
   legalLastUpdated: optionalFact,
@@ -190,14 +184,7 @@ export const site = siteSchema.parse({
     embedUrl: "",
   },
   features: {
-    offer: true,
     trustBadges: true,
-  },
-  offer: {
-    percent: 25,
-    label: "25% Off your first session",
-    terms:
-      "Valid for new patients on their first session only. One offer per patient. Cannot be combined with other discounts or offers. Mention the offer when booking to claim it. The clinic reserves the right to modify or withdraw the offer at any time.",
   },
   trustBadges: [
     { id: "rating", label: "4.9★ Google rating", confirmed: true, enabled: true },

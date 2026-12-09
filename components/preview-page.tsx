@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import { pushMapLoad } from "@/components/analytics";
 import { site } from "@/lib/site";
 
@@ -154,7 +154,6 @@ function setupCallbackForm(slug: string) {
     const message =
       [
         "Hello OptraCare, please call me back.",
-        "I would like the 25% first-session offer.",
         `Name: ${name}`,
         `Mobile: +91 ${digits(phone)}`,
         `Concern: ${String(data.get("c") || "")}`,
@@ -315,11 +314,7 @@ function setupLazyMap() {
 }
 
 export function PreviewRuntime({ script, slug }: { script: string; slug: string }) {
-  const ran = useRef(false);
-
   useEffect(() => {
-    if (ran.current) return;
-    ran.current = true;
     const cleanups: Array<() => void> = [];
     if (script) {
       let started = false;

@@ -296,15 +296,15 @@ We are always happy to hear from good physiotherapists. Send us a message with y
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

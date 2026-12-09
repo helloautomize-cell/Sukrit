@@ -16,9 +16,9 @@ Optra Care Koramangala, Bengaluru
 
 # Pain that stops your _day._ Injuries that stop your _game._
 
-Physiotherapy for back, neck and joint pain, and for sports injuries. One team, one clinic on 80 Feet Road, and a plan you can understand.
+Physiotherapy for back, neck and joint pain, and for sports injuries.
 
-[25%Off your first session](#callback) [Find your path](#start)
+[Book a call back](#callback) [Find your path](#start)
 
 - **4.9★** Google rating
 - Certified MSK physios
@@ -30,7 +30,7 @@ Physiotherapy for back, neck and joint pain, and for sports injuries. One team, 
 
 [Path 01Spine & Joint Care](#start) [Path 02Sports Physiotherapy](#start)
 
-Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm **MPT-led** team **No** referral needed
+Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm **Physio-led** team **No** referral needed
 
 Lower back painNeck stiffnessSciaticaSlipped discFrozen shoulderDesk postureTension headachesAfter knee replacement Lower back painNeck stiffnessSciaticaSlipped discFrozen shoulderDesk postureTension headachesAfter knee replacement
 
@@ -404,15 +404,15 @@ Reviewed by Sukrit Debnath, MPT · Last reviewed
 
 **Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
-**25% off** your first session Free 2 minute call back
+Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book. Book through this form and get **25% off your first session** .
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 
-Claim 25% off and call me back
+Request a call back
 
 Please add your name and a valid mobile number.
 

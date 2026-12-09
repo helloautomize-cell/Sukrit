@@ -82,7 +82,6 @@ export function callbackMessage(data: CallbackLead) {
   return (
     [
       "Hello OptraCare, please call me back.",
-      site.features.offer ? "I would like the 25% first-session offer." : "",
       `Name: ${data.name}`,
       `Mobile: +91 ${data.phone}`,
       `Concern: ${data.concern}`,
