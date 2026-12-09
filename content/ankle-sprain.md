@@ -76,9 +76,7 @@ These suggest a more complex sprain or instability. Book an assessment this week
 
 Please do not wait**See a doctor today.**
 
-Please get an X-ray or see a doctor today to rule out a fracture. In an emergency call [108](tel:108) or [112](tel:112).
-
-[Call 112](tel:112)
+Please get an X-ray today to rule out a fracture.
 
 This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
@@ -383,6 +381,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

@@ -98,5 +98,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](accessibility.html)
 
 **Accessibility**Text size, keyboard, stairs
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

@@ -54,7 +54,7 @@ The site explains conditions and the physiotherapy offered at OptraCare. It is f
 
 Booking requests are made on WhatsApp or by phone. A request is confirmed only when the clinic replies with a time. See [appointments and cancellations](appointments-cancellations.html) for changes, late arrival and home visits.
 
-Do not use WhatsApp for emergencies. In an emergency, call **108** or **112**, or go to the nearest emergency department.
+Do not use WhatsApp for urgent medical problems. Seek medical care directly.
 
 ## 04Using the site fairly
 
@@ -93,5 +93,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](patient-rights.html)
 
 **Patient rights**Consent, privacy, chaperones
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

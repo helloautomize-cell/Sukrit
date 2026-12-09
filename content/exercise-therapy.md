@@ -275,6 +275,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

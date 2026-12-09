@@ -30,9 +30,9 @@ _2_**Stop if it feels wrong**
 
 Sharp, spreading or worsening pain during an exercise means stop and ask us.
 
-_3_**Emergencies come first**
+_3_**Urgent care comes first**
 
-Call 108 or 112 for an emergency. WhatsApp is not watched around the clock.
+If symptoms need urgent medical care, use local medical services first. WhatsApp is not watched around the clock.
 
 [Privacy](privacy-policy.html)[Terms](terms-of-use.html)[Disclaimer](medical-disclaimer.html)[Editorial](editorial-policy.html)[Your rights](patient-rights.html)[Cancellations](appointments-cancellations.html)[Accessibility](accessibility.html)
 
@@ -68,7 +68,7 @@ Exercises and movements shown on our pages are examples of the kind of work we d
 - Pain after a fall or accident that stops you putting weight through a limb.
 - Chest pain, or severe headache with neck stiffness.
 
-For an emergency call **108** or **112**, or go to the nearest emergency department.
+If any of these apply, seek urgent medical care.
 
 ## 05About the treatments described
 
@@ -97,5 +97,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](appointments-cancellations.html)
 
 **Appointments and cancellations**Booking, changes, refunds
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

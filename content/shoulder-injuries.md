@@ -56,7 +56,7 @@ Try today: reduce your bowling or throwing volume and avoid painful full-effort 
 
 Before anything else
 
-## Is this shoulder _an emergency?_
+## Is this shoulder _urgent?_
 
 Most sports shoulder pain is safe to treat with us. Tick anything that applies.
 
@@ -76,9 +76,7 @@ These suggest instability or a possible tear. Book an assessment this week.
 
 Please do not wait**See a doctor today.**
 
-Go to an emergency department now. In an emergency call [108](tel:108) or [112](tel:112).
-
-[Call 112](tel:112)
+Seek urgent medical care now.
 
 This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
@@ -383,6 +381,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

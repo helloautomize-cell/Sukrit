@@ -56,10 +56,6 @@ export const siteSchema = z.object({
   hours: z.array(dayHoursSchema).length(7),
   hoursDisplay: z.string().min(1),
   hoursConfirmed: z.boolean(),
-  emergency: z.object({
-    label: z.literal("Medical emergency? Call 108 or 112."),
-    numbers: z.array(z.string()).length(2),
-  }),
   team: z.object({
     lead: z.object({
       name: z.literal("Sukrit Debnath"),
@@ -162,18 +158,14 @@ export const site = siteSchema.parse({
     {
       day: "Sunday" as const,
       shortDay: "Sun",
-      opens: null,
-      closes: null,
-      closed: true,
+      opens: "10:00",
+      closes: "19:00",
+      closed: false,
       confirmed: true,
     },
   ],
-  hoursDisplay: "Monday to Saturday, 8 am to 8 pm. Sunday closed.",
+  hoursDisplay: "Monday to Saturday, 8 am to 8 pm. Sunday, 10 am to 7 pm.",
   hoursConfirmed: true,
-  emergency: {
-    label: "Medical emergency? Call 108 or 112.",
-    numbers: ["108", "112"],
-  },
   team: {
     lead: {
       name: "Sukrit Debnath",

@@ -62,10 +62,6 @@ export const appointmentLeadSchema = z
     message: "Guardian name is required for patients under 18",
   })
   .refine((data) => {
-    const date = new Date(`${data.date}T00:00:00`);
-    return date.getDay() !== 0;
-  }, "The clinic is closed on Sundays")
-  .refine((data) => {
     const today = new Date();
     const istNow = new Date(today.getTime() + (330 + today.getTimezoneOffset()) * 60_000);
     const start = new Date(`${istNow.toISOString().slice(0, 10)}T00:00:00`);

@@ -70,15 +70,13 @@ Gentle movement and a few changes to your day usually help. A physio assessment 
 
 Worth checking**Book a physio assessment this week.**
 
-These are not emergencies, but a proper check of your nerves and joints will make sure we treat the right thing.
+These do not need urgent medical care, but a proper check of your nerves and joints will make sure we treat the right thing.
 
 [Book this week](#)
 
 Please do not wait**See a doctor today.**
 
-These signs need a medical opinion before physiotherapy. In an emergency call [108](tel:108) or [112](tel:112).
-
-[Call 112](tel:112)
+These signs need a medical opinion before physiotherapy.
 
 This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
@@ -341,6 +339,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

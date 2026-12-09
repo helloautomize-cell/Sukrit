@@ -12,7 +12,7 @@ source_html: data/pages/visit.json
 
 [Home](index.html)/Visit and book
 
-**Open today**8 am to 8 pm
+**Clinic hours**Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm
 
 # Come and see us._Booking takes a minute._
 
@@ -28,6 +28,7 @@ Above RBL Bank
 
 Hours  
 Mon to Sat, 8 am to 8 pm
+Sun, 10 am to 7 pm
 
 ![The red building on 80 Feet Road with the Optra Care sign above RBL Bank](img/b2-02.webp)
 
@@ -107,7 +108,7 @@ Clinic hours
 4.  **Thu**8 am to 8 pm
 5.  **Fri**8 am to 8 pm
 6.  **Sat**8 am to 8 pm
-7.  **Sun**By appointment
+7.  **Sun**10 am to 7 pm
 
 What to bring
 

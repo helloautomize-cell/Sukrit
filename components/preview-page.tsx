@@ -170,12 +170,12 @@ function setupCallbackForm(slug: string) {
 }
 
 function dateState(value: string) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return { valid: false, sunday: false };
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return { valid: false };
   const picked = new Date(`${value}T00:00:00`);
   const today = new Date();
   const start = new Date(today.getFullYear(), today.getMonth(), today.getDate());
   const diff = Math.round((picked.getTime() - start.getTime()) / 86_400_000);
-  return { valid: diff >= 0 && diff <= 60 && picked.getDay() !== 0, sunday: picked.getDay() === 0 };
+  return { valid: diff >= 0 && diff <= 60 };
 }
 
 function setupAppointmentForm() {
@@ -222,9 +222,7 @@ function setupAppointmentForm() {
       adultValid;
     if (error) {
       error.hidden = valid;
-      error.textContent = day.sunday
-        ? "The clinic is closed on Sundays. Please choose Monday to Saturday."
-        : "Please check the highlighted details and try again.";
+      error.textContent = "Please check the highlighted details and try again.";
     }
     form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
     if (!valid) {

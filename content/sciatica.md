@@ -56,7 +56,7 @@ Try today: break sitting every 20 to 30 minutes and walk for two minutes.
 
 Before anything else
 
-## Is this sciatica _an emergency?_
+## Is this sciatica _urgent?_
 
 Sciatica is usually safe to treat, but a few signs mean the nerves need urgent medical attention. Please read these carefully.
 
@@ -70,15 +70,13 @@ Most sciatica settles with the right mix of movement, positions and exercise. An
 
 Worth checking**Book a physio assessment this week.**
 
-These are not emergencies, but they mean the nerve is struggling. Please get it checked this week.
+These do not need urgent medical care, but they mean the nerve is struggling. Please get it checked this week.
 
 [Book this week](#)
 
 Please do not wait**See a doctor today.**
 
-These signs can mean cauda equina syndrome or another urgent problem. Go to an emergency department now. In an emergency call [108](tel:108) or [112](tel:112).
-
-[Call 112](tel:112)
+These signs can mean cauda equina syndrome or another urgent problem. Seek urgent medical care now.
 
 This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
@@ -343,6 +341,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

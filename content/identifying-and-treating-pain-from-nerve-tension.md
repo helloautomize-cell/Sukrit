@@ -124,14 +124,14 @@ Mild nerve tension often improves noticeably within two to four weeks of the rig
 
 ## When to see a doctor straight away
 
-Most nerve pain is not an emergency. A few signs, though, mean the nerve or spinal cord needs urgent medical attention.
+Most nerve pain is safe to assess first. A few signs, though, mean the nerve or spinal cord needs urgent medical attention.
 
 - Numbness around the genitals or inner thighs, or new problems controlling your bladder or bowel
 - Weakness that is getting worse, such as a foot that drags or a hand that keeps dropping things
 - Symptoms in both arms or both legs at the same time
 - Nerve pain with fever, unexplained weight loss or a history of cancer
 
-If you notice any of these, go to an emergency department or call 108 or 112. For everything else, a physiotherapy assessment is a sensible first step, and no referral is needed to book with us.
+If you notice any of these, seek urgent medical care. For everything else, a physiotherapy assessment is a sensible first step, and no referral is needed to book with us.
 
 ## Quick answers
 
@@ -147,7 +147,7 @@ Will I need a scan?
 
 Usually not. A scan helps if there is significant weakness, red flags, or no improvement after a good period of care.
 
-This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor. In an emergency call [108](tel:108) or [112](tel:112).
+This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor.
 
 ## Related _conditions._
 
@@ -196,6 +196,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

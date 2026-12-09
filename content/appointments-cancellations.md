@@ -48,7 +48,7 @@ Book on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). Tell us your
 
 ## 02Clinic hours
 
-Monday to Saturday, 8 am to 8 pm. Sunday by appointment. A first visit takes about 60 minutes; follow-up sessions about 45 minutes .
+Monday to Saturday, 8 am to 8 pm. Sunday, 10 am to 7 pm. A first visit takes about 60 minutes; follow-up sessions about 45 minutes .
 
 ## 03Changing or cancelling
 
@@ -87,5 +87,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](terms-of-use.html)
 
 **Terms of use**Rules for using the site
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

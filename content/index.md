@@ -12,7 +12,7 @@ source_html: data/pages/index.json
 
 ![A physiotherapist mobilises a patient's shoulder in the treatment room](img/hero-a.webp)
 
-Ortho Sports Clinic Koramangala, Bengaluru
+Optra Care Koramangala, Bengaluru
 
 # Pain that stops your _day._ Injuries that stop your _game._
 
@@ -30,7 +30,7 @@ Physiotherapy for back, neck and joint pain, and for sports injuries. One team, 
 
 [Path 01Spine & Joint Care](#start) [Path 02Sports Physiotherapy](#start)
 
-Mon to Sat, 8 am to 8 pm **MPT-led** team **No** referral needed
+Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm **MPT-led** team **No** referral needed
 
 Lower back painNeck stiffnessSciaticaSlipped discFrozen shoulderDesk postureTension headachesAfter knee replacement Lower back painNeck stiffnessSciaticaSlipped discFrozen shoulderDesk postureTension headachesAfter knee replacement
 
@@ -212,7 +212,7 @@ Why people choose us
 
 A rehab gym on turf, inside the clinic
 
-Right now Open Mon to Sat, 8 am to 8 pm
+Right now Open Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm
 
 Booking No referral needed. Book directly.
 
@@ -376,9 +376,7 @@ Call or WhatsApp**+91 95913 67577**
 Emailinfo \[at\] optracare.com
 
 HoursMon to Sat, 8 am to 8 pm  
-Sunday by appointment
-
-EmergencyFor a medical emergency, call 108 or 112.
+Sunday, 10 am to 7 pm
 
 Do I need a doctor's referral?
 
@@ -423,6 +421,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

@@ -72,15 +72,13 @@ It can still hurt a lot. Keep gently moving, avoid long bed rest, and book a phy
 
 Worth checking**Book a physio assessment this week.**
 
-Nothing here is an emergency, but pain that spreads, lingers or keeps returning does better with a proper plan than with waiting. We will check your nerves, strength and movement on the first visit.
+Nothing here needs urgent medical care, but pain that spreads, lingers or keeps returning does better with a proper plan than with waiting. We will check your nerves, strength and movement on the first visit.
 
 [Book this week](#)
 
 Please do not wait**See a doctor today.**
 
-These signs are uncommon, but they need a medical check before physiotherapy. If you have new bladder or bowel problems or numbness in the saddle area, go to an emergency department now or call [108](tel:108) or [112](tel:112).
-
-[Call 112](tel:112)
+These signs are uncommon, but they need a medical check before physiotherapy. If you have new bladder or bowel problems or numbness in the saddle area, seek urgent medical care.
 
 This is a guide, not a diagnosis. If you are unsure, call us and ask.
 
@@ -325,6 +323,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

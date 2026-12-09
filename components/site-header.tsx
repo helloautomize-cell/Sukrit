@@ -93,12 +93,9 @@ export function UtilityBar() {
   return (
     <div className="utility">
       <div className="in">
-        <span className="em">
-          Medical emergency? Call <b>108</b> or <b>112</b>
-        </span>
         <OpenStatus />
         <span>
-          Mon to Sat <b>8 am to 8 pm</b> · Sunday closed
+          Mon to Sat <b>8 am to 8 pm</b> · Sun <b>10 am to 7 pm</b>
         </span>
         <Link
           prefetch={false}
@@ -508,7 +505,7 @@ function MobileMenu({ open, close }: { open: boolean; close: () => void }) {
           </button>
         </div>
         <MobileItems close={close} />
-        <div className="mm-hours">Mon to Sat, 8 am to 8 pm · Sunday closed</div>
+        <div className="mm-hours">Mon to Sat, 8 am to 8 pm · Sun, 10 am to 7 pm</div>
         <div className="mm-cta">
           <a className="btn btn-ghost" href={telHref}>
             <PhoneIcon className="ico" />

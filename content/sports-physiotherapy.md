@@ -245,9 +245,9 @@ Leg swings
 
 ![Treatment bays at the clinic](img/b1-15.webp)**Shockwave & dry needling**for stubborn tendon pain
 
-## Go to a doctor or emergency first if
+## Go to a doctor first if
 
-These injuries need a medical check, and maybe an X-ray, before physiotherapy. In an emergency call **108** or **112**.
+These injuries need a medical check, and maybe an X-ray, before physiotherapy.
 
 - You can't put any weight on the leg
 - A joint looks out of shape
@@ -438,6 +438,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

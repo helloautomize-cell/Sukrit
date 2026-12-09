@@ -94,7 +94,7 @@ Gradually easier as strength and confidence build.
 
 ### Tell us first if you have
 
-- A medical emergency. Call 108 or 112
+- Symptoms that may need urgent medical care
 - New symptoms that have not been checked by a doctor
 - Problems that need clinic equipment such as shockwave or the rehab gym
 - When you can travel easily, as the clinic offers more equipment
@@ -193,7 +193,7 @@ Many people use both: home visits early on, then the clinic as they get stronger
 
 Home physiotherapy is safe and gentle when it is matched to you. Your physio will check how you feel at every visit and adjust the session.
 
-Call a doctor or go to hospital if you notice new chest pain or breathlessness, sudden weakness or numbness, a fall with a head injury, a hot or leaking surgical wound, or sudden calf pain and swelling. In an emergency, call 108 or 112.
+Call a doctor or go to hospital if you notice new chest pain or breathlessness, sudden weakness or numbness, a fall with a head injury, a hot or leaking surgical wound, or sudden calf pain and swelling.
 
 ## Home physiotherapy from OptraCare, Koramangala
 
@@ -239,7 +239,7 @@ No, but if you have had surgery, please share your discharge summary and any ins
 
 What if I need to go to hospital?
 
-If anything worries us during a visit, we will tell you straight away and help you get the right care. In an emergency, call 108 or 112.
+If anything worries us during a visit, we will tell you straight away and help you get the right care.
 
 Often combined with
 
@@ -270,6 +270,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

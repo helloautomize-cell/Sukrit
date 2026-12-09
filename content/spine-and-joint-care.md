@@ -254,7 +254,7 @@ PainStrength*Illustration of a typical recovery*
 
 ## See a doctor urgently if
 
-These signs need a medical check before physiotherapy. In an emergency call **108** or **112**.
+These signs need a medical check before physiotherapy.
 
 - Loss of bladder or bowel control
 - Numbness in the groin or inner thighs
@@ -430,6 +430,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

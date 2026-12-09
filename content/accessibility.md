@@ -90,5 +90,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](medical-disclaimer.html)
 
 **Medical disclaimer**What our pages can and cannot do
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

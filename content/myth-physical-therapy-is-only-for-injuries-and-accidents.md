@@ -147,7 +147,7 @@ Is it safe during pregnancy?
 
 Yes. Physiotherapy is a safe and helpful option for back and pelvic pain in pregnancy, with treatment adjusted for each stage.
 
-This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor. In an emergency call [108](tel:108) or [112](tel:112).
+This guide is general information, not a diagnosis. If you are worried, please see a physiotherapist or doctor.
 
 ## Related _conditions._
 
@@ -196,6 +196,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

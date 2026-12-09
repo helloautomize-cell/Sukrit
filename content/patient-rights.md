@@ -89,5 +89,3 @@ This page is a working draft for the preview. The final text goes to the clinic'
 [](privacy-policy.html)
 
 **Privacy policy**What we collect and why
-
-**Medical emergency? Call 108 or 112.** Do not wait for a WhatsApp reply. Go to the nearest emergency department.

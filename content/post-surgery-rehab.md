@@ -246,7 +246,7 @@ Rehab is safe, but surgery carries some risks you should know. Contact your surg
 - New chest pain or difficulty breathing
 - Numbness or weakness that is getting worse
 
-For a medical emergency, call 108 or 112.
+If any of these symptoms appear, seek urgent medical care.
 
 ## Post-surgery rehab at OptraCare, Koramangala
 
@@ -333,6 +333,7 @@ Please add your name and a valid mobile number.
 - No referral needed
 - Same-day slots often available
 - Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Your story starts here
 

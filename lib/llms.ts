@@ -131,7 +131,6 @@ The Markdown links below are concise machine-readable mirrors. Canonical HTML pa
 - Hours: ${site.hoursDisplay}
 - Lead physiotherapist: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.role}
 - Booking: no referral is needed; consultation fees are shared at the time of booking
-- Medical emergencies: the site directs patients to call 108 or 112 rather than using website content for emergency care
 - Full content file: ${base}/llms-full.txt
 
 ## Start here
@@ -196,7 +195,7 @@ ${cleanMarkdown(page.markdown)}
 
 Base URL: ${base}/
 
-This file combines the indexable public pages on ${site.domain}. Markdown mirrors for individual pages are available by replacing a trailing slash with .md, for example ${base}/back-pain.md. The content is educational and does not replace assessment, diagnosis or emergency care. Medical emergency guidance on the site directs patients to call 108 or 112.
+This file combines the indexable public pages on ${site.domain}. Markdown mirrors for individual pages are available by replacing a trailing slash with .md, for example ${base}/back-pain.md. The content is educational and does not replace assessment, diagnosis or urgent medical care.
 
 ## Page index
 ${pages
