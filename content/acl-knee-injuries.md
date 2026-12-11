@@ -42,7 +42,7 @@ Try today: rest, ice, compression and elevation, crutches if you cannot walk nor
 
 **Not every tear**needs surgery, it depends on your goals
 
-**9 to 12 months**typical return to pivoting sport after reconstruction
+**7 to 9 months**typical return to pivoting sport after reconstruction
 
 **Prevention works**warm-up programmes cut ACL injury risk
 
@@ -184,7 +184,7 @@ They say**"Surgery fixes the knee."***Tap to see what we know*What we know**Surg
 
 Strength, control and confidence come from months of training.
 
-They say**"Six months and you are back."***Tap to see what we know*What we know**Returning before nine months raises re-injury risk.**
+They say**"Six months and you are back."***Tap to see what we know*What we know**Returning too early raises re-injury risk.**
 
 Time plus passing strength and hop tests is the safest guide.
 

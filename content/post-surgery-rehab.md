@@ -129,7 +129,7 @@ Every operation heals on its own clock. These are typical ranges we see when reh
 |                    | Walking unaided | Driving      | Desk work    | Sport or heavy work        |
 | ------------------ | --------------- | ------------ | ------------ | -------------------------- |
 | Knee replacement   | 2 to 6 weeks    | 4 to 6 weeks | 4 to 8 weeks | 3 to 6 months (low impact) |
-| ACL reconstruction | 2 to 4 weeks    | 2 to 6 weeks | 1 to 3 weeks | 9 to 12 months             |
+| ACL reconstruction | 2 to 4 weeks    | 2 to 6 weeks | 1 to 3 weeks | 7 to 9 months              |
 | Hip replacement    | 2 to 6 weeks    | 4 to 6 weeks | 3 to 6 weeks | 3 to 6 months (low impact) |
 | Shoulder repair    | Same day        | 6 to 8 weeks | 2 to 6 weeks | 4 to 9 months              |
 | Meniscus repair    | 4 to 6 weeks    | 3 to 6 weeks | 1 to 3 weeks | 4 to 6 months              |
@@ -202,7 +202,7 @@ Timelines vary a lot with the type of surgery, so treat this as a general pictur
 
     Work, driving, sport and harder activity, each unlocked by tests.
 
-For an ACL reconstruction, return to sport usually comes much later, often nine months or more, and only after passing strength and hop tests.
+For an ACL reconstruction, return to sport usually comes much later, often seven to nine months, and only after passing strength and hop tests.
 
 ## Milestones we look for
 
@@ -286,7 +286,7 @@ It helps a lot. Please bring your discharge summary, the operation notes and any
 
 How long does rehab take?
 
-It depends on the surgery. A knee replacement often takes three to six months to feel normal. Returning to sport after an ACL reconstruction usually takes nine months or more.
+It depends on the surgery. A knee replacement often takes three to six months to feel normal. Returning to sport after an ACL reconstruction usually takes seven to nine months.
 
 Is it normal for the joint to swell?
 
