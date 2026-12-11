@@ -132,21 +132,21 @@ You can book directly. No doctor's letter is needed to see a physiotherapist.
 
 Your first visit
 
-## From hello to a plan, _in about an hour._
+## From hello to a plan, _in about 45 minutes._
 
 1.  1Before**Message or call**
 
     Tell us briefly what is going on. We suggest a time and send you directions.
 
-2.  20 to 15 min**Your story**
+2.  20 to 10 min**Your story**
 
     Your physio asks about your pain, your work, your sport and your goals.
 
-3.  315 to 45 min**Assessment and first treatment**
+3.  310 to 35 min**Assessment and first treatment**
 
     Movement, strength and joint tests, then treatment to start easing things.
 
-4.  445 to 60 min**Your plan**
+4.  435 to 45 min**Your plan**
 
     What is wrong, what will help, how long it should take, and exercises to start today.
 
@@ -213,7 +213,7 @@ Save our WhatsApp number before you leave home. If you cannot find the entrance,
 
 The clinic is on the first floor and is reached by stairs. If stairs are difficult for you right now, for example after surgery or during a bad flare-up, tell us when you book. We may suggest a home visit for the first sessions instead.
 
-Treatment happens in private rooms or curtained bays, and you can ask for a physiotherapist of a particular gender. Tell us if you would like a family member or carer to join you.
+Treatment happens in curtained treatment bays, and you can ask for a physiotherapist of a particular gender. Tell us if you would like a family member or carer to join you.
 
 ## On the day
 
@@ -271,7 +271,7 @@ No. You can book directly with a physiotherapist. If you have seen a doctor, bri
 
 How long is the first appointment?
 
-Plan for about an hour. Follow-up sessions are usually shorter.
+Plan for about 45 minutes. Follow-up sessions are usually about the same length.
 
 How can I pay?
 

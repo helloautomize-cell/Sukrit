@@ -102,7 +102,7 @@ Neither needed a referral. Priya booked on WhatsApp from her desk. Arjun called 
 
 Chapter 4 · Listen, test, explain
 
-### The first hour is mostly listening.
+### The first visit is mostly listening.
 
 Their physiotherapist asks when it hurts, then watches them bend, squat and reach. Priya learns her back pain starts at her hips. Arjun learns which part of his knee is weak, and what will make it strong.
 
@@ -220,35 +220,35 @@ Spine care, our way
 
 Every vertebra in the logo is a stage of rehab.
 
-![A private treatment room](img/b2-04.webp)
+![The bright reception and waiting area at OptraCare](img/b2-05.webp)
 
-Private rooms
+A calm place to wait
 
-Home physiotherapy Can't travel after surgery? We come to you across most of Bangalore.
+Home physiotherapy Can't travel after surgery? We can visit you at home around Koramangala, arranged with your physio in advance. [Chat to plan a home visit](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20ask%20about%20a%20home%20physiotherapy%20visit.%20My%20area%20is%3A%20)
 
 Find us First floor, above RBL Bank, 80 Feet Road, Koramangala. Lift available. [Directions](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
 
-One teamThe same physios for desk pain and sports injuries. PA
+One teamThe same physios for desk pain and sports injuries.
 
 Your first visit
 
-## One hour, _minute by minute._
+## 45 minutes, _minute by minute._
 
 Wear loose clothes and bring any scans or reports. No referral needed.
 
-1.  0 to 15 min**We listen**
+1.  0 to 10 min**We listen**
 
     When it started, what makes it worse, and what you want to get back to.
 
-2.  15 to 35 min**We test**
+2.  10 to 25 min**We test**
 
     We watch you bend, squat, reach and walk, and check strength, range and nerves.
 
-3.  35 to 50 min**We explain**
+3.  25 to 38 min**We explain**
 
     What we found, in plain words, and treatment usually begins the same day.
 
-4.  50 to 60 min**You take a plan**
+4.  38 to 45 min**You take a plan**
 
     A short set of exercises sent on WhatsApp, and the next step agreed together.
 
@@ -352,7 +352,7 @@ The clinic and its second space sit next to each other on the same stretch of 80
 
 - Lift
 - Rehab gym
-- Private rooms
+- Open Sundays
 - Parking
 
 [Book a visit](#book)[Get directions](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
@@ -396,7 +396,7 @@ Loose, comfortable clothes you can move in. Shorts help for knee and hip problem
 
 Can you treat me at home?
 
-Yes, home physiotherapy is available across most of Bangalore for people who cannot travel, such as after surgery.
+Yes, for people who cannot travel, such as after surgery. Home visits cover Koramangala and nearby areas, and are arranged with the physiotherapist in advance, so message us first to plan one.
 
 Reviewed by Sukrit Debnath, MPT · Last reviewed
 

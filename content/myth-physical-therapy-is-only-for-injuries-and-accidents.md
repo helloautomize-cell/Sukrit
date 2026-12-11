@@ -89,7 +89,7 @@ A lot of injuries we treat could have been avoided. A runner increases distance 
 
 ## What a physio session actually looks like
 
-People are often surprised that a physiotherapy session is not just massage or machines. At OptraCare a typical first session lasts about 45 minutes to an hour and includes four parts.
+People are often surprised that a physiotherapy session is not just massage or machines. At OptraCare a typical first session lasts about 45 minutes and includes four parts.
 
 - A conversation about your symptoms, your work, your sport and your goals
 - A physical examination of movement, strength, joints and nerves

@@ -136,7 +136,7 @@ Your first visit
 
 ## What happens when _you come in._
 
-Your first appointment is about understanding the problem properly. No rushing, no machines-only sessions, and a clear plan before you leave. Most people know what is wrong and what to do next by the end of the hour.
+Your first appointment is about understanding the problem properly. No rushing, no machines-only sessions, and a clear plan before you leave. Most people know what is wrong and what to do next by the end of the first visit.
 
 1.  01**Book in a minute**
 
@@ -176,7 +176,7 @@ Loose, comfortable clothes so we can see and move the area. Shorts for knee, hip
 
 **How long**
 
-Plan for about 45 to 60 minutes for the first visit and 30 to 45 minutes for follow-ups.
+Plan for about 45 minutes for the first visit, and about the same for follow-ups.
 
 Plain-language glossary
 
@@ -249,7 +249,6 @@ Questions
 Do I need a referral to book?
 
 No. You can book directly with OptraCare. If anything in your assessment needs a doctor, we will tell you and help arrange it.
-
 
 How many sessions will I need?
 

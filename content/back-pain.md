@@ -164,7 +164,7 @@ At OptraCare
 
 ## What happens _when you come in._
 
-One physiotherapist, one hour, and a plan you understand before you leave. Scroll through the four stages.
+One physiotherapist, about 45 minutes, and a plan you understand before you leave. Scroll through the four stages.
 
 ![](img/b1-05.webp)![](img/b1-07.webp)![](img/b1-16.webp)![](img/b1-12.webp) 01
 

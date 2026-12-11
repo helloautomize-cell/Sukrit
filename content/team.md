@@ -62,7 +62,7 @@ Focus**Sports and musculoskeletal**
 
 Also trained in**Ergonomics**
 
-Registration****
+Registration\*\*\*\*
 
 The team
 
@@ -136,9 +136,9 @@ Rehab area and turf
 
 Treatment bays
 
-![Private treatment room with a bed and equipment trolley](img/b2-04.webp)
+![A treatment bed with an equipment trolley](img/b2-04.webp)
 
-Private room
+Treatment room
 
 ![Waiting area with wooden floor and chairs](img/b2-05.webp)
 
@@ -227,7 +227,7 @@ After surgery, we follow your surgeon's protocol closely. With your permission w
 
 ## Our clinic and its two spaces
 
-The clinic sits on the first floor above RBL Bank, with a second space right beside it. Between them there are private treatment rooms, curtained treatment bays, a reception and waiting area, and a rehab area with turf and exercise equipment, so you can move from hands-on care to real training without leaving the building.
+The clinic sits on the first floor above RBL Bank, with a second space right beside it. Between them there are curtained treatment bays, a reception and waiting area, and a rehab area with turf and exercise equipment, so you can move from hands-on care to real training without leaving the building.
 
 We chose to keep it as one clinic rather than open many branches. It means the team works side by side every day, talks through cases in person, and keeps the same standard for every patient who walks in.
 

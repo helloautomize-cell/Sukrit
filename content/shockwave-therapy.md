@@ -20,7 +20,7 @@ Strong sound wave pulses reach a tendon that has stopped healing and give it the
 
 [Book a session](#book) [How it works](#how)
 
-![A private treatment room with a treatment bed and equipment trolley](img/b2-04.webp)
+![A treatment bed with an equipment trolley](img/b2-04.webp)
 
 Session  
 15 to 20 min

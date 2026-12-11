@@ -21,7 +21,7 @@ Back, neck and joint pain, treated at the cause. We find out why it hurts, ease 
 [Book an assessment](#book) [Where does it hurt?](#explorer)
 
 Assessment  
-60 min
+45 min
 
 Referral  
 Not needed
@@ -191,7 +191,7 @@ Head tilt **0°** Estimated loads from Hansraj, Surgical Technology Internationa
 
 Desk rule Stand Move every 30 minutes.
 
-![A private treatment room](img/b2-04.webp)Private rooms for every session
+![A treatment bed with an equipment trolley](img/b2-04.webp)One-to-one care, every session
 
 Bring your scans We go through your MRI and X-ray reports with you, in plain words.
 
@@ -367,7 +367,7 @@ Exercise is one of the most effective treatments for joint pain. Stronger muscle
 
 ## Spine and joint care at OptraCare, Koramangala
 
-Our Koramangala clinic, above RBL Bank on 80 Feet Road, is set up for one-to-one care, with private treatment rooms and a rehab area for guided exercise. Your plan is led by a qualified physiotherapist from your first visit to your last.
+Our Koramangala clinic, above RBL Bank on 80 Feet Road, is set up for one-to-one care, with treatment bays and a rehab area for guided exercise. Your plan is led by a qualified physiotherapist from your first visit to your last.
 
 If pain is stopping you from working, sleeping or doing what you enjoy, book an assessment. We will give you an honest view of what is going on and what will help.
 

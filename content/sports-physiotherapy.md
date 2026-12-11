@@ -21,7 +21,7 @@ Sprains, tears and overuse injuries, treated by physios who think like coaches. 
 [Book an assessment](#book) [Find your sport](#sport)
 
 Assessment  
-60 min
+45 min
 
 Before you play  
 Tested
@@ -159,7 +159,7 @@ Settle pain and swelling, and keep the rest of you moving while the injury calms
 
 Load
 
-![A private treatment room with a treatment bed](img/b2-04.webp)
+![A treatment bed with an equipment trolley](img/b2-04.webp)
 
 Step 2
 

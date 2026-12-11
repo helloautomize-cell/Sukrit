@@ -811,14 +811,14 @@ nav.main .d {
   margin-top: 56px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 .mq-row {
   display: flex;
-  gap: 12px;
+  gap: 10px;
   width: max-content;
   animation: mq 60s linear infinite;
 }
@@ -830,13 +830,13 @@ nav.main .d {
   animation-play-state: paused;
 }
 .mq-row span {
-  font: 700 clamp(1rem, 1.6vw, 1.25rem) var(--f-display);
-  padding: 14px 22px;
+  font: 700 clamp(0.8rem, 1.05vw, 0.95rem) var(--f-display);
+  padding: 9px 16px;
   border-radius: 999px;
   white-space: nowrap;
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 9px;
 }
 .mq-row.a span {
   background: var(--blue-wash);
@@ -847,8 +847,8 @@ nav.main .d {
   color: var(--green);
 }
 .mq-row span i {
-  width: 8px;
-  height: 8px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: currentColor;
   opacity: 0.5;
@@ -2027,6 +2027,99 @@ html:not(.anim) .vert i {
 }
 .vert i:nth-child(6) {
   transition-delay: 0.5s;
+}
+/* bento: spine illustration (same build as the spine explorer) */
+.t-spine .v {
+  font-size: 1.1rem;
+  max-width: 64%;
+  position: relative;
+}
+.bspine {
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  right: 14px;
+  height: calc(100% - 28px);
+  width: auto;
+  overflow: visible;
+}
+.bspine .body,
+.bspine .proc {
+  fill: #fff;
+  stroke: var(--panel);
+  stroke-width: 1.3px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.5s var(--ease);
+}
+.bspine .disc {
+  fill: #c3e6cb;
+}
+.bspine .vb {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+  transition-delay: calc(var(--k) * 0.05s);
+}
+.tile.on .bspine .vb,
+html:not(.anim) .bspine .vb {
+  opacity: 1;
+}
+.tile.on .bspine .vb .body,
+html:not(.anim) .bspine .vb .body {
+  transition-delay: calc(0.6s + var(--k) * 0.05s);
+}
+.tile.on .bspine .r0 .body,
+.tile.on .bspine .r1 .body,
+html:not(.anim) .bspine .r0 .body,
+html:not(.anim) .bspine .r1 .body {
+  fill: var(--blue);
+}
+.tile.on .bspine .r2 .body,
+.tile.on .bspine .r3 .body,
+html:not(.anim) .bspine .r2 .body,
+html:not(.anim) .bspine .r3 .body {
+  fill: var(--green-logo);
+}
+.tile.on .bspine .vb .body {
+  animation: vbw 4.2s ease-in-out calc(2s + var(--k) * 0.06s) infinite;
+}
+@keyframes vbw {
+  0%,
+  12%,
+  100% {
+    opacity: 1;
+  }
+  6% {
+    opacity: 0.35;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tile.on .bspine .vb .body {
+    animation: none;
+  }
+}
+/* bento: home visit tile */
+.t-home .route {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  width: min(46%, 260px);
+  height: 46px;
+}
+.t-home .v {
+  max-width: 36ch;
+  font-size: 1.1rem;
+}
+/* bento: home visit chat link */
+.hv-chat {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 0.9rem;
+  align-self: flex-start;
+}
+.hv-chat .ico {
+  width: 18px;
+  height: 18px;
 }
 .tabs-mini {
   display: flex;
@@ -4837,7 +4930,7 @@ html:not(.anim) .hud .lbl {
 }
 .fv2-list .tm {
   flex: none;
-  width: 104px;
+  width: 112px;
   font: 800 0.72rem var(--f-display);
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -4901,7 +4994,7 @@ html.anim .fv2.fv2-h .fv2-list li.on p {
   stroke-linecap: butt;
   transform: rotate(-90deg);
   transform-origin: 260px 260px;
-  stroke-dasharray: 0 60;
+  stroke-dasharray: 0 45;
   stroke-dashoffset: calc(var(--a) * -1);
 }
 .fv2-ring .s0 {

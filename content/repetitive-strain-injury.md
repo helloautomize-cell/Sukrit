@@ -32,7 +32,7 @@ Repetitive strain injury, or RSI, covers pain from doing the same movement many 
 
 *04*Tingling fingers at night
 
-![Close-up of a wrist exercise with a resistance band](img/b2-01.webp)![Therapist examining a patient](img/b1-04.webp)![Private treatment room at OptraCare](img/b2-04.webp)![Physiotherapist guiding an exercise](img/b1-16.webp)01 / 04
+![Close-up of a wrist exercise with a resistance band](img/b2-01.webp)![Therapist examining a patient](img/b1-04.webp)![A treatment bed with an equipment trolley](img/b2-04.webp)![Physiotherapist guiding an exercise](img/b1-16.webp)01 / 04
 
 Sounds like**Wrist tendon overload**
 
