@@ -25,7 +25,7 @@ const chips = [
 const tips = [
   ["All treatments", "Nine ways we help, explained simply", "/treatments/", "/images/b2-07.webp"],
   ["Visit the clinic", "80 Feet Road, above RBL Bank", "/visit/", "/images/b2-02.webp"],
-  ["Meet the team", "The people who will treat you", "/team/", "/images/b2-03.webp"],
+  ["Meet the team", "The people who will treat you", "/team/", "/images/team-group.webp"],
 ] as const;
 
 export default function NotFound() {

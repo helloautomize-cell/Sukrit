@@ -20,31 +20,33 @@ You will not be handed from desk to desk. The physio who assesses you is the one
 
 [Book with the team](#)[Meet our lead](#lead)
 
-![The OptraCare team of five giving a thumbs up in the clinic](img/b2-03.webp)
+![The six OptraCare physiotherapists standing together in the clinic](img/team-group.webp)
 
-01 / 05**Sukrit Debnath**Co-founder, Chief PhysiotherapistSports injuries, spine and ergonomics. Reviews every plan.
+01 / 06**Sukrit Debnath**Co-founder, Chief PhysiotherapistSports injuries, spine and ergonomics. Reviews every plan.
 
 Real team, real clinic. Koramangala.
 
 **Sukrit**Lead physio
 
-**Team member**Name to confirm
+**Vignesh**Sports physio
 
-**Team member**Name to confirm
+**Sudhanshi**MSK physio
 
-**Team member**Name to confirm
+**Rajashri**Manual therapy
 
-**Team member**Name to confirm
+**Chhaya**Ortho rehab
+
+**Karthik**MSK and sports
 
 **1:1**Every session, one physio
 
-**5**People in the clinic team
+**6**Physiotherapists in the team
 
 **MPT**Led by a Masters physio
 
 **2**Paths: spine and sports
 
-![Portrait of Sukrit Debnath in a white coat](img/b1-13.webp)
+![Sukrit Debnath, Chief Physiotherapist, arms crossed in the OptraCare team polo](img/team-sukrit-lead.webp)
 
 MPT
 
@@ -68,17 +70,98 @@ The team
 
 ## Meet your _physiotherapists._
 
-Tap a card to see what each physio focuses on. Names and details are being confirmed with the clinic.
+Tap a card to see what each physio focuses on, then read their full profile below.
 
-![Sukrit Debnath](img/b1-13.webp)**Sukrit Debnath**Chief PhysiotherapistFocus**Sports injuries, spine, return to sport, ergonomics**Good to knowLeads the clinical team and reviews complex cases.Languages
+![Sukrit Debnath, Co-founder, Chief Physiotherapist](img/team-sukrit.webp)**Sukrit Debnath**Co-founder, Chief PhysiotherapistFocus**Sports injuries, spine, return to sport, ergonomics**Good to knowLeads the clinical team and reviews complex cases.
 
-![A physiotherapist in a maroon saree](img/b1-01.webp)**Name **PhysiotherapistFocus**Back and neck pain, women's health **Good to knowAreas of focus to be confirmed with the clinic.Languages
+![Dr. Vignesh Raj, Sports Physiotherapist, MPT](img/team-vignesh.webp)**Dr. Vignesh Raj**Sports Physiotherapist, MPTFocus**Sports and musculoskeletal injuries, post-operative rehab**Good to knowDry needling, joint mobilisation and therapeutic taping.
 
-![A physiotherapist in glasses and a white coat](img/b1-08.webp)**Name **PhysiotherapistFocus**Post-surgery rehab, knee and shoulder **Good to knowAreas of focus to be confirmed with the clinic.Languages
+![Dr. Sudhanshi, Musculoskeletal Physiotherapist](img/team-sudhanshi.webp)**Dr. Sudhanshi**Musculoskeletal PhysiotherapistFocus**Sports rehab, knee and shoulder, ligament injuries, spine**Good to knowMaster's in Musculoskeletal Sciences, Manipal University.
 
-![A physiotherapist mobilising a patient's shoulder](img/b2-09.webp)**Name **PhysiotherapistFocus**Manual therapy, shoulder pain **Good to knowAreas of focus to be confirmed with the clinic.Languages
+![Dr. Rajashri, Physiotherapist](img/team-rajashri.webp)**Dr. Rajashri**PhysiotherapistFocus**Mulligan's mobilisation with movement, manual therapy**Good to knowAlso uses dry needling and taping techniques.
 
-![A physiotherapist coaching a wall squat with an exercise ball](img/b1-12.webp)**Name **PhysiotherapistFocus**Exercise therapy, knee pain **Good to knowAreas of focus to be confirmed with the clinic.Languages
+![Dr. Chhaya, Physiotherapist, orthopaedic and MSK rehab](img/team-chhaya.webp)**Dr. Chhaya**Physiotherapist, orthopaedic and MSK rehabFocus**Orthopaedic and musculoskeletal rehabilitation**Good to knowManual therapy, dry needling and cupping therapy.
+
+![Dr. Karthik Krishnan, Physiotherapist, MPT](img/team-karthik.webp)**Dr. Karthik Krishnan**Physiotherapist, MPTFocus**Musculoskeletal rehab, sports injuries, post-operative recovery**Good to knowAbout 5 years of sports and clinical experience.
+
+In more detail
+
+## Get to know _your physio._
+
+Pick a name to read their profile. You can ask for any of them when you book.
+
+### Dr. Vignesh Raj
+
+Sports Physiotherapist, MPT.
+
+- Sports injuries
+- Post-operative rehab
+- Dry needling
+- Joint mobilisation
+- Therapeutic taping
+
+Dr. Vignesh Raj is an MPT-qualified Sports Physiotherapist at OptraCare with a strong interest in movement science, injury management and performance-based rehabilitation. His clinical expertise includes sports and musculoskeletal injuries, post-operative rehabilitation, dry needling, joint mobilisation and therapeutic taping.
+
+He believes that successful rehabilitation goes beyond pain relief. His approach focuses on identifying movement-related limitations, addressing underlying dysfunctions, and developing tailored rehabilitation strategies that build strength, mobility and confidence. With a combination of hands-on techniques and progressive exercise-based care, he strives to help every patient achieve lasting recovery and return to an active lifestyle.
+
+### Dr. Sudhanshi
+
+Musculoskeletal Physiotherapist. Master's in Musculoskeletal Sciences, Manipal University
+
+- Sports rehabilitation
+- Knee and shoulder
+- Ligament injuries
+- Muscle strains
+- Spinal disorders
+
+Dr. Sudhanshi is a Musculoskeletal Physiotherapist with a Master's degree in Musculoskeletal Sciences from Manipal University, specialising in orthopaedic and manual therapy. She has a keen interest in sports rehabilitation, musculoskeletal conditions and functional movement restoration.
+
+Her clinical expertise includes the assessment and rehabilitation of sports-related injuries, knee and shoulder conditions, ligament injuries, muscle strains and spinal disorders. She uses evidence-based physiotherapy approaches, including manual therapy, joint mobilisation, therapeutic exercise, progressive strengthening and neuromuscular retraining.
+
+She is passionate about helping people move better, recover stronger and achieve their functional goals.
+
+### Dr. Rajashri
+
+Physiotherapist.
+
+- Mulligan's MWM
+- Dry needling
+- Taping techniques
+- Manual therapy
+
+Dr. Rajashri is a dedicated physiotherapist at OptraCare, passionate about helping patients recover from injuries, restore mobility and improve their quality of life.
+
+She specialises in Mulligan's Mobilisation with Movement (MWM), dry needling, taping techniques and manual therapy to manage musculoskeletal conditions and improve functional recovery.
+
+Her patient-centred approach combines evidence-based treatment with compassion and individualised care. Committed to continuous learning, she works to deliver effective rehabilitation, empower patients, and help them return to their daily activities with confidence and independence.
+
+### Dr. Chhaya
+
+Physiotherapist, orthopaedic and musculoskeletal rehab.
+
+- Manual therapy
+- Dry needling
+- Cupping therapy
+- Therapeutic exercise
+
+Dr. Chhaya is a physiotherapist specialising in orthopaedic and musculoskeletal rehabilitation at OptraCare. Her clinical approach combines evidence-based practice, advanced manual therapy and personalised rehabilitation programmes to restore movement, improve physical function and support long-term recovery.
+
+With expertise in manual therapy, dry needling and cupping therapy, she combines specialised hands-on techniques with progressive therapeutic exercises to deliver complete, goal-oriented care.
+
+She is passionate about clinical excellence and patient-centred rehabilitation, focusing on understanding individual needs, improving functional outcomes, and helping patients regain strength, confidence and quality of life.
+
+### Dr. Karthik Krishnan
+
+Physiotherapist, MPT. About 5 years of sports and clinical experience
+
+- Musculoskeletal rehab
+- Sports injuries
+- Post-operative recovery
+- Functional restoration
+
+Dr. Karthik Krishnan is an MPT-qualified physiotherapist with around 5 years of sports and clinical experience. He is dedicated to patient-centred, evidence-based physiotherapy, with a strong focus on musculoskeletal rehabilitation, sports injuries, post-operative recovery and functional restoration.
+
+He follows a systematic, goal-oriented approach: a detailed clinical assessment, an individual rehabilitation programme, progressive exercise, and continuous checks on how you are doing. He combines evidence-based practice with hands-on clinical skills to help patients recover fully, regain independence, and return to their daily activities and sport.
 
 What we believe
 

@@ -334,7 +334,7 @@ ii.**Say it plainly**You understand what is wrong and why each step helps.
 
 iii.**Hand it back to you**Every plan ends with exercises you can do on your own.
 
-![The OptraCare team of five physiotherapists giving a thumbs up](img/b2-03.webp)The OptraCare team
+![The six OptraCare physiotherapists standing together in the clinic](img/team-group.webp)The OptraCare team
 
 Visit us
 
