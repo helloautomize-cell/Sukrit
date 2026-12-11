@@ -270,7 +270,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 How soon after surgery should I start?
 
@@ -312,9 +312,9 @@ Often combined with
 
 [![](img/b1-05.webp)**Home physiotherapy**Rehab at home in the early weeks.](home-physiotherapy.html)[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b1-16.webp)**Strength & conditioning**The final stage before sport.](strength-and-conditioning.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

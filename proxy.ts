@@ -20,6 +20,23 @@ export function proxy(request: NextRequest) {
     return response;
   }
 
+  if (path === "/webhooks") {
+    url.pathname = "/webhooks/";
+    return NextResponse.rewrite(url);
+  }
+
+  const lastSegment = url.pathname.split("/").pop() || "";
+  if (
+    !url.pathname.endsWith("/") &&
+    !lastSegment.includes(".") &&
+    !path.startsWith("/api/") &&
+    !path.startsWith("/_next/")
+  ) {
+    const target = new URL(request.url);
+    target.pathname = `${target.pathname}/`;
+    return NextResponse.redirect(target, 308);
+  }
+
   if (production && host === "www.optracare.com") {
     url.host = "optracare.com";
     url.protocol = "https:";

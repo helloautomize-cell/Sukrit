@@ -276,7 +276,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I use heat or ice?
 
@@ -302,9 +302,9 @@ What if I cannot come to the clinic?
 
 If climbing stairs or travelling is too painful, we can start with [home physiotherapy](home-physiotherapy.html) and move to the clinic when you are ready.
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

@@ -395,7 +395,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I have to stop training?
 
@@ -417,9 +417,9 @@ Can my coach be involved?
 
 With your permission, we can share your plan and your progress with your coach, so training and rehab work together.
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

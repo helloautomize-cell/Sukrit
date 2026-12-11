@@ -312,9 +312,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I stop going to the gym?
 
@@ -368,9 +368,9 @@ Yes. With your permission we share the plan with your coach, so your programme a
 
 [Related condition**Back pain**Low back ache and flare-ups](back-pain.html)[Related condition**Shoulder injuries**Dislocation, rotator cuff, impingement](shoulder-injuries.html)[Treatment**Strength and conditioning**Train smarter](strength-and-conditioning.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

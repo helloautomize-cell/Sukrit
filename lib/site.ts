@@ -58,7 +58,7 @@ export const siteSchema = z.object({
   hoursConfirmed: z.boolean(),
   team: z.object({
     lead: z.object({
-      name: z.literal("Sukrit Debnath"),
+      name: z.literal("Dr. Sukrit Debnath"),
       qualification: z.literal("MPT"),
       role: z.literal("Co-founder and Chief Physiotherapist"),
       professionalTitle: z.literal("Physiotherapist"),
@@ -162,7 +162,7 @@ export const site = siteSchema.parse({
   hoursConfirmed: true,
   team: {
     lead: {
-      name: "Sukrit Debnath",
+      name: "Dr. Sukrit Debnath",
       qualification: "MPT",
       role: "Co-founder and Chief Physiotherapist",
       professionalTitle: "Physiotherapist",

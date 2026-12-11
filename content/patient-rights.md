@@ -72,7 +72,7 @@ Before a hands-on technique we will tell you what it is, why we suggest it, what
 
 ## 05Raising a concern
 
-If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern within and reply in full within .
+If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Dr. Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern within and reply in full within .
 
 This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 

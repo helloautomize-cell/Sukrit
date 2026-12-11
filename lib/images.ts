@@ -80,28 +80,28 @@ export const imageSlots = {
     "hero-desktop",
     "home-hero-desktop",
     "/images/hero-a.webp",
-    "Sukrit Debnath standing in the OptraCare treatment room",
+    "Dr. Sukrit Debnath standing in the OptraCare treatment room",
   ),
   homeHeroMobile: slot(
     "h-02",
     "hero-mobile",
     "home-hero-mobile",
     "/images/hero-a-m.webp",
-    "Sukrit Debnath standing in the OptraCare treatment room",
+    "Dr. Sukrit Debnath standing in the OptraCare treatment room",
   ),
   homeFounderPortrait: slot(
     "h-03",
     "square",
     "home-founder-portrait",
     "/images/b1-13.webp",
-    "Sukrit Debnath seated in the OptraCare clinic",
+    "Dr. Sukrit Debnath seated in the OptraCare clinic",
   ),
   reviewerHeadshot: slot(
     "h-04",
     "square",
     "reviewer-headshot",
     "/images/sukrit-p.webp",
-    "Sukrit Debnath, MPT, physiotherapist",
+    "Dr. Sukrit Debnath, MPT, physiotherapist",
   ),
   gateSpine: slot(
     "h-05",
@@ -122,7 +122,7 @@ export const imageSlots = {
     "3x4",
     "callback-photo",
     "/images/sukrit-1.webp",
-    "Sukrit Debnath writing notes at a clinic desk",
+    "Dr. Sukrit Debnath writing notes at a clinic desk",
   ),
 } satisfies Record<string, ImageSlot>;
 
@@ -132,14 +132,14 @@ export const firstVisitDialImages = [
     "round",
     "first-visit-listen",
     "/images/b1-05.webp",
-    "Sukrit Debnath listening to a patient during a consultation",
+    "Dr. Sukrit Debnath listening to a patient during a consultation",
   ),
   slot(
     "h-08b",
     "round",
     "first-visit-assess",
     "/images/b1-10.webp",
-    "Sukrit Debnath assessing a patient’s movement",
+    "Dr. Sukrit Debnath assessing a patient’s movement",
   ),
   {
     slot: "first-visit-treat",
@@ -156,7 +156,7 @@ export const firstVisitDialImages = [
     "round",
     "first-visit-plan",
     "/images/b2-06.webp",
-    "Sukrit Debnath showing a treatment plan to a patient",
+    "Dr. Sukrit Debnath showing a treatment plan to a patient",
   ),
 ] satisfies ImageSlot[];
 
@@ -300,14 +300,14 @@ export const sukritSceneImages = {
     "4x5",
     "team-founder-portrait",
     "/images/b1-13.webp",
-    "Sukrit Debnath seated in the OptraCare clinic",
+    "Dr. Sukrit Debnath seated in the OptraCare clinic",
   ),
   visitReception: slot(
     "sk-04",
     "wide",
     "visit-reception",
     "/images/b2-05.webp",
-    "Sukrit Debnath at the OptraCare reception counter",
+    "Dr. Sukrit Debnath at the OptraCare reception counter",
   ),
   backPain: slot(
     "sk-06",
@@ -405,7 +405,7 @@ export const sukritSceneImages = {
     "wide",
     "visit-welcome",
     "/images/b2-02.webp",
-    "Sukrit Debnath welcoming patients at the OptraCare reception",
+    "Dr. Sukrit Debnath welcoming patients at the OptraCare reception",
   ),
   successMoment: slot(
     "sk-23",

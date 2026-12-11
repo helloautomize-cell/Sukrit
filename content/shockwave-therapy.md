@@ -199,7 +199,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Does shockwave hurt?
 
@@ -241,9 +241,9 @@ Often combined with
 
 [![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b1-04.webp)**Dry needling**Releases tight, painful knots.](dry-needling.html)[![](img/b2-06.webp)**Custom 3D-printed insoles**Changes how load travels up your legs.](custom-insoles.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

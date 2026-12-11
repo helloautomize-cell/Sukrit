@@ -202,7 +202,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need insoles if I have flat feet?
 
@@ -244,9 +244,9 @@ Often combined with
 
 [![](img/b1-12.webp)**Exercise therapy**Strength for feet, calves and hips.](exercise-therapy.html)[![](img/b2-04.webp)**Shockwave therapy**For stubborn heel and Achilles pain.](shockwave-therapy.html)[![](img/b1-16.webp)**Strength & conditioning**For runners and athletes.](strength-and-conditioning.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

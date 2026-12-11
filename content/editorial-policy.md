@@ -58,7 +58,7 @@ People ask us the same questions every week. Is this serious? Do I need a scan? 
 
 ## 03Clinical review
 
-Every page about a condition or treatment is reviewed before it is published by Sukrit Debnath, Co-founder and Chief Physiotherapist . The date of the last review is shown on each page.
+Every page about a condition or treatment is reviewed before it is published by Dr. Sukrit Debnath, Co-founder and Chief Physiotherapist . The date of the last review is shown on each page.
 
 ## 04Sources we use
 

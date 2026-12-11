@@ -308,9 +308,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What is frozen shoulder?
 
@@ -348,9 +348,9 @@ Pendulum swings, table slides, assisted lifts with a stick and towel stretches b
 
 [Related condition**Neck pain**Desk neck, headaches, stiffness](neck-pain.html)[Treatment**Manual therapy**Hands-on joint mobilisation](manual-therapy.html)[Treatment**Cold laser therapy**Calm pain in the early phase](cold-laser-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

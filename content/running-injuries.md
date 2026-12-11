@@ -304,7 +304,7 @@ On Instagram
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/DAyEN92y9Eh.webp)Sukrit's runner's knee self-test](https://www.instagram.com/reel/DAyEN92y9Eh/)[![](img/ig/C7RWF3tpYnV.webp)Sukrit's running mobility routine](https://www.instagram.com/reel/C7RWF3tpYnV/)[![](img/ig/DP8y9EjkWMU.webp)Dry needling for heel pain](https://www.instagram.com/reel/DP8y9EjkWMU/)[![](img/ig/DBjE7INy2VG.webp)Reverse Nordic curls for knees](https://www.instagram.com/reel/DBjE7INy2VG/)
+[![](img/ig/DAyEN92y9Eh.webp)Dr. Sukrit's runner's knee self-test](https://www.instagram.com/reel/DAyEN92y9Eh/)[![](img/ig/C7RWF3tpYnV.webp)Dr. Sukrit's running mobility routine](https://www.instagram.com/reel/C7RWF3tpYnV/)[![](img/ig/DP8y9EjkWMU.webp)Dry needling for heel pain](https://www.instagram.com/reel/DP8y9EjkWMU/)[![](img/ig/DBjE7INy2VG.webp)Reverse Nordic curls for knees](https://www.instagram.com/reel/DBjE7INy2VG/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
@@ -312,9 +312,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can I keep running?
 
@@ -368,9 +368,9 @@ Yes. Many of the same injuries affect people who walk long distances or trek.
 
 [Related condition**Knee pain**Arthritis and everyday knee pain](knee-pain.html)[Related condition**Ankle sprain**Rolled ankles that keep giving way](ankle-sprain.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

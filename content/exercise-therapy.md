@@ -212,7 +212,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 I have pain. Won't exercise make it worse?
 
@@ -254,9 +254,9 @@ Often combined with
 
 [![](img/b2-07.webp)**Manual therapy**Frees stiff joints so you can move well.](manual-therapy.html)[![](img/b1-16.webp)**Strength & conditioning**The next step for sport and fitness.](strength-and-conditioning.html)[![](img/b1-04.webp)**Dry needling**Releases tight, painful knots.](dry-needling.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

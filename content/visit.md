@@ -259,7 +259,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need an appointment?
 

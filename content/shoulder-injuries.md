@@ -308,9 +308,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What is shoulder impingement?
 
@@ -360,9 +360,9 @@ Everyone. Most of the athletes we see play for fun, fitness or their club, and t
 
 [Related condition**Frozen shoulder**Stiff, painful shoulder](frozen-shoulder.html)[Treatment**Shockwave therapy**For stubborn tendon pain](shockwave-therapy.html)[Treatment**Strength and conditioning**Train for your sport](strength-and-conditioning.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

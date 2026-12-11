@@ -2,7 +2,7 @@
 route: /team/
 seo_title: Our Physiotherapists | OptraCare Koramangala
 meta_description: >-
-  Meet the OptraCare team led by Sukrit Debnath, MPT. Qualifications, how we
+  Meet the OptraCare team led by Dr. Sukrit Debnath, MPT. Qualifications, how we
   work and why physiotherapists do not use the title Dr.
 nav_label: Team and about
 h1: The people who will treat you.
@@ -22,7 +22,7 @@ You will not be handed from desk to desk. The physio who assesses you is the one
 
 ![The six OptraCare physiotherapists standing together in the clinic](img/team-group.webp)
 
-01 / 06**Sukrit Debnath**Co-founder, Chief PhysiotherapistSports injuries, spine and ergonomics. Reviews every plan.
+01 / 06**Dr. Sukrit Debnath**Co-founder, Chief PhysiotherapistSports injuries, spine and ergonomics. Reviews every plan.
 
 Real team, real clinic. Koramangala.
 
@@ -46,7 +46,7 @@ Real team, real clinic. Koramangala.
 
 **2**Paths: spine and sports
 
-![Sukrit Debnath, Chief Physiotherapist, arms crossed in the OptraCare team polo](img/team-sukrit-lead.webp)
+![Dr. Sukrit Debnath, Chief Physiotherapist, arms crossed in the OptraCare team polo](img/team-sukrit-lead.webp)
 
 MPT
 
@@ -56,7 +56,7 @@ Leading the clinic
 
 Co-founder and Chief Physiotherapist
 
-Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play. He leads the clinical team, reviews the plans, and still treats patients every week.
+Dr. Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play. He leads the clinical team, reviews the plans, and still treats patients every week.
 
 Degree**MPT, Masters in Physiotherapy**
 
@@ -72,7 +72,7 @@ The team
 
 Tap a card to see what each physio focuses on, then read their full profile below.
 
-![Sukrit Debnath, Co-founder, Chief Physiotherapist](img/team-sukrit.webp)**Sukrit Debnath**Co-founder, Chief PhysiotherapistFocus**Sports injuries, spine, return to sport, ergonomics**Good to knowLeads the clinical team and reviews complex cases.
+![Dr. Sukrit Debnath, Co-founder, Chief Physiotherapist](img/team-sukrit.webp)**Dr. Sukrit Debnath**Co-founder, Chief PhysiotherapistFocus**Sports injuries, spine, return to sport, ergonomics**Good to knowLeads the clinical team and reviews complex cases.
 
 ![Dr. Vignesh Raj, Sports Physiotherapist, MPT](img/team-vignesh.webp)**Dr. Vignesh Raj**Sports Physiotherapist, MPTFocus**Sports and musculoskeletal injuries, post-operative rehab**Good to knowDry needling, joint mobilisation and therapeutic taping.
 
@@ -335,7 +335,7 @@ On Instagram
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/DCriy-oSGYs.webp)Ambika's recovery with Sukrit](https://www.instagram.com/reel/DCriy-oSGYs/)[![](img/ig/DAGbWzzobvx.webp)Sciatica relief with Sukrit](https://www.instagram.com/reel/DAGbWzzobvx/)[![](img/ig/DAyEN92y9Eh.webp)Sukrit's runner's knee self-test](https://www.instagram.com/reel/DAyEN92y9Eh/)[![](img/ig/C7RWF3tpYnV.webp)Sukrit's running mobility routine](https://www.instagram.com/reel/C7RWF3tpYnV/)
+[![](img/ig/DCriy-oSGYs.webp)Ambika's recovery with Sukrit](https://www.instagram.com/reel/DCriy-oSGYs/)[![](img/ig/DAGbWzzobvx.webp)Sciatica relief with Sukrit](https://www.instagram.com/reel/DAGbWzzobvx/)[![](img/ig/DAyEN92y9Eh.webp)Dr. Sukrit's runner's knee self-test](https://www.instagram.com/reel/DAyEN92y9Eh/)[![](img/ig/C7RWF3tpYnV.webp)Dr. Sukrit's running mobility routine](https://www.instagram.com/reel/C7RWF3tpYnV/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
@@ -345,7 +345,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Can I choose my physiotherapist?
 
@@ -375,9 +375,9 @@ Are you hiring?
 
 We are always happy to hear from good physiotherapists. Send us a message with your CV.
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

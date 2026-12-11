@@ -14,7 +14,7 @@ source_html: data/pages/patient-guide.json
 
 # The OptraCare*patient guide.*
 
-Clear, honest answers about pain, injuries and recovery, written by physiotherapists and reviewed by Sukrit Debnath. Search a topic, read a guide, and come in when you are ready.
+Clear, honest answers about pain, injuries and recovery, written by physiotherapists and reviewed by Dr. Sukrit Debnath. Search a topic, read a guide, and come in when you are ready.
 
 What do you want to understand?
 
@@ -278,9 +278,9 @@ Where are you?
 
 14, First Floor, 80 Feet Road, above RBL Bank, Koramangala, Bengaluru 560034.
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

@@ -20,7 +20,7 @@ Burning, tingling or a deep pull that does not behave like a normal muscle ache?
 
 ![](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Updated 28 Nov 2026 · 9 min read
+Reviewed by**Dr. Sukrit Debnath, MPT**Updated 28 Nov 2026 · 9 min read
 
 ![](img/b1-07.webp)
 
@@ -175,9 +175,9 @@ Tingling fingers at night, a clumsy grip, shaking your hand to wake it up? That 
 
 Read the guide
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

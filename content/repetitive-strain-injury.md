@@ -312,9 +312,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What exactly is RSI?
 
@@ -360,9 +360,9 @@ Often yes. Nerve and muscle problems in the neck and shoulder can add to arm and
 
 [Related condition**Neck pain**Desk neck and headaches](neck-pain.html)[Treatment**Dry needling**Release tight forearm muscles](dry-needling.html)[Treatment**Shockwave therapy**For stubborn tendon pain](shockwave-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

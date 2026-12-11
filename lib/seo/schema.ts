@@ -131,7 +131,7 @@ export function clinicNode(): SchemaNode {
     url: `${SITE_URL}/`,
     image: imageObject(
       "/images/ai/h-01-hero-desktop.webp",
-      `Sukrit Debnath in the treatment room at ${site.name}`,
+      `Dr. Sukrit Debnath in the treatment room at ${site.name}`,
     ),
     logo: imageObject(logoPath, `${site.name} logo`),
     telephone: site.contact.phoneE164,
@@ -188,7 +188,8 @@ export function physiotherapistNode(): SchemaNode {
   return {
     "@type": "Person",
     "@id": IDS.physiotherapist,
-    name: site.team.lead.name,
+    name: "Sukrit Debnath",
+    honorificPrefix: "Dr.",
     givenName: "Sukrit",
     familyName: "Debnath",
     honorificSuffix: site.team.lead.qualification,

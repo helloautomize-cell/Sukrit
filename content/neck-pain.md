@@ -286,9 +286,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Should I use heat or ice on a stiff neck?
 
@@ -318,9 +318,9 @@ No. You can book directly with us. If anything in the assessment needs a doctor,
 
 [Related condition**Back pain**Low back ache, stiffness and flare-ups](back-pain.html)[Treatment**Dry needling**Release stubborn muscle knots](dry-needling.html)[Treatment**Manual therapy**Hands-on care for stiff joints](manual-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

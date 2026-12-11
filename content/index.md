@@ -58,7 +58,7 @@ Back pain is rarely just a back problem. We look at how you sit, sleep, lift and
 
 ![](img/b1-13.webp)
 
-**Sukrit Debnath**Co-founder and Chief Physiotherapist, MPT
+**Dr. Sukrit Debnath**Co-founder and Chief Physiotherapist, MPT
 
 Two stories, one clinic
 
@@ -310,13 +310,13 @@ Swipe the photos or pick a room. Every picture here was taken at our Koramangala
 
 MPT
 
-**Sukrit Debnath**Co-founder · Chief Physiotherapist
+**Dr. Sukrit Debnath**Co-founder · Chief Physiotherapist
 
 Your physiotherapist
 
 ## Physios who treat _both._
 
-Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play.
+Dr. Sukrit trained in sports and musculoskeletal physiotherapy and in ergonomics, so he looks at how you work as closely as how you play.
 
 Degree  
 MPT, Masters in Physiotherapy
@@ -398,11 +398,11 @@ Can you treat me at home?
 
 Yes, for people who cannot travel, such as after surgery. Home visits cover Koramangala and nearby areas, and are arranged with the physiotherapist in advance, so message us first to plan one.
 
-Reviewed by Sukrit Debnath, MPT · Last reviewed
+Reviewed by Dr. Sukrit Debnath, MPT · Last reviewed
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

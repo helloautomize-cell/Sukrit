@@ -182,7 +182,7 @@ function extractEditorialDates(slug: string) {
     datePublished: isoDate(published),
     dateModified: isoDate(updated),
     lastReviewed: isoDate(reviewed),
-    medicallyReviewed: /Medically reviewed by\s+Sukrit Debnath/i.test(text),
+    medicallyReviewed: /Medically reviewed by\s+(Dr\.?\s+)?Sukrit Debnath/i.test(text),
   };
 }
 

@@ -207,7 +207,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Which areas do you cover?
 
@@ -249,9 +249,9 @@ Often combined with
 
 [![](img/b1-10.webp)**Post-surgery rehab**Step by step after surgery.](post-surgery-rehab.html)[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b2-07.webp)**Manual therapy**Frees stiff joints and tight tissue.](manual-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

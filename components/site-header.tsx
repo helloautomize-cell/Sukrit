@@ -97,14 +97,6 @@ export function UtilityBar() {
         <span>
           Mon to Sat <b>8 am to 8 pm</b> · Sun <b>10 am to 7 pm</b>
         </span>
-        <Link
-          prefetch={false}
-          href="/answers/"
-          className="utility-answers"
-          style={{ whiteSpace: "nowrap" }}
-        >
-          <b>Answers</b>
-        </Link>
         <span className="sp" />
         <span>
           Call{" "}
@@ -430,12 +422,13 @@ function MobileItems({ close }: { close: () => void }) {
       </div>
       {mainLinks.map((link) => (
         <Link prefetch={false} className="mm-l" href={link.href} key={link.href} onClick={close}>
-          {link.label === "Guide" ? "Patient guide" : link.label}
+          {link.label === "Guide"
+            ? "Patient guide"
+            : link.label === "FAQs"
+              ? "Patient FAQs"
+              : link.label}
         </Link>
       ))}
-      <Link prefetch={false} className="mm-l" href="/answers/" onClick={close}>
-        Answers to common questions
-      </Link>
     </nav>
   );
 }

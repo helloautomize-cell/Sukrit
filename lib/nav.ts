@@ -200,5 +200,6 @@ export const treatmentGroupLabels = {
 export const mainLinks = [
   { label: "Team", href: "/team/" },
   { label: "Guide", href: "/patient-guide/" },
+  { label: "FAQs", href: "/answers/" },
   { label: "Visit us", href: "/visit/" },
 ] as const;

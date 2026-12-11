@@ -112,7 +112,7 @@ We protect records with access controls, passwords and secure storage . If a bre
 
 ## 11Changes and contact
 
-Privacy contact: Sukrit Debnath, Co-founder , [+91 95913 67577](tel:+919591367577), . When we change this policy, we update the date at the top. For important changes, we show a notice on the website.
+Privacy contact: Dr. Sukrit Debnath, Co-founder , [+91 95913 67577](tel:+919591367577), . When we change this policy, we update the date at the top. For important changes, we show a notice on the website.
 
 This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 

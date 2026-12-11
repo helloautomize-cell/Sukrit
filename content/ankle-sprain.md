@@ -308,9 +308,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Do I need an X-ray?
 
@@ -360,9 +360,9 @@ Yes, one or two sessions early can set up the balance and strength plan that sto
 
 [Related condition**Running injuries**Shin, knee and heel pain](running-injuries.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)[Treatment**Exercise therapy**Balance and strength plans](exercise-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

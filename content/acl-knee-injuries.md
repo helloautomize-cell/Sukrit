@@ -310,9 +310,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 How do I know if I tore my ACL?
 
@@ -350,9 +350,9 @@ Some people return to straight-line sports with a well-rehabbed knee. Pivoting s
 
 [Related condition**Knee pain**Arthritis and everyday knee pain](knee-pain.html)[Treatment**Post-surgery rehab**Structured rehab after an operation](post-surgery-rehab.html)[Treatment**Strength and conditioning**Build a stronger leg](strength-and-conditioning.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

@@ -312,9 +312,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 Is walking good for knee arthritis?
 
@@ -356,9 +356,9 @@ No. People of every age, including those in their seventies and eighties, get st
 
 [Related condition**ACL and knee injuries**Twists, tears and surgery rehab](acl-knee-injuries.html)[Treatment**Exercise therapy**Strength plans that work](exercise-therapy.html)[Treatment**Custom insoles**Support from the ground up](custom-insoles.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 

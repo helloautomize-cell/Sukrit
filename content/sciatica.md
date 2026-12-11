@@ -284,9 +284,9 @@ Questions
 
 ## What people _ask us._
 
-![Sukrit Debnath](img/sukrit-p.webp)
+![Dr. Sukrit Debnath](img/sukrit-p.webp)
 
-Reviewed by**Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
 
 What actually causes sciatica?
 
@@ -320,9 +320,9 @@ Not exactly. A disc problem is one common cause of sciatica, but narrowing of th
 
 [Related condition**Back pain**Low back ache and flare-ups](back-pain.html)[Related condition**Slipped disc**Disc bulges and nerve irritation](slipped-disc.html)[Treatment**Exercise therapy**The exercise plan that keeps it away](exercise-therapy.html)
 
-![Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 
-**Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
