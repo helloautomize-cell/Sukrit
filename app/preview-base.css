@@ -384,7 +384,7 @@ header.top.shrunk {
   padding-top: 10px;
 }
 header.top.shrunk .hbar {
-  max-width: 1180px;
+  max-width: 1300px;
   min-height: 64px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.9);
@@ -394,9 +394,60 @@ header.top.shrunk .hbar {
     max(12px, env(safe-area-inset-right, 0px));
   padding-inline: 22px 10px;
 }
-@media (min-width: 1204px) {
+@media (min-width: 1324px) {
   header.top.shrunk .hbar {
     margin-inline: auto;
+  }
+}
+header.top .hbar > * {
+  min-width: 0;
+}
+header.top.shrunk nav.main > a,
+header.top.shrunk nav.main .nd > button {
+  padding-inline: 11px;
+  font-size: 0.9rem;
+}
+@media (max-width: 1360px) {
+  header.top .hbar {
+    gap: 14px;
+  }
+  header.top nav.main > a,
+  header.top nav.main .nd > button {
+    padding-inline: 9px;
+    font-size: 0.86rem;
+  }
+  header.top .hdr-book .btn {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 1180px) {
+  header.top .hbar {
+    gap: 10px;
+  }
+  header.top.shrunk .hbar {
+    padding-inline: 16px 8px;
+  }
+  header.top nav.main > a,
+  header.top nav.main .nd > button,
+  header.top.shrunk nav.main > a,
+  header.top.shrunk nav.main .nd > button {
+    padding-inline: 7px;
+    font-size: 0.84rem;
+  }
+}
+@media (max-width: 1220px) {
+  header.top .hdr-book .btn-ghost span,
+  header.top .hdr-book .btn-ghost {
+    font-size: 0;
+    gap: 0;
+  }
+  header.top .hdr-book .btn-ghost {
+    width: 48px;
+    padding-inline: 0;
+    justify-content: center;
+  }
+  header.top .hdr-book .btn-ghost .ico {
+    margin: 0;
   }
 }
 .logo img {
