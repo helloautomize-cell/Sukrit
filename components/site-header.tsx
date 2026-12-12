@@ -251,7 +251,7 @@ function TreatmentsPanel() {
         </div>
         <FeatureLink
           href="/treatments/#finder"
-          image="/images/b2-07.webp"
+          image="/images/treat-manual-therapy-768.webp"
           tag="Not sure which one?"
           title="Find the right treatment in two taps"
           action="Open the treatment finder"

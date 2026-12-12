@@ -23,7 +23,12 @@ const chips = [
 ] as const;
 
 const tips = [
-  ["All treatments", "Nine ways we help, explained simply", "/treatments/", "/images/b2-07.webp"],
+  [
+    "All treatments",
+    "Nine ways we help, explained simply",
+    "/treatments/",
+    "/images/treat-manual-therapy-768.webp",
+  ],
   ["Visit the clinic", "80 Feet Road, above RBL Bank", "/visit/", "/images/b2-02.webp"],
   ["Meet the team", "The people who will treat you", "/team/", "/images/team-group.webp"],
 ] as const;

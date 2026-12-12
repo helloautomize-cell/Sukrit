@@ -32,7 +32,7 @@ export const conditionGroups: ConditionNavGroup[] = [
     shortLabel: "Spine & Joint",
     dotColor: "var(--blue)",
     hubHref: "/spine-and-joint-care/",
-    featureImage: "/images/b1-05.webp",
+    featureImage: "/images/stage-1-desk-768.webp",
     featureTag: "Desk pain, stiff joints and nerve pain",
     featureTitle: "Explore Spine & Joint Care",
     items: [
@@ -86,7 +86,7 @@ export const conditionGroups: ConditionNavGroup[] = [
     shortLabel: "Sports",
     dotColor: "var(--green-logo)",
     hubHref: "/sports-physiotherapy/",
-    featureImage: "/images/b1-12.webp",
+    featureImage: "/images/stage-3-field-768.webp",
     featureTag: "Injuries, rehab and return to sport",
     featureTitle: "Explore Sports Physio",
     items: [
