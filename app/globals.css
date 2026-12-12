@@ -3397,3 +3397,17 @@ header.top.shrunk .logo img {
 .ig-play-x:focus-visible {
   background: var(--ink);
 }
+
+/* Call buttons in the header and mobile menu: solid navy on hover */
+.hdr-book .btn-ghost::before,
+.mm-cta .btn-ghost::before {
+  background: var(--panel);
+}
+
+.hdr-book .btn-ghost:hover,
+.hdr-book .btn-ghost:focus-visible,
+.mm-cta .btn-ghost:hover,
+.mm-cta .btn-ghost:focus-visible {
+  border-color: var(--panel);
+  color: #fff;
+}
