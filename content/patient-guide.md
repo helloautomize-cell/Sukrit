@@ -14,7 +14,7 @@ source_html: data/pages/patient-guide.json
 
 # The OptraCare*patient guide.*
 
-Clear, honest answers about pain, injuries and recovery, written by physiotherapists and reviewed by Dr. Sukrit Debnath. Search a topic, read a guide, and come in when you are ready.
+Clear, honest answers about pain, injuries and recovery, written by physiotherapists and reviewed by Dr. Sukrit Debnath, MPT (NCAHP ID No. 99-8525-4207-0855). Search a topic, read a guide, and come in when you are ready.
 
 What do you want to understand?
 

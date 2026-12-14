@@ -2,8 +2,8 @@
 route: /team/
 seo_title: Our Physiotherapists | OptraCare Koramangala
 meta_description: >-
-  Meet the OptraCare team led by Dr. Sukrit Debnath, MPT. Qualifications, how we
-  work and why physiotherapists do not use the title Dr.
+  Meet Dr. Sukrit Debnath, MPT, an NCAHP-registered physiotherapist, and the
+  OptraCare team. Dr. Sukrit speaks English, Hindi, Kannada and Bengali.
 nav_label: Team and about
 h1: The people who will treat you.
 words_in_preview: 1794
@@ -64,7 +64,9 @@ Focus**Sports and musculoskeletal**
 
 Also trained in**Ergonomics**
 
-Registration\*\*\*\*
+Registration**NCAHP ID No. 99-8525-4207-0855**
+
+Languages**English, Hindi, Kannada, Bengali**
 
 The team
 
@@ -247,7 +249,7 @@ MPT
 
 Reg.
 
-**Registration.** Physiotherapists register with the relevant council. We will list each number here.
+**Registration.** Dr. Sukrit Debnath is registered with the National Commission for Allied and Healthcare Professions (NCAHP ID No. 99-8525-4207-0855).
 
 CPD
 
@@ -345,7 +347,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
 Can I choose my physiotherapist?
 
@@ -362,6 +364,10 @@ Yes. Our team includes women and men. Just mention it when you book.
 Are physiotherapists doctors?
 
 No. Physiotherapists are qualified health professionals with their own degrees, but they are not medical doctors. We work closely with doctors and refer you when you need one.
+
+Is Dr. Sukrit a registered physiotherapist?
+
+Yes. Dr. Sukrit Debnath, MPT, is registered with the National Commission for Allied and Healthcare Professions (NCAHP ID No. 99-8525-4207-0855).
 
 Does the team talk about my case?
 

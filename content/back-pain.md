@@ -276,7 +276,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
 Should I use heat or ice?
 

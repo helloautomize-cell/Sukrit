@@ -20,7 +20,7 @@ Many people only think of a physiotherapist after a sprain, a fall or surgery. I
 
 ![](img/sukrit-p.webp)
 
-Reviewed by**Dr. Sukrit Debnath, MPT**Updated 28 Nov 2026 · 8 min read
+Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Updated 28 Nov 2026 · 8 min read
 
 ![](img/b1-12.webp)
 

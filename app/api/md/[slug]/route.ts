@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { contentPages, getContentPage } from "@/lib/content";
 import { pageType, withoutUnconfirmedTrustClaims } from "@/lib/llms";
 import { absoluteUrl, SITE_URL } from "@/lib/seo/url";
-import { site } from "@/lib/site";
+import { leadProfessionalSummary } from "@/lib/site";
 
 export function generateStaticParams() {
   return contentPages.filter((page) => page.slug !== "404").map((page) => ({ slug: page.slug }));
@@ -19,7 +19,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
     page.dateModified ? `Updated: ${page.dateModified}` : "",
     page.lastReviewed ? `Last reviewed: ${page.lastReviewed}` : "",
     page.medicallyReviewed
-      ? `Medically reviewed by: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.professionalTitle}`
+      ? `Medically reviewed by: ${leadProfessionalSummary}`
       : "",
   ]
     .filter(Boolean)

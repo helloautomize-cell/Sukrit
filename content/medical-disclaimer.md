@@ -76,7 +76,7 @@ Treatments such as dry needling, shockwave and cold laser therapy are not right 
 
 ## 06How we review content
 
-Pages about conditions and treatments are written in plain language and reviewed by our lead physiotherapist, Dr. Sukrit Debnath . Physiotherapy knowledge changes, and we update pages when it does. See our [editorial policy](editorial-policy.html).
+Pages about conditions and treatments are written in plain language and reviewed by our lead physiotherapist, Dr. Sukrit Debnath, MPT (NCAHP ID No. 99-8525-4207-0855). Physiotherapy knowledge changes, and we update pages when it does. See our [editorial policy](editorial-policy.html).
 
 ## 07Contact
 

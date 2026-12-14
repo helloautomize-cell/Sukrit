@@ -259,7 +259,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
 Do I need an appointment?
 
@@ -287,7 +287,7 @@ Message us on WhatsApp as early as you can, and we will find another time.
 
 Which languages do your physios speak?
 
-Our team speaks English and other local languages. Tell us your preference when you book.
+Dr. Sukrit speaks English, Hindi, Kannada and Bengali. Tell us your language preference when you book, and we will do our best to match you with the right physiotherapist.
 
 Can someone come with me?
 

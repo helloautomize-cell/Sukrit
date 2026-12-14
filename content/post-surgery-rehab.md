@@ -270,7 +270,7 @@ Questions
 
 ![](img/b1-13.webp)
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**Last reviewed 27 Nov 2026
+Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
 How soon after surgery should I start?
 

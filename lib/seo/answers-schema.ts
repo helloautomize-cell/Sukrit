@@ -80,6 +80,7 @@ export function answersIndexSchemaGraph(items: AnswerMeta[]) {
     websiteNode(),
     organizationNode(),
     clinicNode(),
+    physiotherapistNode(),
     {
       "@type": "CollectionPage",
       "@id": pageId(route, "webpage"),

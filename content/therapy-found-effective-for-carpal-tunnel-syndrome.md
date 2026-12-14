@@ -20,7 +20,7 @@ Tingling fingers at night, a clumsy grip, shaking your hand to wake it up? That 
 
 ![](img/sukrit-p.webp)
 
-Reviewed by**Dr. Sukrit Debnath, MPT**Updated 28 Nov 2026 · 9 min read
+Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Updated 28 Nov 2026 · 9 min read
 
 ![](img/b2-01.webp)
 

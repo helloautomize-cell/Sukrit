@@ -8,9 +8,14 @@ import {
   type ContentPage,
 } from "@/lib/content";
 import { contentPageOrder, pageKind } from "@/lib/page-groups";
-import { site } from "@/lib/site";
+import { leadLanguages, leadProfessionalSummary, leadRegistrationDisplay, site } from "@/lib/site";
 
 const base = `https://${site.domain}`;
+
+function languageListSentence() {
+  if (leadLanguages.length <= 1) return leadLanguages[0] || "";
+  return `${leadLanguages.slice(0, -1).join(", ")} and ${leadLanguages[leadLanguages.length - 1]}`;
+}
 
 function markdownMirror(page: ContentPage) {
   return page.slug === "index" ? `${base}/index.md` : `${base}${page.route.replace(/\/$/, "")}.md`;
@@ -45,7 +50,9 @@ function pageLines(slugs: Iterable<string>) {
 }
 
 export function factsParagraph() {
-  return `${site.name} is a physiotherapy clinic on 80 Feet Road in Koramangala, Bengaluru, led by ${site.team.lead.name}, ${site.team.lead.qualification}. It provides one-to-one physiotherapy for spine and joint pain, sports injuries and post-surgery rehabilitation. Hours are ${site.hoursDisplay} Phone and WhatsApp: ${site.contact.phoneDisplay}.`;
+  const registration = leadRegistrationDisplay ? ` (${leadRegistrationDisplay})` : "";
+  const languages = languageListSentence() ? ` He speaks ${languageListSentence()}.` : "";
+  return `${site.name} is a physiotherapy clinic on 80 Feet Road in Koramangala, Bengaluru, led by ${site.team.lead.name}, ${site.team.lead.qualification}${registration}.${languages} It provides one-to-one physiotherapy for spine and joint pain, sports injuries and post-surgery rehabilitation. Hours are ${site.hoursDisplay} Phone and WhatsApp: ${site.contact.phoneDisplay}.`;
 }
 
 export function pageType(page: ContentPage) {
@@ -99,7 +106,7 @@ function editorialLines(page: ContentPage) {
     page.dateModified ? `Updated: ${page.dateModified}` : "",
     page.lastReviewed ? `Last reviewed: ${page.lastReviewed}` : "",
     page.medicallyReviewed
-      ? `Medically reviewed by: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.professionalTitle}`
+      ? `Medically reviewed by: ${leadProfessionalSummary}`
       : "",
   ]
     .filter(Boolean)
@@ -130,6 +137,8 @@ The Markdown links below are concise machine-readable mirrors. Canonical HTML pa
 - Phone and WhatsApp: ${site.contact.phoneDisplay}
 - Hours: ${site.hoursDisplay}
 - Lead physiotherapist: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.role}
+- Professional registration: ${leadRegistrationDisplay}
+- Languages spoken by Dr. Sukrit: ${languageListSentence()}
 - Booking: no referral is needed; consultation fees are shared at the time of booking
 - Full content file: ${base}/llms-full.txt
 

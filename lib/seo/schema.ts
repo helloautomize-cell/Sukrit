@@ -1,7 +1,7 @@
 import type { Graph } from "schema-dts";
 import type { ContentImage, ContentPage } from "@/lib/content";
 import { articleSlugs, pageKind, spineSlugs, sportsSlugs, treatmentSlugs } from "@/lib/page-groups";
-import { site } from "@/lib/site";
+import { leadLanguages, site } from "@/lib/site";
 import { absoluteUrl, pageId, SITE_URL } from "@/lib/seo/url";
 
 type SchemaNode = Record<string, unknown>;
@@ -117,6 +117,7 @@ export function organizationNode(): SchemaNode {
       telephone: site.contact.phoneE164,
       url: absoluteUrl("/visit/"),
       areaServed: areaServedList(),
+      availableLanguage: leadLanguages,
     },
   };
 }
@@ -180,6 +181,7 @@ export function clinicNode(): SchemaNode {
       telephone: site.contact.phoneE164,
       url: absoluteUrl("/visit/"),
       areaServed: areaServedList(),
+      availableLanguage: leadLanguages,
     },
   };
 }
@@ -197,20 +199,41 @@ export function physiotherapistNode(): SchemaNode {
     description: `${site.team.lead.name}, ${site.team.lead.qualification}, is ${site.team.lead.role} at ${site.name} in ${site.address.city}.${site.founding.experienceYears ? ` Over ${site.founding.experienceYears} years of clinical experience since 2009.` : ""}`,
     url: absoluteUrl("/team/"),
     image: imageObject(leadImagePath, `${site.team.lead.name}, ${site.team.lead.qualification}`),
+    identifier: site.team.lead.registration
+      ? {
+          "@type": "PropertyValue",
+          propertyID: "NCAHP",
+          name: "NCAHP ID",
+          value: site.team.lead.registration,
+        }
+      : undefined,
     worksFor: ref(IDS.clinic),
     hasOccupation: {
       "@type": "Occupation",
       name: site.team.lead.professionalTitle,
       occupationLocation: { "@type": "City", name: site.address.city },
     },
-    hasCredential: {
-      "@type": "EducationalOccupationalCredential",
-      credentialCategory: "degree",
-      name: site.team.lead.qualification,
-    },
-    knowsLanguage: site.team.lead.languages
-      ? site.team.lead.languages.split(",").map((language) => language.trim())
-      : undefined,
+    hasCredential: [
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "degree",
+        name: site.team.lead.qualification,
+      },
+      site.team.lead.registration
+        ? {
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "professional registration",
+            name: "NCAHP physiotherapist registration",
+            identifier: site.team.lead.registration,
+            recognizedBy: {
+              "@type": "Organization",
+              name: site.team.lead.registrationAuthority,
+            },
+            validIn: { "@type": "Country", name: "India" },
+          }
+        : undefined,
+    ],
+    knowsLanguage: leadLanguages,
     knowsAbout: [
       "Physiotherapy",
       "Sports injury rehabilitation",

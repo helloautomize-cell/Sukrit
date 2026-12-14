@@ -325,8 +325,10 @@ Focus
 Sports and musculoskeletal
 
 Registration
+NCAHP ID No. 99-8525-4207-0855
 
 Languages
+English, Hindi, Kannada, Bengali
 
 i.**Find the cause**We look past the sore spot to how you sit, move and train.
 
@@ -398,7 +400,7 @@ Can you treat me at home?
 
 Yes, for people who cannot travel, such as after surgery. Home visits cover Koramangala and nearby areas, and are arranged with the physiotherapist in advance, so message us first to plan one.
 
-Reviewed by Dr. Sukrit Debnath, MPT · Last reviewed
+Reviewed by Dr. Sukrit Debnath, MPT · NCAHP ID No. 99-8525-4207-0855 · Last reviewed
 
 ![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
 

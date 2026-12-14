@@ -69,7 +69,7 @@ The clinic is on the first floor at 80 Feet Road, above RBL Bank. If stairs are 
 ## 05Known limits
 
 - The Google map is provided by Google and may not be fully accessible. The address and directions are also given as text on the [visit page](visit.html).
-- The site is in English. Our team also speaks ; ask for help in your language.
+- The site is in English. Dr. Sukrit speaks English, Hindi, Kannada and Bengali; ask for help in your language.
 
 ## 06Getting help
 

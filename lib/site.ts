@@ -63,6 +63,8 @@ export const siteSchema = z.object({
       role: z.literal("Co-founder and Chief Physiotherapist"),
       professionalTitle: z.literal("Physiotherapist"),
       registration: optionalFact,
+      registrationAuthority: optionalFact,
+      registrationLabel: optionalFact,
       languages: optionalFact,
     }),
     otherNames: optionalFact,
@@ -166,8 +168,10 @@ export const site = siteSchema.parse({
       qualification: "MPT",
       role: "Co-founder and Chief Physiotherapist",
       professionalTitle: "Physiotherapist",
-      registration: "",
-      languages: "English",
+      registration: "99-8525-4207-0855",
+      registrationAuthority: "National Commission for Allied and Healthcare Professions",
+      registrationLabel: "NCAHP ID No.",
+      languages: "English, Hindi, Kannada, Bengali",
     },
     otherNames: "",
   },
@@ -233,6 +237,24 @@ export type Site = z.infer<typeof siteSchema>;
 export const activeTrustBadges = site.features.trustBadges
   ? site.trustBadges.filter((badge) => badge.enabled)
   : [];
+
+export const leadLanguages = site.team.lead.languages
+  ? site.team.lead.languages
+      .split(",")
+      .map((language) => language.trim())
+      .filter(Boolean)
+  : [];
+export const leadRegistrationDisplay = site.team.lead.registration
+  ? `${site.team.lead.registrationLabel} ${site.team.lead.registration}`
+  : "";
+export const leadProfessionalSummary = [
+  site.team.lead.name,
+  site.team.lead.qualification,
+  site.team.lead.professionalTitle,
+  leadRegistrationDisplay,
+]
+  .filter(Boolean)
+  .join(", ");
 
 export const telHref = `tel:${site.contact.phoneE164}`;
 export const whatsappBaseUrl = `https://wa.me/${site.contact.whatsappDigits}`;
