@@ -72,6 +72,102 @@ Tingling fingers at night, a clumsy grip, shaking your hand to wake it up? That 
 
 Read the guide
 
+[Desk Job Pain in Bengaluru's IT Workforce: A Physio's Guide to Back, Neck and Wrist Problems From Long Screen Hours](desk-job-pain-back-neck-wrist-guide.html)
+
+Repetitive Strain and Desk Health · 1 Dec 2026 · 15 min read
+
+Long screen days can leave your back, neck and wrists sore. Here is why it happens, what helps, which signs need a doctor and how a physio assessment works.
+
+Read the guide
+
+[Work-From-Home Setup Mistakes That Cause Back Pain (and a 10-Minute Fix List)](work-from-home-setup-back-pain.html)
+
+Repetitive Strain and Desk Health · 2 Dec 2026 · 5 min read
+
+Working from the bed or sofa can leave your back sore by evening. These common home setup mistakes are easy to fix, and a few changes take only minutes.
+
+Read the guide
+
+[Thoracic Spine Stiffness: The Upper-Back Tightness Behind Rounded Shoulders in Desk Workers](thoracic-spine-stiffness-desk-workers.html)
+
+Neck and Shoulder Pain · 3 Dec 2026 · 5 min read
+
+That tight band between your shoulder blades after long screen days often comes from a stiff upper back. Here is why it happens and what tends to help.
+
+Read the guide
+
+[Desk Stretches Between Meetings: Micro-Breaks for Your Neck, Back and Wrists](desk-stretches-micro-breaks.html)
+
+Repetitive Strain and Desk Health · 4 Dec 2026 · 4 min read
+
+You do not need a gym to ease desk stiffness. Short movement breaks between meetings can help your neck, back and wrists. Here is how to fit them in.
+
+Read the guide
+
+[Standing Desk vs Chair, Laptop vs Monitor: What Actually Helps Posture-Related Pain](standing-desk-vs-chair-posture-pain.html)
+
+Repetitive Strain and Desk Health · 5 Dec 2026 · 4 min read
+
+Before buying a new chair or standing desk, it helps to know what actually reduces posture-related pain. Here is a plain look at the options.
+
+Read the guide
+
+[Two-Wheeler Back Pain and Driving Strain: How Bengaluru Commutes Affect Your Spine](bengaluru-commute-back-pain.html)
+
+Back Pain · 6 Dec 2026 · 4 min read
+
+Hours in traffic add to the sitting you already do at work. Here is how two-wheeler and car commutes affect the spine and what you can do about it.
+
+Read the guide
+
+[Living With a Disc Problem: Daily Habits, Flare-Up Management and Long-Term Spine Care](living-with-disc-problem-flare-up-care.html)
+
+Sciatica and Disc Problems · 7 Dec 2026 · 14 min read
+
+A disc diagnosis does not have to rule your life. Learn how to handle daily tasks, manage flare-ups and keep your back strong over the long term.
+
+Read the guide
+
+[Reading Your MRI Report: Disc Bulge, Protrusion, Extrusion and What They Mean for Recovery](mri-report-disc-bulge-protrusion-extrusion.html)
+
+Sciatica and Disc Problems · 8 Dec 2026 · 4 min read
+
+MRI reports can sound frightening. Here is what common disc terms actually mean, why they are often found in people without pain and what matters more.
+
+Read the guide
+
+[Sleeping Positions for Sciatica and Disc Pain: What Physios Recommend](sleeping-positions-sciatica-disc-pain.html)
+
+Sciatica and Disc Problems · 9 Dec 2026 · 4 min read
+
+Sciatica often feels worse at night. These sleeping positions and pillow tips may help you get comfortable, plus signs that night pain needs checking.
+
+Read the guide
+
+[Tingling, Numbness or Weakness in the Leg: When Nerve Pain Needs Urgent Attention](leg-numbness-weakness-nerve-pain-urgent.html)
+
+Sciatica and Disc Problems · 10 Dec 2026 · 4 min read
+
+Pins and needles or numbness in the leg is worrying. Most cases are not emergencies, but some signs need same-day care. Here is how to tell the difference.
+
+Read the guide
+
+[McKenzie Method Explained: How Directional Exercises Help Disc Pain](mckenzie-method-disc-pain.html)
+
+Physiotherapy Treatments · 11 Dec 2026 · 4 min read
+
+The McKenzie method looks at how your pain responds to repeated movements. Here is how it works, what centralisation means and its limits.
+
+Read the guide
+
+[Returning to Gym After a Slipped Disc: Which Lifts to Pause and How to Restart](gym-after-slipped-disc.html)
+
+Running and Gym Injuries · 12 Dec 2026 · 4 min read
+
+You can return to the gym after a slipped disc. Here is which lifts to pause for now, how to restart gradually and the warning signs to watch.
+
+Read the guide
+
 Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides

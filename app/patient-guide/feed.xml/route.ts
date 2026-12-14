@@ -9,13 +9,39 @@ function escapeXml(text: string) {
     .replace(/"/g, "&quot;");
 }
 
+function rfc2822Date(iso?: string) {
+  if (!iso) return "Fri, 27 Nov 2026 08:00:00 +0530";
+  const d = new Date(`${iso}T02:30:00Z`);
+  if (Number.isNaN(d.getTime())) return "Fri, 27 Nov 2026 08:00:00 +0530";
+  const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const months = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ];
+  const day = days[d.getUTCDay()];
+  const dd = String(d.getUTCDate()).padStart(2, "0");
+  const mon = months[d.getUTCMonth()];
+  const yyyy = d.getUTCFullYear();
+  return `${day}, ${dd} ${mon} ${yyyy} 08:00:00 +0530`;
+}
+
 export function GET() {
   const base = `https://${site.domain}`;
   const articles = contentPages.filter((page) => articleSlugs.has(page.slug));
   const items = articles
     .map(
       (page) =>
-        `<item><title>${escapeXml(page.seoTitle)}</title><link>${base}${page.route}</link><guid>${base}${page.route}</guid><pubDate>Fri, 27 Nov 2026 08:00:00 +0530</pubDate><description>${escapeXml(page.metaDescription)}</description><content:encoded><![CDATA[${page.plainText}]]></content:encoded></item>`,
+        `<item><title>${escapeXml(page.seoTitle)}</title><link>${base}${page.route}</link><guid>${base}${page.route}</guid><pubDate>${rfc2822Date(page.datePublished)}</pubDate><description>${escapeXml(page.metaDescription)}</description><content:encoded><![CDATA[${page.plainText}]]></content:encoded></item>`,
     )
     .join("");
   const reviewer = `${site.team.lead.name}, ${site.team.lead.qualification}${leadRegistrationDisplay ? ` (${leadRegistrationDisplay})` : ""}`;
