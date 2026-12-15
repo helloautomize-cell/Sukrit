@@ -26,17 +26,17 @@ A disc bulge is a broad, mild extension of the disc beyond its edge. A protrusio
 
 ## Common terms on a spine MRI report
 
-| Term | Plain meaning |
-| --- | --- |
-| Disc bulge | The disc extends slightly and evenly beyond the vertebra's edge |
-| Disc protrusion | A focal push of disc material, with a wide base |
-| Disc extrusion | Disc material pushed out further, with the outer part wider than the base |
-| Sequestration | A fragment of disc has separated |
-| Disc desiccation | The disc has lost some water, a common age-related change |
-| Annular tear or fissure | A split in the outer ring of the disc |
-| Nerve root contact or compression | Disc material touches or presses on a nerve root |
-| Canal or foraminal narrowing | Less space for nerves in the spinal canal or exit holes |
-| L4-L5, L5-S1 | The levels in the lower back where findings are most common |
+| Term                              | Plain meaning                                                             |
+| --------------------------------- | ------------------------------------------------------------------------- |
+| Disc bulge                        | The disc extends slightly and evenly beyond the vertebra's edge           |
+| Disc protrusion                   | A focal push of disc material, with a wide base                           |
+| Disc extrusion                    | Disc material pushed out further, with the outer part wider than the base |
+| Sequestration                     | A fragment of disc has separated                                          |
+| Disc desiccation                  | The disc has lost some water, a common age-related change                 |
+| Annular tear or fissure           | A split in the outer ring of the disc                                     |
+| Nerve root contact or compression | Disc material touches or presses on a nerve root                          |
+| Canal or foraminal narrowing      | Less space for nerves in the spinal canal or exit holes                   |
+| L4-L5, L5-S1                      | The levels in the lower back where findings are most common               |
 
 ## Why are these findings so common?
 

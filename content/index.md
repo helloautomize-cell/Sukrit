@@ -5,7 +5,7 @@ meta_description: >-
   Spine, joint and sports physiotherapy in Koramangala, Bengaluru. One-to-one
   sessions, same-day appointments and no referral needed. Book a call back.
 nav_label: OptraCare Site Preview
-h1: Pain that stops your day. Injuries that stop your game.
+h1: Expert physiotherapy & rehabilitation in Koramangala, Bangalore.
 words_in_preview: 2052
 source_html: data/pages/index.json
 ---
@@ -14,16 +14,16 @@ source_html: data/pages/index.json
 
 Optra Care Koramangala, Bengaluru
 
-# Pain that stops your _day._ Injuries that stop your _game._
+# Expert physiotherapy & rehabilitation in _Koramangala,_ _Bangalore._
 
-Physiotherapy for back, neck and joint pain, and for sports injuries.
+For back, neck and joint pain that stops your day, and sports injuries that stop your game.
 
 [Book a call back](#callback) [Find your path](#start)
 
-- **4.9★** Google rating
+- **4.8★** from 468 Google reviews
 - Certified MSK physios
 - Same-day appointments
-- **4000+** patients recovered
+- **NCAHP** registered lead physio
 - No referral needed
 
 ![](img/hero-a-m.webp)
@@ -51,6 +51,29 @@ or
 Both paths share one roof and one team.
 
 Show both again
+
+## Real reviews, _from real patients._
+
+What patients say on Google. **4.8** from 468 Google reviews. [See them on Google](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
+
+> “I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.” Krunal D., after shoulder surgery, Google review
+
+> “I had a really bad episode of sciatica about four months ago, to the extent that surgery was being suggested as a possible option. … Over the next 2–3 months, I noticed a remarkable improvement, and today I am practically sciatica-free!” Natasha G., sciatica, Google review
+
+> “He explains everything in great detail, making sure we understand the root cause of the problem, the treatment process, and the importance of each exercise.” Rohith R., treated by Dr. Karthik, Google review
+
+Short extracts, quoted word for word from public Google reviews of OptraCare Koramangala. Rating and review count as shown on Google on 15 Dec 2026.
+
+### Who treats you
+
+- **Dr. Sukrit Debnath (PT)** MPT · Lead physiotherapist · NCAHP registered
+- **Dr. Karthik Krishnan (PT)** MPT · About 5 years in MSK and sports
+- **Dr. Vignesh Raj (PT)** MPT in sports physiotherapy
+- **Dr. Sudhanshi (PT)** Master’s in MSK Sciences, Manipal
+- **Dr. Rajashri (PT)** Mulligan MWM, dry needling, taping
+- **Dr. Chhaya (PT)** Ortho and MSK rehab, cupping
+
+[Meet the full team](/team/)
 
 How we think
 
@@ -410,7 +433,7 @@ Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 

@@ -38,8 +38,8 @@ export function Analytics() {
       });
     window.gtag("consent", "update", {
       analytics_storage: consent.analytics ? "granted" : "denied",
-      ad_storage: "denied",
-      ad_user_data: "denied",
+      ad_storage: consent.analytics ? "granted" : "denied",
+      ad_user_data: consent.analytics ? "granted" : "denied",
       ad_personalization: "denied",
     });
     if (!consent.analytics || !gaId || document.getElementById("ga4-script")) return;
@@ -63,7 +63,7 @@ export function Analytics() {
       else if (href.includes("wa.me")) emit("whatsapp_click", { placement: placement(target) });
       else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps"))
         emit("directions_click", { placement: placement(target) });
-      else if (href.includes("#book") || href.includes("#callback"))
+      else if (href.includes("#book") || href.includes("#callback") || href.includes("#enquire"))
         emit("book_click", { placement: placement(target) });
     };
     document.addEventListener("click", click, true);

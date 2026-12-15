@@ -18,10 +18,10 @@ Discs do not actually slip. They can bulge or herniate, and most of these heal o
 
 [Book a call back](#callback)[Call now](tel:+919591367577)
 
-- **4.9★** Google rating
+- **4.8★** from 468 Google reviews
 - Certified MSK physios
 - Same-day appointments
-- **4000+** patients recovered
+- **NCAHP** registered lead physio
 - No referral needed
 
 *01*It went while bending to pick something up
@@ -340,7 +340,7 @@ Free 2 minute call back
 
 ## Not sure where to start? _We will call you._
 
-Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time . No referral needed and no obligation to book.
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
 
 Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
 

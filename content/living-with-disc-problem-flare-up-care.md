@@ -160,14 +160,14 @@ Most flare-ups follow sudden jumps in load. Increasing training, lifting or trav
 
 ## Living with a disc problem at different life stages
 
-| Situation | What to keep in mind |
-| --- | --- |
-| Desk worker | Break up sitting, raise screen, walk at lunch, keep a short strength routine |
-| Gym-goer | Return to heavy lifts gradually, build hip and back strength, track symptoms after sessions |
-| Parent of young children | Share heavy lifting during flares, carry close to the body, keep up exercise |
-| Physical job | Plan a graded return with your physiotherapist and employer where possible |
-| Older adult | Walking, balance and strength work help, and bone health is worth discussing with your doctor |
-| Pregnancy | Tell your physiotherapist, as some treatments are adapted or avoided |
+| Situation                | What to keep in mind                                                                          |
+| ------------------------ | --------------------------------------------------------------------------------------------- |
+| Desk worker              | Break up sitting, raise screen, walk at lunch, keep a short strength routine                  |
+| Gym-goer                 | Return to heavy lifts gradually, build hip and back strength, track symptoms after sessions   |
+| Parent of young children | Share heavy lifting during flares, carry close to the body, keep up exercise                  |
+| Physical job             | Plan a graded return with your physiotherapist and employer where possible                    |
+| Older adult              | Walking, balance and strength work help, and bone health is worth discussing with your doctor |
+| Pregnancy                | Tell your physiotherapist, as some treatments are adapted or avoided                          |
 
 ## How long does recovery from a disc problem take?
 

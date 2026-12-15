@@ -272,6 +272,7 @@ function TreatmentsPanel() {
 function DesktopDropdown({
   id,
   label,
+  href,
   dotColor,
   active,
   open,
@@ -280,6 +281,7 @@ function DesktopDropdown({
 }: {
   id: string;
   label: string;
+  href: string;
   dotColor?: string;
   active: boolean;
   open: string | null;
@@ -312,20 +314,25 @@ function DesktopDropdown({
         if (!event.currentTarget.contains(event.relatedTarget as Node | null)) onOpenChange(null);
       }}
     >
-      <button
-        className="nd-t"
-        type="button"
-        aria-expanded={isOpen}
-        aria-controls={id === "treatments" ? "nd-p" : `nd-p-${id}`}
-        onClick={(event) => {
-          event.stopPropagation();
-          set(!isOpen);
-        }}
-      >
-        {dotColor ? <span className="d" style={{ background: dotColor }} /> : null}
-        {label}
-        <ChevronIcon />
-      </button>
+      <div className="nd-tw">
+        <Link prefetch={false} className="nd-t" href={href}>
+          {dotColor ? <span className="d" style={{ background: dotColor }} /> : null}
+          {label}
+        </Link>
+        <button
+          className="nd-tb"
+          type="button"
+          aria-expanded={isOpen}
+          aria-controls={id === "treatments" ? "nd-p" : `nd-p-${id}`}
+          aria-label={`Show ${label} menu`}
+          onClick={(event) => {
+            event.stopPropagation();
+            set(!isOpen);
+          }}
+        >
+          <ChevronIcon />
+        </button>
+      </div>
       {children}
     </div>
   );
@@ -579,6 +586,7 @@ export function SiteHeader() {
             <DesktopDropdown
               id="spine"
               label="Spine & Joint Care"
+              href={conditionGroups[0].hubHref}
               dotColor="var(--blue)"
               active={spineActive}
               open={open}
@@ -589,6 +597,7 @@ export function SiteHeader() {
             <DesktopDropdown
               id="sports"
               label="Sports Physio"
+              href={conditionGroups[1].hubHref}
               dotColor="var(--green-logo)"
               active={sportsActive}
               open={open}
@@ -599,6 +608,7 @@ export function SiteHeader() {
             <DesktopDropdown
               id="treatments"
               label="Treatments"
+              href="/treatments/"
               active={treatmentsActive}
               open={open}
               onOpenChange={setOpen}

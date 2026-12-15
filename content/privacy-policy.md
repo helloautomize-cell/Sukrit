@@ -52,13 +52,13 @@ This policy covers this website, booking on WhatsApp or by phone, and home visit
 
 ## 02What we collect, and why
 
-| Where                                     | What                                                                                                          | Why                                                     |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Booking on WhatsApp or by phone           | Your name, phone number, what hurts, and a time that suits you                                                | To arrange your session and reply to you                |
-| At the clinic or a home visit             | Health history, assessment findings, scan or surgery reports you share, your exercise plan and progress notes | To assess you, treat you safely and track your recovery |
-| Home visits                               | Your address and directions to your home                                                                      | So the physiotherapist can reach you                    |
-| Website analytics, only with your consent | Pages visited, device type, approximate city. No name or phone number.                                        | To learn which pages help patients                      |
-| Map                                       | Google receives your device details when the map loads                                                        | To show you the way to the clinic                       |
+| Where                                                        | What                                                                                                          | Why                                                     |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Booking on WhatsApp or by phone                              | Your name, phone number, what hurts, and a time that suits you                                                | To arrange your session and reply to you                |
+| At the clinic or a home visit                                | Health history, assessment findings, scan or surgery reports you share, your exercise plan and progress notes | To assess you, treat you safely and track your recovery |
+| Home visits                                                  | Your address and directions to your home                                                                      | So the physiotherapist can reach you                    |
+| Website analytics and ad measurement, only with your consent | Pages visited, device type, approximate city. No name or phone number.                                        | To learn which pages help patients                      |
+| Map                                                          | Google receives your device details when the map loads                                                        | To show you the way to the clinic                       |
 
 Health information is sensitive. Please share reports or scans on WhatsApp only when the physiotherapist asks for them, or bring them to your first visit instead.
 
@@ -74,7 +74,7 @@ Sometimes a short video of you squatting, running or lifting helps us see how yo
 
 ## 05Cookies and analytics
 
-The site uses only the storage it needs to work, such as remembering your text size choice. Google Analytics loads only after you allow it on the cookie banner, and you can change your choice any time from Cookie settings in the footer.
+The site uses only the storage it needs to work, such as remembering your text size choice. The site uses Google Tag Manager to manage measurement. Google Analytics and Google Ads conversion cookies are set only after you allow them on the cookie banner; until then Google receives only cookieless signals with no identifiers. They tell us which pages and ads lead to a call or enquiry, and are never used to personalise ads. You can change your choice any time from Cookie settings in the footer.
 
 The Google map is a third-party embed. It loads when you scroll to it and sets its own cookies under Google's policy.
 

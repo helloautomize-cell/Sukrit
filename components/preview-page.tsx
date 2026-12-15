@@ -23,6 +23,10 @@ const concernBySlug: Record<string, string> = {
   "running-injuries": "Sports or gym injury",
   "gym-injuries": "Sports or gym injury",
   "post-surgery-rehab": "After surgery",
+  "sports-physiotherapy": "Sports or gym injury",
+  "strength-and-conditioning": "Sports or gym injury",
+  "custom-insoles": "Ankle or foot",
+  "repetitive-strain-injury": "Something else",
 };
 
 function digits(value: string) {
@@ -112,8 +116,8 @@ function wireEdit(button: HTMLElement | null, form: HTMLFormElement, panel: HTML
   });
 }
 
-function setupCallbackForm(slug: string) {
-  const form = document.getElementById("ld-f") as HTMLFormElement | null;
+function setupCallbackForm(slug: string, prefix = "ld", formType = "callback_whatsapp") {
+  const form = document.getElementById(`${prefix}-f`) as HTMLFormElement | null;
   if (!form || form.dataset.enhanced) return;
   form.dataset.enhanced = "true";
   const wanted = concernBySlug[slug];
@@ -125,8 +129,8 @@ function setupCallbackForm(slug: string) {
     if (option) concern.value = option.text;
   }
   fillHidden(form);
-  const error = document.getElementById("ld-err");
-  const ok = document.getElementById("ld-ok");
+  const error = document.getElementById(`${prefix}-err`);
+  const ok = document.getElementById(`${prefix}-ok`);
   wireEdit(ok?.querySelector("[data-ld-edit]") || null, form, ok);
 
   form.addEventListener("submit", (event) => {
@@ -162,8 +166,9 @@ function setupCallbackForm(slug: string) {
       ].join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
     const url = waUrl(message);
     if (!honey) openWhatsApp(url);
-    pushEvent("callback_request", { form_type: "callback_whatsapp" });
-    pushEvent("generate_lead", { form_type: "callback_whatsapp" });
+    pushEvent("form_submit", { form_id: form.id, form_type: formType });
+    pushEvent("callback_request", { form_type: formType });
+    pushEvent("generate_lead", { form_type: formType });
     showSuccess(form, ok, url);
   });
 }
@@ -258,6 +263,8 @@ function setupAppointmentForm() {
         .join("\n") + `${sourceLine(values)}\nSent from optracare.com`;
     const url = waUrl(message);
     if (!honey) openWhatsApp(url);
+    pushEvent("form_submit", { form_id: form.id, form_type: "appointment_whatsapp" });
+    pushEvent("appointment_request", { form_type: "appointment_whatsapp" });
     pushEvent("callback_request", { form_type: "appointment_whatsapp" });
     pushEvent("generate_lead", { form_type: "appointment_whatsapp" });
     showSuccess(form, ok, url);
@@ -388,6 +395,7 @@ export function PreviewRuntime({ script, slug }: { script: string; slug: string 
       });
     }
     setupCallbackForm(slug);
+    setupCallbackForm(slug, "qf", "enquiry_top_whatsapp");
     setupAppointmentForm();
     setupLazyMap();
     return () => cleanups.forEach((run) => run());

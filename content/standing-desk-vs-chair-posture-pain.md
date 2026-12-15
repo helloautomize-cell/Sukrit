@@ -44,12 +44,12 @@ Some people enjoy them for short periods because they encourage small movements.
 
 ## Quick comparison
 
-| Option | Helps with | Watch out for |
-| --- | --- | --- |
-| External monitor or laptop stand | Neck and upper back strain | Needs separate keyboard and mouse |
-| Adjustable chair | Comfort during long sitting | Does not replace movement |
-| Sit-stand desk | Position variety | Standing still too long |
-| Balance ball | Short periods of movement | Fatigue over full days |
+| Option                           | Helps with                  | Watch out for                     |
+| -------------------------------- | --------------------------- | --------------------------------- |
+| External monitor or laptop stand | Neck and upper back strain  | Needs separate keyboard and mouse |
+| Adjustable chair                 | Comfort during long sitting | Does not replace movement         |
+| Sit-stand desk                   | Position variety            | Standing still too long           |
+| Balance ball                     | Short periods of movement   | Fatigue over full days            |
 
 ## When is equipment not the answer?
 

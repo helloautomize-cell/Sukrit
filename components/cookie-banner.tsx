@@ -34,8 +34,8 @@ export function CookieBanner() {
           <span className="eyebrow">Cookies</span>
           <h2 id="cookie-title">Your choice, clearly kept.</h2>
           <p>
-            Essential cookies keep the site working. Analytics cookies help us understand which
-            pages are useful. Nothing analytics-related loads unless you accept.
+            Essential cookies keep the site working. Measurement cookies help us understand which
+            pages and ads are useful. They are only set if you accept.
           </p>
         </div>
         {consent.settingsOpen ? (
@@ -49,14 +49,17 @@ export function CookieBanner() {
             </div>
             <div className="cookie-row">
               <span>
-                <b>Analytics</b>
-                <small>Anonymous page-use measurement only, after consent.</small>
+                <b>Measurement</b>
+                <small>
+                  Google Analytics and Google Ads conversion measurement. Never used to personalise
+                  ads.
+                </small>
               </span>
               <input
                 type="checkbox"
                 checked={analytics}
                 onChange={(event) => setAnalytics(event.target.checked)}
-                aria-label="Allow analytics cookies"
+                aria-label="Allow measurement cookies"
               />
             </div>
             <div className="cookie-actions">

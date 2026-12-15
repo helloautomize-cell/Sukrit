@@ -64,12 +64,12 @@ Repetitive strain injury (RSI) is a broad term for pain from repeated movements,
 
 ## Desk job pain at a glance
 
-| Body area | How it often feels | Get it checked if |
-| --- | --- | --- |
-| Lower back | Dull ache and stiffness after long sitting, easing on walking | Pain spreads below the knee with tingling, numbness or weakness |
-| Neck and upper back | Heavy, tight feeling at the base of the skull or between the shoulder blades | Pain spreads into the arm with pins and needles |
-| Shoulders | Aching at the front or top of the shoulder after a long week | Night pain, or you cannot lift the arm |
-| Wrists and forearms | Forearm ache, wrist pain or outer elbow pain from typing and mouse use | Tingling in the thumb, index and middle fingers, or a weakening grip |
+| Body area           | How it often feels                                                           | Get it checked if                                                    |
+| ------------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Lower back          | Dull ache and stiffness after long sitting, easing on walking                | Pain spreads below the knee with tingling, numbness or weakness      |
+| Neck and upper back | Heavy, tight feeling at the base of the skull or between the shoulder blades | Pain spreads into the arm with pins and needles                      |
+| Shoulders           | Aching at the front or top of the shoulder after a long week                 | Night pain, or you cannot lift the arm                               |
+| Wrists and forearms | Forearm ache, wrist pain or outer elbow pain from typing and mouse use       | Tingling in the thumb, index and middle fingers, or a weakening grip |
 
 ## When should you see a doctor first?
 
@@ -125,13 +125,13 @@ The final stage is about habits. This includes movement breaks, a workstation th
 
 A workstation does not need expensive furniture. A few principles help most people.
 
-| Area | General aim | Common mistake |
-| --- | --- | --- |
-| Screen | Top of the screen roughly at eye level, about an arm's length away | Looking down at a laptop on the desk for hours |
-| Keyboard and mouse | Close to the body, elbows near the sides | Reaching forward with arms outstretched |
-| Chair | Feet supported, hips slightly higher than or level with knees | Perching on the edge or sinking into a soft sofa |
-| Lighting | Screen free of glare | Squinting and leaning in to read |
-| Laptop use | External keyboard and a stand or stack of books | Working from the bed or lap for full days |
+| Area               | General aim                                                        | Common mistake                                   |
+| ------------------ | ------------------------------------------------------------------ | ------------------------------------------------ |
+| Screen             | Top of the screen roughly at eye level, about an arm's length away | Looking down at a laptop on the desk for hours   |
+| Keyboard and mouse | Close to the body, elbows near the sides                           | Reaching forward with arms outstretched          |
+| Chair              | Feet supported, hips slightly higher than or level with knees      | Perching on the edge or sinking into a soft sofa |
+| Lighting           | Screen free of glare                                               | Squinting and leaning in to read                 |
+| Laptop use         | External keyboard and a stand or stack of books                    | Working from the bed or lap for full days        |
 
 These are general guides. Small adjustments that suit your body and your work matter more than copying a diagram. A [standing desk](/standing-desk-vs-chair-posture-pain/) can help some people vary their position, but standing still for hours brings its own aches. Alternating is the aim.
 

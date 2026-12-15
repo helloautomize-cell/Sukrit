@@ -105,9 +105,7 @@ function editorialLines(page: ContentPage) {
     page.datePublished ? `Published: ${page.datePublished}` : "",
     page.dateModified ? `Updated: ${page.dateModified}` : "",
     page.lastReviewed ? `Last reviewed: ${page.lastReviewed}` : "",
-    page.medicallyReviewed
-      ? `Medically reviewed by: ${leadProfessionalSummary}`
-      : "",
+    page.medicallyReviewed ? `Medically reviewed by: ${leadProfessionalSummary}` : "",
   ]
     .filter(Boolean)
     .join("\n");

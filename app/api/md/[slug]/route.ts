@@ -18,9 +18,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
     page.datePublished ? `Published: ${page.datePublished}` : "",
     page.dateModified ? `Updated: ${page.dateModified}` : "",
     page.lastReviewed ? `Last reviewed: ${page.lastReviewed}` : "",
-    page.medicallyReviewed
-      ? `Medically reviewed by: ${leadProfessionalSummary}`
-      : "",
+    page.medicallyReviewed ? `Medically reviewed by: ${leadProfessionalSummary}` : "",
   ]
     .filter(Boolean)
     .map((line) => `> ${line}`)
