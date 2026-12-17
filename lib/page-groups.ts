@@ -44,6 +44,18 @@ export const articleSlugs = [
   "leg-numbness-weakness-nerve-pain-urgent",
   "mckenzie-method-disc-pain",
   "gym-after-slipped-disc",
+  "knee-pain-active-adults-causes",
+  "knee-pain-after-sitting",
+  "jumpers-knee-badminton-basketball",
+  "early-knee-osteoarthritis-40s-exercise",
+  "it-band-syndrome-outer-knee-pain",
+  "knee-brace-taping-when-they-help",
+  "acl-rehab-roadmap-return-to-sport",
+  "acl-tear-without-surgery",
+  "prehab-before-acl-surgery",
+  "quadriceps-weakness-after-acl-surgery",
+  "fear-of-reinjury-after-acl-surgery",
+  "preventing-acl-injuries-warm-up",
 ] as const;
 
 export const legalSlugs = [

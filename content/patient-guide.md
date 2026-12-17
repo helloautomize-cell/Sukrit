@@ -168,6 +168,102 @@ You can return to the gym after a slipped disc. Here is which lifts to pause for
 
 Read the guide
 
+[Knee Pain in Active Adults: Patellofemoral Pain, Meniscus Irritation, Tendinopathy and Early Arthritis Explained](knee-pain-active-adults-causes.html)
+
+Knee and Joint Pain · 13 Dec 2026 · 15 min read
+
+Knee pain is common in runners, players and gym-goers. Learn the usual causes, how to tell them apart, when to see a doctor and how physiotherapy helps.
+
+Read the guide
+
+[Knee Pain After Sitting Long Hours (Moviegoer's Knee): Causes and Exercises](knee-pain-after-sitting.html)
+
+Knee and Joint Pain · 13 Dec 2026 · 5 min read
+
+Does your knee ache after a long meeting, flight or film? This pattern often points to the kneecap joint. Here is why it happens and what helps.
+
+Read the guide
+
+[Jumper's Knee (Patellar Tendinopathy) in Badminton and Basketball Players](jumpers-knee-badminton-basketball.html)
+
+Sports Injuries · 14 Dec 2026 · 4 min read
+
+Pain just below the kneecap after jumping is common in badminton and basketball. Here is what jumper's knee is and how tendon rehab works.
+
+Read the guide
+
+[Early Knee Osteoarthritis in Your 40s: Exercise That Helps and May Delay Surgery](early-knee-osteoarthritis-40s-exercise.html)
+
+Knee and Joint Pain · 14 Dec 2026 · 4 min read
+
+Knee arthritis in your 40s is more common than many people think. Exercise is a core treatment. Here is what helps and why.
+
+Read the guide
+
+[IT Band Syndrome: Outer Knee Pain in Runners and Cyclists](it-band-syndrome-outer-knee-pain.html)
+
+Running and Gym Injuries · 15 Dec 2026 · 4 min read
+
+Sharp outer knee pain that starts a few kilometres into a run is a classic sign of IT band syndrome. Here is why it happens and what helps.
+
+Read the guide
+
+[Knee Braces, Taping and Supports: When They Help and When They Hold You Back](knee-brace-taping-when-they-help.html)
+
+Knee and Joint Pain · 15 Dec 2026 · 4 min read
+
+Should you wear a knee brace or tape? They can help in some situations, but they can also become a crutch. Here is how to decide.
+
+Read the guide
+
+[ACL Rehab Roadmap: From Injury Day to Return to Sport, Stage by Stage](acl-rehab-roadmap-return-to-sport.html)
+
+ACL and Knee Injuries · 16 Dec 2026 · 14 min read
+
+An ACL injury starts a long rehab process. This roadmap explains each stage, from the first days to return-to-sport testing, and what to expect along the way.
+
+Read the guide
+
+[ACL Tear Without Surgery: Who Can Skip Reconstruction and Rehab Instead](acl-tear-without-surgery.html)
+
+ACL and Knee Injuries · 16 Dec 2026 · 5 min read
+
+Not every torn ACL needs reconstruction. Here is who may manage with rehab alone, what it involves and the factors to discuss with your surgeon.
+
+Read the guide
+
+[Prehab Before ACL Surgery: Why the Weeks Before the Operation Matter](prehab-before-acl-surgery.html)
+
+ACL and Knee Injuries · 16 Dec 2026 · 4 min read
+
+The work you do before ACL surgery can shape your recovery. Here is what prehab involves and why surgeons and physiotherapists value it.
+
+Read the guide
+
+[Quadriceps Weakness After ACL Reconstruction: Why It Happens and How to Rebuild It](quadriceps-weakness-after-acl-surgery.html)
+
+ACL and Knee Injuries · 17 Dec 2026 · 4 min read
+
+Your thigh muscle may feel weak for months after ACL surgery. Here is why that happens, why it matters for return to sport and how rehab rebuilds it.
+
+Read the guide
+
+[Fear of Re-Injury After ACL Surgery: Building Confidence to Cut, Pivot and Jump Again](fear-of-reinjury-after-acl-surgery.html)
+
+ACL and Knee Injuries · 17 Dec 2026 · 4 min read
+
+Your knee may be strong, but your mind may not trust it yet. Fear of re-injury after ACL surgery is normal. Here is how rehab helps rebuild confidence.
+
+Read the guide
+
+[Preventing ACL Injuries in Football and Basketball Players: Warm-Up Programmes That Lower the Risk](preventing-acl-injuries-warm-up.html)
+
+Sports Injuries · 17 Dec 2026 · 4 min read
+
+Many ACL injuries happen without contact. A structured warm-up with strength, balance and landing practice can reduce the risk. Here is what it involves.
+
+Read the guide
+
 Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides
