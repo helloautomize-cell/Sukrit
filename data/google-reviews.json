@@ -1,0 +1,30 @@
+{
+  "rating": 4.8,
+  "count": 468,
+  "checkedOn": "15 Dec 2026",
+  "profileUrl": "https://maps.app.goo.gl/89nTYQyvZXncz7bY7",
+  "patientsRecovered": "2,000+",
+  "reviews": [
+    {
+      "name": "Krunal D.",
+      "context": "After shoulder surgery",
+      "stars": 5,
+      "quote": "I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.",
+      "tags": ["spine", "sports"]
+    },
+    {
+      "name": "Natasha G.",
+      "context": "Sciatica",
+      "stars": 5,
+      "quote": "I had a really bad episode of sciatica about four months ago, to the extent that surgery was being suggested as a possible option. … Over the next 2–3 months, I noticed a remarkable improvement, and today I am practically sciatica-free!",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Rohith R.",
+      "context": "Treated by Dr. Karthik",
+      "stars": 5,
+      "quote": "He explains everything in great detail, making sure we understand the root cause of the problem, the treatment process, and the importance of each exercise.",
+      "tags": ["spine", "sports"]
+    }
+  ]
+}
