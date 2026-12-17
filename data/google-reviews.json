@@ -1,17 +1,10 @@
 {
   "rating": 4.8,
-  "count": 468,
-  "checkedOn": "15 Dec 2026",
+  "count": 467,
+  "checkedOn": "17 Dec 2026",
   "profileUrl": "https://maps.app.goo.gl/89nTYQyvZXncz7bY7",
   "patientsRecovered": "2,000+",
   "reviews": [
-    {
-      "name": "Krunal D.",
-      "context": "After shoulder surgery",
-      "stars": 5,
-      "quote": "I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.",
-      "tags": ["spine", "sports"]
-    },
     {
       "name": "Natasha G.",
       "context": "Sciatica",
@@ -20,11 +13,81 @@
       "tags": ["spine"]
     },
     {
-      "name": "Rohith R.",
-      "context": "Treated by Dr. Karthik",
+      "name": "Thulsi S.",
+      "context": "Back pain and a stiff neck · treated by Dr. Sudhanshi",
       "stars": 5,
-      "quote": "He explains everything in great detail, making sure we understand the root cause of the problem, the treatment process, and the importance of each exercise.",
-      "tags": ["spine", "sports"]
+      "quote": "Sudhanshi is an excellent physiotherapist! I came in with acute back pain and a stiff neck, and after 8 sessions, I feel like I have a new body. The entire team is professional, friendly, and caring. Thank you for the wonderful treatment—highly recommended!",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Suresh S.",
+      "context": "Lower back pain · Dr. Sukrit and Dr. Rajashri",
+      "stars": 5,
+      "quote": "I am very happy with the initial diagnosis and treatment plan recommended by Dr. Sukrit and the subsequent physiotherapy sessions with Rajashri. She has been very thorough and conscientious. My lower back pain has improved a great deal.",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Prabhat S.",
+      "context": "Lower back spasm · treated by Dr. Rajashri",
+      "stars": 5,
+      "quote": "I had a severe lower back spasm, and the treatment I received at Optra Care was excellent. A special thanks to Rajashree for her expertise, patience, and personalized approach. She guided me through every step of my recovery and helped me get back to normal much sooner than I expected. Highly recommend Optra Care and Rajashree for anyone looking for quality physiotherapy!",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Deepa S.",
+      "context": "Lower back and neck pain · treated by Dr. Vignesh",
+      "stars": 5,
+      "quote": "Dr. Vignesh, I sincerely thank you for all the effort and dedication you’ve put into helping me recover with my lower back and neck pain. Much appreciate for your care, guidance, and patience throughout my sessions. Thank you for being such an amazing physiotherapist!",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Jainendra S.",
+      "context": "Back pain and spondylitis · Dr. Sukrit",
+      "stars": 5,
+      "quote": "Dr. Sukrit and team has been supporting me for the last 5 years. I had a series of issues ranging from back pain to spondylitis.Each was dealt effectively with adequate treatment and guidance. They have the right set of equipments and physiotherapists. Dr. Sukrit himself is one of the best in Bangalore. I recommend Optra Care highly.",
+      "tags": ["spine"]
+    },
+    {
+      "name": "Aman K.",
+      "context": "ACL rehab, then shoulder rehab after surgery",
+      "stars": 5,
+      "quote": "They say recovery is 50% surgery and 50% rehab, and OPTRA CARE has done an excellent job with my rehab half. I completed my full ACL rehab here, and my knee is back to working perfectly. … The physiotherapists are knowledgeable and patient. They plan the exercises around your recovery stage, push you the right amount, and explain why each step matters.",
+      "tags": ["sports"]
+    },
+    {
+      "name": "Deepakram B.",
+      "context": "ACL and meniscus surgery · treated by Dr. Karthik",
+      "stars": 5,
+      "quote": "I’ve been doing sports physio here with Karthik following my surgery for ACL and meniscus tear. They’ve been very helpful and supportive for my recovery. From strength training to plyometrics, Karthik has been helping me regain confidence and function in my knee.",
+      "tags": ["sports"]
+    },
+    {
+      "name": "Tanzeem N.",
+      "context": "Football calf sprain · treated by Dr. Karthik",
+      "stars": 5,
+      "quote": "I Had an Injury playing football. It was a calf sprain. Came here after reading some reviews online and I must say, it's a great orthopaedic centre. The biggest compliment goes to Karthik. He helped me out immensely. Treatment and exercises were on point. I started feeling better just a week after the treatment. Definitely recommend this place. And look for Karthik. He's the best",
+      "tags": ["sports"]
+    },
+    {
+      "name": "Kunal J.",
+      "context": "After shoulder surgery · treated by Dr. Vignesh",
+      "stars": 5,
+      "quote": "I came here after a shoulder surgery, and within 4 months, I am back to gym & almost 100% recovered. The facility is really good, spacious & enough facilities to help for a speedy and good recovery. Biggest thanks to Vignesh for ensuring my recovery remains on track, while being patient with me as well. He made sure that I recover without any issues post surgery.",
+      "tags": ["sports"]
+    },
+    {
+      "name": "Sithin G.",
+      "context": "Tennis elbow · treated by Dr. Sudhanshi",
+      "stars": 5,
+      "quote": "I came to Optra Care with a tennis elbow injury and I’m feeling much better now. The therapist Ms.Sudhanshi has been very supportive, professional and knowledgeable throughout the treatment. The sessions and guidance have helped me recover well and I’m happy with the progress so far. Really appreciate the care and attention given throughout the recovery process. Highly recommend Optra Care to anyone looking for good physiotherapy and rehabilitation!",
+      "tags": ["sports"]
+    },
+    {
+      "name": "Krunal D.",
+      "context": "After shoulder surgery · Dr. Sukrit",
+      "stars": 5,
+      "quote": "I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.",
+      "tags": ["sports"]
     }
   ]
 }

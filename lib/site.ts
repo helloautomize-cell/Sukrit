@@ -191,7 +191,7 @@ export const site = siteSchema.parse({
     trustBadges: true,
   },
   trustBadges: [
-    { id: "rating", label: "4.8★ from 468 Google reviews", confirmed: true, enabled: true },
+    { id: "rating", label: "4.8★ from 467 Google reviews", confirmed: true, enabled: true },
     { id: "certified", label: "Certified MSK physios", confirmed: true, enabled: true },
     { id: "same-day", label: "Same-day appointments", confirmed: true, enabled: true },
     { id: "patients", label: "NCAHP registered lead physio", confirmed: true, enabled: true },

@@ -18,7 +18,7 @@ Discs do not actually slip. They can bulge or herniate, and most of these heal o
 
 [Book a call back](#callback)[Call now](tel:+919591367577)
 
-- **4.8★** from 468 Google reviews
+- **4.8★** from 467 Google reviews
 - Certified MSK physios
 - Same-day appointments
 - **NCAHP** registered lead physio

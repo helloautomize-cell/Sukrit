@@ -13,14 +13,14 @@ const landingPages: Record<
     runtimeSlug: "spine-and-joint-care",
     title: "Back, Neck & Joint Pain Physiotherapy in Koramangala | OptraCare",
     description:
-      "Back, neck and joint pain treated at the cause by MPT physiotherapists in Koramangala. 4.8★ from 468 Google reviews. 25% off your 1st session.",
+      "Back, neck and joint pain treated at the cause by MPT physiotherapists in Koramangala. 4.8★ from 467 Google reviews. 25% off your 1st session.",
   },
   "sports-physiotherapy": {
     data: "lp-sports-physiotherapy",
     runtimeSlug: "sports-physiotherapy",
     title: "Sports Injury Physiotherapy in Koramangala | OptraCare",
     description:
-      "Sprains, tears and overuse injuries treated by sports physiotherapists in Koramangala. 4.8★ from 468 Google reviews. 25% off your 1st session.",
+      "Sprains, tears and overuse injuries treated by sports physiotherapists in Koramangala. 4.8★ from 467 Google reviews. 25% off your 1st session.",
   },
 };
 

@@ -20,7 +20,7 @@ For back, neck and joint pain that stops your day, and sports injuries that stop
 
 [Book a call back](#callback) [Find your path](#start)
 
-- **4.8★** from 468 Google reviews
+- **4.8★** from 467 Google reviews
 - Certified MSK physios
 - Same-day appointments
 - **NCAHP** registered lead physio
@@ -54,7 +54,7 @@ Show both again
 
 ## Real reviews, _from real patients._
 
-What patients say on Google. **4.8** from 468 Google reviews. [See them on Google](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
+What patients say on Google. **4.8** from 467 Google reviews. [See them on Google](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
 
 > “I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.” Krunal D., after shoulder surgery, Google review
 
@@ -62,7 +62,7 @@ What patients say on Google. **4.8** from 468 Google reviews. [See them on Googl
 
 > “He explains everything in great detail, making sure we understand the root cause of the problem, the treatment process, and the importance of each exercise.” Rohith R., treated by Dr. Karthik, Google review
 
-Short extracts, quoted word for word from public Google reviews of OptraCare Koramangala. Rating and review count as shown on Google on 15 Dec 2026.
+Short extracts, quoted word for word from public Google reviews of OptraCare Koramangala. Rating and review count as shown on Google on 17 Dec 2026.
 
 ### Who treats you
 

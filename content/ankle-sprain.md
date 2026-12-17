@@ -18,7 +18,7 @@ Ankle sprains are the most common sports injury, and the one most often left unt
 
 [Book a call back](#callback)[Call now](tel:+919591367577)
 
-- **4.8★** from 468 Google reviews
+- **4.8★** from 467 Google reviews
 - Certified MSK physios
 - Same-day appointments
 - **NCAHP** registered lead physio
