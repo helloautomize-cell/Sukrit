@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { captureAttribution } from "@/lib/attribution";
 
 const storageKey = "optracare-utm-source";
 
@@ -14,6 +15,7 @@ function sourceFromParams(params: URLSearchParams) {
 
 export function UtmTracker() {
   useEffect(() => {
+    captureAttribution();
     const params = new URLSearchParams(window.location.search);
     const incoming = sourceFromParams(params);
     if (incoming) {

@@ -3431,3 +3431,88 @@ header.top.shrunk .logo img {
   border-color: var(--panel);
   color: #fff;
 }
+
+/* Thank-you page after a lead form (reuses the .nf panel) */
+.ty {
+  padding-top: clamp(40px, 6vw, 80px);
+}
+
+.ty-tick {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 10px;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.ty-tick circle {
+  stroke: var(--panel-green);
+  stroke-width: 4;
+  opacity: 0.35;
+}
+
+.ty-tick path {
+  stroke: var(--panel-green);
+  stroke-width: 7;
+  stroke-dasharray: 70;
+  stroke-dashoffset: 70;
+  animation: ty-draw 0.7s 0.2s var(--ease) forwards;
+}
+
+@keyframes ty-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ty-tick path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+.ty-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  max-width: 900px;
+  margin: 32px auto 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.ty-steps li {
+  display: grid;
+  gap: 6px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.ty-steps small {
+  color: var(--panel-green);
+  font: 800 0.76rem/1 var(--f-display);
+  letter-spacing: 0.16em;
+}
+
+.ty-steps b {
+  font-size: 1.1rem;
+}
+
+.ty-steps span {
+  color: rgba(255, 255, 255, 0.74);
+  line-height: 1.5;
+}
+
+.nf > p.ty-addr {
+  margin-top: 26px;
+  font-size: 0.92rem;
+}
+
+.ty-addr a {
+  color: #fff;
+}
