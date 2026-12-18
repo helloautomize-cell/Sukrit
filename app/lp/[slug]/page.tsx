@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { PreviewPage } from "@/components/preview-page-server";
 import { site } from "@/lib/site";
 
-// Google Ads landing pages: short copies of the hub pages, kept out of search, the sitemap and the nav.
+// Google Ads landing pages (forms go to the lead Sheet + email, not WhatsApp): short copies of the hub pages, kept out of search, the sitemap and the nav.
 const landingPages: Record<
   string,
   { data: string; runtimeSlug: string; title: string; description: string }
@@ -50,5 +50,5 @@ export default async function LandingPageRoute({ params }: { params: Promise<{ s
   const { slug } = await params;
   const page = landingPages[slug];
   if (!page) notFound();
-  return <PreviewPage slug={page.data} runtimeSlug={page.runtimeSlug} />;
+  return <PreviewPage slug={page.data} runtimeSlug={page.runtimeSlug} leadMode="sheet" />;
 }

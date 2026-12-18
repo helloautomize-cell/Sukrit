@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { pushMapLoad } from "@/components/analytics";
+import { readAttribution } from "@/lib/attribution";
 import { site } from "@/lib/site";
 
 declare global {
@@ -116,7 +117,57 @@ function wireEdit(button: HTMLElement | null, form: HTMLFormElement, panel: HTML
   });
 }
 
-function setupCallbackForm(slug: string, prefix = "ld", formType = "callback_whatsapp") {
+export type LeadMode = "whatsapp" | "sheet";
+
+export const leadDoneKey = "optracare-lead-done";
+
+async function sendLead(form: HTMLFormElement, formType: string) {
+  const data = new FormData(form);
+  const attribution = readAttribution();
+  const body = {
+    name: String(data.get("n") || "").trim(),
+    phone: String(data.get("p") || ""),
+    concern: String(data.get("c") || ""),
+    time: String(data.get("t") || ""),
+    consent: data.get("consent") === "on" ? "on" : "",
+    company: String(data.get("company") || ""),
+    form: form.id === "qf-f" ? "Top enquiry form" : "Call-back form",
+    page: window.location.pathname.replace(/^\/lp\/([^/]+)\/?$/, "lp-$1"),
+    pageTitle: document.title,
+    pagePath: window.location.pathname,
+    ...attribution,
+    landingPage: attribution.landingPage || window.location.href,
+    savedAt: undefined,
+  };
+  const response = await fetch("/api/leads/submit", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(body),
+  });
+  if (!response.ok) throw new Error(String(response.status));
+  try {
+    window.sessionStorage.setItem(
+      leadDoneKey,
+      JSON.stringify({
+        form_id: form.id,
+        form_type: formType,
+        page: body.page,
+      }),
+    );
+  } catch {
+    // The thank-you page still shows; only the analytics event is skipped.
+  }
+  // Full page load so the thank-you page view is a clean conversion.
+  // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+  window.location.assign("/lp/thank-you/");
+}
+
+function setupCallbackForm(
+  slug: string,
+  prefix = "ld",
+  formType = "callback_whatsapp",
+  leadMode: LeadMode = "whatsapp",
+) {
   const form = document.getElementById(`${prefix}-f`) as HTMLFormElement | null;
   if (!form || form.dataset.enhanced) return;
   form.dataset.enhanced = "true";
@@ -143,6 +194,7 @@ function setupCallbackForm(slug: string, prefix = "ld", formType = "callback_wha
     const honey = String(data.get("company") || "");
     const valid = name.length >= 2 && validPhone(phone) && consent;
     if (error) error.hidden = valid;
+    if (error?.dataset.text) error.textContent = error.dataset.text;
     form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
     if (!valid) {
       for (const [selector, bad] of [
@@ -153,6 +205,24 @@ function setupCallbackForm(slug: string, prefix = "ld", formType = "callback_wha
         if (bad) form.querySelector(selector)?.setAttribute("aria-invalid", "true");
       }
       form.querySelector<HTMLElement>("[aria-invalid='true']")?.focus();
+      return;
+    }
+    if (leadMode === "sheet") {
+      const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      const label = button?.querySelector("span");
+      const original = label?.textContent || "";
+      if (button?.disabled) return;
+      if (button) button.disabled = true;
+      if (label) label.textContent = "Sending...";
+      sendLead(form, formType).catch(() => {
+        if (button) button.disabled = false;
+        if (label) label.textContent = original;
+        if (error) {
+          error.dataset.text = error.dataset.text || error.textContent || "";
+          error.textContent = `Sorry, that did not go through. Please try again or call ${site.contact.phoneDisplay}.`;
+          error.hidden = false;
+        }
+      });
       return;
     }
     const message =
@@ -320,7 +390,15 @@ function setupLazyMap() {
   });
 }
 
-export function PreviewRuntime({ script, slug }: { script: string; slug: string }) {
+export function PreviewRuntime({
+  script,
+  slug,
+  leadMode = "whatsapp",
+}: {
+  script: string;
+  slug: string;
+  leadMode?: LeadMode;
+}) {
   useEffect(() => {
     const cleanups: Array<() => void> = [];
     if (script) {
@@ -394,12 +472,17 @@ export function PreviewRuntime({ script, slug }: { script: string; slug: string 
         globalThis.clearTimeout(boot);
       });
     }
-    setupCallbackForm(slug);
-    setupCallbackForm(slug, "qf", "enquiry_top_whatsapp");
+    if (leadMode === "sheet") {
+      setupCallbackForm(slug, "ld", "callback_form", "sheet");
+      setupCallbackForm(slug, "qf", "enquiry_top_form", "sheet");
+    } else {
+      setupCallbackForm(slug);
+      setupCallbackForm(slug, "qf", "enquiry_top_whatsapp");
+    }
     setupAppointmentForm();
     setupLazyMap();
     return () => cleanups.forEach((run) => run());
-  }, [script, slug]);
+  }, [script, slug, leadMode]);
 
   return null;
 }
