@@ -3,7 +3,7 @@
   "short_name": "OptraCare",
   "description": "Physiotherapy in Koramangala, Bengaluru",
   "start_url": "/",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#F4F7FB",
   "theme_color": "#10264D",
   "icons": [
