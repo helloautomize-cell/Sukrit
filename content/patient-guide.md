@@ -264,6 +264,102 @@ Many ACL injuries happen without contact. A structured warm-up with strength, ba
 
 Read the guide
 
+[Shoulder Pain in Athletes and Gym-Goers: Impingement, Rotator Cuff Problems and Instability Beyond Frozen Shoulder](shoulder-pain-gym-overhead-athletes.html)
+
+Neck and Shoulder Pain · 18 Dec 2026 · 14 min read
+
+Shoulder pain is common in lifters, swimmers, cricketers and badminton players. Learn the main causes, warning signs, how assessment works and what rehab involves.
+
+Read the guide
+
+[Shoulder Pain From Bench Press and Overhead Press: Technique and Rehab Fixes](shoulder-pain-bench-overhead-press.html)
+
+Running and Gym Injuries · 18 Dec 2026 · 4 min read
+
+Pressing should not hurt your shoulder. Here is why bench and overhead press can aggravate the shoulder, what to change and when to get assessed.
+
+Read the guide
+
+[Rotator Cuff Tendinopathy: Physio Exercises for Pain When Lifting Your Arm](rotator-cuff-tendinopathy-arm-pain.html)
+
+Neck and Shoulder Pain · 18 Dec 2026 · 5 min read
+
+Pain on the outer upper arm when lifting or reaching is often rotator cuff tendinopathy. Here is what it is and how strengthening helps it settle.
+
+Read the guide
+
+[Swimmer's Shoulder and Shoulder Pain in Cricket Bowlers: Overuse Injuries Explained](swimmers-shoulder-cricket-bowling-shoulder-pain.html)
+
+Sports Injuries · 19 Dec 2026 · 4 min read
+
+Swimmers and cricketers put large, repeated loads through the shoulder. Here is why overuse pain develops and how rehab gets players back.
+
+Read the guide
+
+[Shoulder Pain at Night and While Sleeping on Your Side: Causes and Relief](shoulder-pain-at-night-side-sleeping.html)
+
+Neck and Shoulder Pain · 19 Dec 2026 · 4 min read
+
+Shoulder pain that wakes you at night is exhausting. Here is why it happens, sleeping tips that may help and when night pain needs medical attention.
+
+Read the guide
+
+[Shoulder Dislocation Rehab: Restoring Stability and Preventing Recurrence](shoulder-dislocation-rehab.html)
+
+Sports Injuries · 19 Dec 2026 · 4 min read
+
+After a shoulder dislocation, rehab aims to restore movement, strength and confidence. Here is what the stages look like and how recurrence is reduced.
+
+Read the guide
+
+[Running Injuries: A Runner's Guide to Shin, Heel, Knee and Hip Pain, and How to Train Through Them Safely](runners-injury-guide-shin-heel-knee-hip.html)
+
+Running and Gym Injuries · 20 Dec 2026 · 14 min read
+
+Most running injuries come from doing too much too soon. This guide explains common shin, heel, knee and hip problems and how to train through recovery safely.
+
+Read the guide
+
+[Shin Splints vs Stress Fracture: How to Tell the Difference](shin-splints-vs-stress-fracture.html)
+
+Running and Gym Injuries · 20 Dec 2026 · 4 min read
+
+Shin pain while running can be shin splints or a stress fracture. The difference matters for recovery. Here is how they usually differ.
+
+Read the guide
+
+[Plantar Fasciitis in Runners: Morning Heel Pain, Exercises and Footwear](plantar-fasciitis-runners-heel-pain.html)
+
+Running and Gym Injuries · 20 Dec 2026 · 4 min read
+
+Sharp heel pain with your first steps in the morning is a classic sign of plantar heel pain. Here is why runners get it and what helps.
+
+Read the guide
+
+[Half Marathon and 10K Training: A Physio's Injury Prevention Checklist](10k-half-marathon-injury-free-checklist.html)
+
+Running and Gym Injuries · 21 Dec 2026 · 4 min read
+
+Training for a race in Bengaluru? This physio checklist covers build-up, strength, recovery and race week so you reach the start line healthy.
+
+Read the guide
+
+[Gait Analysis Explained: What a Running Assessment Can and Cannot Show](gait-analysis-running-assessment.html)
+
+Running and Gym Injuries · 21 Dec 2026 · 4 min read
+
+A running assessment looks at how you move, but it cannot predict every injury. Here is what gait analysis shows and how it fits into rehab.
+
+Read the guide
+
+[Achilles Tendinopathy in Runners: Load Management and Calf Strengthening](achilles-tendinopathy-runners.html)
+
+Running and Gym Injuries · 21 Dec 2026 · 4 min read
+
+Stiffness at the back of the ankle on your first steps can be Achilles tendinopathy. Here is why runners get it and how tendon rehab works.
+
+Read the guide
+
 Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides

@@ -56,6 +56,18 @@ export const articleSlugs = [
   "quadriceps-weakness-after-acl-surgery",
   "fear-of-reinjury-after-acl-surgery",
   "preventing-acl-injuries-warm-up",
+  "shoulder-pain-gym-overhead-athletes",
+  "shoulder-pain-bench-overhead-press",
+  "rotator-cuff-tendinopathy-arm-pain",
+  "swimmers-shoulder-cricket-bowling-shoulder-pain",
+  "shoulder-pain-at-night-side-sleeping",
+  "shoulder-dislocation-rehab",
+  "runners-injury-guide-shin-heel-knee-hip",
+  "shin-splints-vs-stress-fracture",
+  "plantar-fasciitis-runners-heel-pain",
+  "10k-half-marathon-injury-free-checklist",
+  "gait-analysis-running-assessment",
+  "achilles-tendinopathy-runners",
 ] as const;
 
 export const legalSlugs = [
