@@ -56,3 +56,13 @@ body .btn:active { transform: scale(.97); }
   body .btn:hover .ico:is(:has(use[href="#i-arrow"]), [data-arrow]) > * { animation: none; }
   body .btn-primary:hover, body .btn-wa:hover, body .btn-light:hover { transform: none; }
 }
+
+/* Google Ads pages (/lp/...): header kept for tracking, menu hidden so visitors stay on the page */
+header.top.is-ad nav.main,
+header.top.is-ad .menu-btn { display: none !important; }
+header.top.is-ad .hdr-book { margin-left: auto; }
+/* Ad thank-you page: no Book button in the quick actions, Call takes its place */
+@media (max-width: 1024px) {
+  body .mbar-fixed.no-book { grid-template-columns: 1fr 1fr; }
+  body .mbar-fixed.no-book .mb-call { background: var(--blue); color: #fff; box-shadow: 0 8px 18px -8px rgba(11,92,224,.9); }
+}

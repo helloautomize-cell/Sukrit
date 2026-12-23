@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PhoneIcon, WhatsAppIcon } from "@/components/icons";
 import { ThankYouEvents } from "@/components/thank-you-events";
 import { site, telHref, whatsappBaseUrl } from "@/lib/site";
@@ -33,8 +32,7 @@ export default function ThankYouPage() {
           Thank you. <em className="sf">We have your request.</em>
         </h1>
         <p>
-          A physiotherapist from OptraCare will call you back soon, so please keep your phone
-          close.
+          A physiotherapist from OptraCare will call you back soon, so please keep your phone close.
         </p>
         <ol className="ty-steps">
           {steps.map(([title, text], index) => (
@@ -61,10 +59,7 @@ export default function ThankYouPage() {
           </a>
         </div>
         <p className="ty-addr">
-          OptraCare Ortho Sports Clinic, 80 Feet Road, Koramangala, above RBL Bank.{" "}
-          <Link prefetch={false} href="/">
-            Visit our website
-          </Link>
+          OptraCare Ortho Sports Clinic, 80 Feet Road, Koramangala, above RBL Bank.
         </p>
       </section>
     </main>

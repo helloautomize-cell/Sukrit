@@ -536,6 +536,8 @@ export function SiteHeader() {
     ...conditionGroups[1].items.map((item) => item.href),
   ]);
   const treatmentsActive = useIsCurrent(["/treatments/", ...treatments.map((item) => item.href)]);
+  // Google Ads pages (/lp/...): the header stays mounted for tracking, but its menu is hidden in CSS (header.top.is-ad) and the logo does not link away.
+  const adPage = pathname.startsWith("/lp/");
 
   if (lastPathname !== pathname) {
     setLastPathname(pathname);
@@ -566,22 +568,34 @@ export function SiteHeader() {
 
   return (
     <>
-      <header className={`top${shrunk ? " shrunk" : ""}`} id="hdr">
+      <header className={`top${shrunk ? " shrunk" : ""}${adPage ? " is-ad" : ""}`} id="hdr">
         <div className="hbar">
-          <Link
-            prefetch={false}
-            className="logo"
-            href="/"
-            aria-label="OptraCare Ortho Sports Clinic, home"
-          >
-            <Image
-              src="/brand/optracare-logo-colour.svg"
-              alt="OptraCare Ortho Sports Clinic"
-              width={2560}
-              height={897}
-              priority
-            />
-          </Link>
+          {adPage ? (
+            <span className="logo">
+              <Image
+                src="/brand/optracare-logo-colour.svg"
+                alt="OptraCare Ortho Sports Clinic"
+                width={2560}
+                height={897}
+                priority
+              />
+            </span>
+          ) : (
+            <Link
+              prefetch={false}
+              className="logo"
+              href="/"
+              aria-label="OptraCare Ortho Sports Clinic, home"
+            >
+              <Image
+                src="/brand/optracare-logo-colour.svg"
+                alt="OptraCare Ortho Sports Clinic"
+                width={2560}
+                height={897}
+                priority
+              />
+            </Link>
+          )}
           <nav className="main" aria-label="Main">
             <DesktopDropdown
               id="spine"
@@ -654,6 +668,8 @@ export function SiteHeader() {
 
 export function MobileActionBar() {
   const pathname = usePathname();
+  // The ad thank-you page comes after the form is sent, so it shows only Call and WhatsApp.
+  const showBook = pathname !== "/lp/thank-you/";
   const [hidden, setHidden] = useState(false);
   const [waHref, setWaHref] = useState(`https://wa.me/${site.contact.whatsappDigits}`);
 
@@ -677,11 +693,16 @@ export function MobileActionBar() {
   }, [pathname]);
 
   return (
-    <nav className={`mbar-fixed${hidden ? " is-hidden" : ""}`} aria-label="Quick actions">
-      <a className="mb-book" href={bookHref(pathname)}>
-        <CalendarIcon />
-        Book
-      </a>
+    <nav
+      className={`mbar-fixed${hidden ? " is-hidden" : ""}${showBook ? "" : " no-book"}`}
+      aria-label="Quick actions"
+    >
+      {showBook ? (
+        <a className="mb-book" href={bookHref(pathname)}>
+          <CalendarIcon />
+          Book
+        </a>
+      ) : null}
       <a className="mb-call" href={telHref}>
         <PhoneIcon />
         Call
