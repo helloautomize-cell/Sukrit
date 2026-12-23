@@ -538,6 +538,8 @@ export function SiteHeader() {
   const treatmentsActive = useIsCurrent(["/treatments/", ...treatments.map((item) => item.href)]);
   // Google Ads pages (/lp/...): the header stays mounted for tracking, but its menu is hidden in CSS (header.top.is-ad) and the logo does not link away.
   const adPage = pathname.startsWith("/lp/");
+  // After the form is sent there is nothing left to book, so the thank-you page keeps only Call.
+  const thankYouPage = pathname === "/lp/thank-you/";
 
   if (lastPathname !== pathname) {
     setLastPathname(pathname);
@@ -645,10 +647,12 @@ export function SiteHeader() {
               <PhoneIcon className="ico" />
               Call
             </a>
-            <a className="btn btn-primary" href={bookHref(pathname)}>
-              <span>Book a visit</span>
-              <ArrowRightIcon className="ico" />
-            </a>
+            {thankYouPage ? null : (
+              <a className="btn btn-primary" href={bookHref(pathname)}>
+                <span>Book a visit</span>
+                <ArrowRightIcon className="ico" />
+              </a>
+            )}
           </div>
           <button
             className="btn btn-ghost menu-btn"
