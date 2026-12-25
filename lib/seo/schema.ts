@@ -15,7 +15,7 @@ export const IDS = {
 
 const language = "en-IN";
 const logoPath = "/brand/optracare-logo-colour.svg";
-const leadImagePath = "/images/sukrit-headshot.webp";
+const leadImagePath = "/images/ai/h-04-square.jpg";
 
 function ref(id: string) {
   return { "@id": id };
@@ -58,7 +58,7 @@ function imageObject(image: ContentImage | string, alt = "") {
 }
 
 function reviewerImage(src: string) {
-  return /(?:\/ai\/h-04-square|sukrit-p\.webp|sukrit-headshot)/.test(src);
+  return /(?:\/ai\/h-04-square|sukrit-p\.webp)/.test(src);
 }
 
 function representativeImage(page: ContentPage) {
