@@ -180,7 +180,7 @@ At OptraCare
 
 First calm it, then load it gradually, so the disc and the muscles around it grow stronger.
 
-![](img/b1-10.webp)![](img/b1-04.webp)![](img/b1-16.webp)![](img/b1-09.webp)01
+![](img/b1-10.webp)![](img/b1-04.webp)![](img/b1-16.webp)![](img/rehab-gym-1.webp)01
 
 01 · Day one
 

@@ -32,7 +32,7 @@ Runner's knee, shin splints, heel pain and Achilles trouble stop more runners th
 
 *04*Back of the ankle or calf
 
-![Physiotherapist coaching a wall squat with a ball](img/b1-12.webp)![Physiotherapist exercising a patient's legs with a ball](img/b2-06.webp)![Physiotherapist assessing a patient's leg](img/b1-10.webp)![Rehab area with green turf at OptraCare](img/b1-09.webp)01 / 04
+![Physiotherapist coaching a wall squat with a ball](img/b1-12.webp)![Physiotherapist exercising a patient's legs with a ball](img/b2-06.webp)![Physiotherapist assessing a patient's leg](img/b1-10.webp)![Rehab area with green turf at OptraCare](img/rehab-gym-1.webp)01 / 04
 
 Sounds like**Runner's knee**
 
@@ -204,7 +204,7 @@ At OptraCare
 
 We look at the person, the training and the tissue.
 
-![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/b1-09.webp)01
+![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/rehab-gym-1.webp)01
 
 01 · Day one
 

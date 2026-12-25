@@ -202,7 +202,7 @@ At OptraCare
 
 Criteria, not just calendar dates, decide when you move to the next stage.
 
-![](img/b1-10.webp)![](img/b1-07.webp)![](img/b1-12.webp)![](img/b1-09.webp)01
+![](img/b1-10.webp)![](img/b1-07.webp)![](img/b1-12.webp)![](img/rehab-gym-1.webp)01
 
 01 · Stage 1
 

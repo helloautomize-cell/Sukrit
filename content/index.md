@@ -206,7 +206,7 @@ Core and hip strength, added step by step, protect your back for the long run.Ba
 - Lift a 10 kg bag from the floorTen single-leg squats each side
 - Hold a plank for 60 secondsHop and land with the knee in line
 
-![A resistance band wrist exercise](img/b2-01.webp)![The rehab gym with green turf](img/b1-09.webp)
+![A resistance band wrist exercise](img/b2-01.webp)![The rehab gym with green turf](img/rehab-gym-1.webp)
 
 Stage 4 Back to your lifeBack to your sport
 
@@ -229,11 +229,11 @@ Example goals only. Your goals are set with your physiotherapist after your asse
 
 Why people choose us
 
-## Small clinic. _Serious_ rehab.
+## One-to-one care. _Serious_ rehab.
 
-![The rehab gym with green turf and an exercise word wall](img/b1-09.webp)
+![The OptraCare rehab gym with a multi-station machine, kettlebells and turf](img/rehab-gym-1.webp)
 
-A rehab gym on turf, inside the clinic
+A full rehab gym, inside the clinic
 
 Right now Open Mon to Sat, 8 am to 8 pm; Sun, 10 am to 7 pm
 

@@ -213,7 +213,7 @@ Every photo was taken at our Koramangala clinic. Drag the strip or hover to paus
 
 Reception wall
 
-![Rehab area with green turf and exercise equipment](img/b1-09.webp)
+![Rehab area with green turf and exercise equipment](img/rehab-gym-1.webp)
 
 Rehab area and turf
 
@@ -257,7 +257,7 @@ CPD
 
 About OptraCare
 
-## A small clinic, _run the careful way._
+## A clinic run _the careful way._
 
 How we choose who treats you, how we keep learning, and what you can expect from every physiotherapist on our team.
 
@@ -271,7 +271,7 @@ On this page
 
 OptraCare Ortho Sports Clinic is a physiotherapy clinic on 80 Feet Road in Koramangala, Bangalore. We treat two kinds of problems under one roof: back, neck and joint pain, often from long hours at a desk, and sports injuries, from weekend games to competitive training.
 
-We are deliberately small. That means you see a qualified physiotherapist for the whole session, the team knows your case, and the person who leads the clinic still treats patients.
+Every session is one-to-one. You see a qualified physiotherapist for the whole session, the team knows your case, and the person who leads the clinic still treats patients.
 
 ## How we match you with a physio
 

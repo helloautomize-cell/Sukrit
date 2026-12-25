@@ -219,7 +219,7 @@ Step one foot back, tuck your hips and feel the front of the hip open.
 
 General tips only. Stop if anything causes sharp pain.
 
-![The rehab gym with green turf](img/b1-09.webp)Strength work happens in our rehab gym
+![The rehab gym with green turf](img/rehab-gym-1.webp)Strength work happens in our rehab gym
 
 How we treat it
 
@@ -241,7 +241,7 @@ Our approach
 
 ## From flare-up _to fully strong._
 
-![Cold laser on a patient's neck to calm pain](img/b1-02.webp) ![A physiotherapist moves a patient's stiff shoulder](img/b2-07.webp) ![A patient builds core strength with suspension straps](img/b1-16.webp) ![The rehab gym with turf and exercise equipment](img/b1-09.webp)
+![Cold laser on a patient's neck to calm pain](img/b1-02.webp) ![A physiotherapist moves a patient's stiff shoulder](img/b2-07.webp) ![A patient builds core strength with suspension straps](img/b1-16.webp) ![The rehab gym with turf and exercise equipment](img/rehab-gym-1.webp)
 
 Phase **1** of 4Calm
 

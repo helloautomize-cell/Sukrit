@@ -204,7 +204,7 @@ At OptraCare
 
 Find the cause, calm the joint, then build legs that protect it.
 
-![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/b1-09.webp)01
+![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/rehab-gym-1.webp)01
 
 01 · Day one
 

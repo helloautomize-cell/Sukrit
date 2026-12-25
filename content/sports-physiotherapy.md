@@ -199,7 +199,7 @@ Pass your tests, ease back into full training, then play, with a plan to stay in
 
 Load
 
-![The rehab gym with turf and training equipment](img/b1-09.webp)
+![The rehab gym with turf and training equipment](img/rehab-gym-1.webp)
 
 Built around athletes
 

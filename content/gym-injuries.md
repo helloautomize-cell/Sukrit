@@ -204,7 +204,7 @@ At OptraCare
 
 We speak your language: sets, reps, RPE and programmes.
 
-![](img/b1-04.webp)![](img/b2-07.webp)![](img/b1-16.webp)![](img/b1-09.webp)01
+![](img/b1-04.webp)![](img/b2-07.webp)![](img/b1-16.webp)![](img/rehab-gym-1.webp)01
 
 01 · Day one
 

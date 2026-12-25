@@ -32,7 +32,7 @@ Ankle sprains are the most common sports injury, and the one most often left unt
 
 *04*Getting back to running
 
-![Physiotherapist exercising a patient's feet with a ball](img/b2-06.webp)![Physiotherapist assessing a patient lying down](img/b1-10.webp)![Rehab area with green turf at OptraCare](img/b1-09.webp)![Physiotherapist coaching a wall squat with a ball](img/b1-12.webp)01 / 04
+![Physiotherapist exercising a patient's feet with a ball](img/b2-06.webp)![Physiotherapist assessing a patient lying down](img/b1-10.webp)![Rehab area with green turf at OptraCare](img/rehab-gym-1.webp)![Physiotherapist coaching a wall squat with a ball](img/b1-12.webp)01 / 04
 
 Sounds like**A lateral ankle sprain**
 
@@ -200,7 +200,7 @@ At OptraCare
 
 Four stages, each with a test before the next.
 
-![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/b1-09.webp)01
+![](img/b1-10.webp)![](img/b2-06.webp)![](img/b1-12.webp)![](img/rehab-gym-1.webp)01
 
 01 · Stage 1
 

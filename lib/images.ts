@@ -355,7 +355,7 @@ export const sukritSceneImages = {
     "sk-13",
     "wide",
     "return-to-sport",
-    "/images/b1-09.webp",
+    "/images/rehab-gym-1.webp",
     "A patient performing lateral hops during return-to-sport training",
   ),
   running: slot(
