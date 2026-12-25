@@ -60,7 +60,7 @@ Both are forms of soft tissue work, similar in purpose to hands-on soft tissue r
 
 ## Are cupping or IASTM offered at OptraCare?
 
-Ask your physiotherapist directly whether these methods are available. OptraCare uses manual therapy and [dry needling](/dry-needling/) for hands-on care, alongside exercise.
+Cupping therapy is offered at OptraCare by [our physiotherapy team](/team/), after a check that it is safe for you. For IASTM, please ask your physiotherapist whether it is available. OptraCare also uses manual therapy and [dry needling](/dry-needling/) for hands-on care, alongside exercise.
 
 ## Key takeaways
 

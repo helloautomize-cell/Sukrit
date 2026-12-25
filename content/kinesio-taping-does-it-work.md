@@ -60,7 +60,7 @@ No. Tape is a short-term helper. Strength, movement and graded return to activit
 
 ## Is taping offered at OptraCare?
 
-Ask your physiotherapist whether taping suits your situation. At OptraCare, any short-term support sits within a plan built around assessment and [exercise](/exercise-therapy/).
+Yes. [Our physiotherapists](/team/) use taping where it suits the person and the problem. Any short-term support sits within a plan built around assessment and [exercise](/exercise-therapy/).
 
 ## Key takeaways
 
