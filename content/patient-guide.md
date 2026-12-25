@@ -360,6 +360,102 @@ Stiffness at the back of the ankle on your first steps can be Achilles tendinopa
 
 Read the guide
 
+[Common Gym Injuries: Warning Signs, Recovery and a Physio's Prevention Plan for Lifters](common-gym-injuries-prevention.html)
+
+Running and Gym Injuries · 22 Dec 2026 · 13 min read
+
+Lifting is good for your body, but injuries happen. Learn the common gym injuries, the signs to take seriously and how to train in a way that keeps you lifting.
+
+Read the guide
+
+[Lower Back Pain After Deadlifts and Squats: What to Do Now and How to Return to Lifting](lower-back-pain-after-deadlifts-squats.html)
+
+Running and Gym Injuries · 22 Dec 2026 · 4 min read
+
+Tweaked your back on a deadlift or squat? Most lifting back strains settle well. Here is what to do now, what to watch for and how to return.
+
+Read the guide
+
+[Groin Strain and Hip Flexor Pain From Leg Day and Football: Causes and Rehab](groin-strain-hip-flexor-pain.html)
+
+Sports Injuries · 22 Dec 2026 · 4 min read
+
+Pain in the groin or front of the hip after lunges, sprints or football is common. Here is what usually causes it, when to worry and how rehab works.
+
+Read the guide
+
+[Elbow Pain From Pull-Ups and Curls: Golfer's Elbow, Biceps Tendinopathy and Rehab](elbow-pain-pull-ups-curls.html)
+
+Running and Gym Injuries · 23 Dec 2026 · 4 min read
+
+Inner or front elbow pain after pull-ups and curls is common in lifters. Here is what usually causes it and how to keep training while it settles.
+
+Read the guide
+
+[Overtraining Syndrome: Fatigue, Poor Sleep and Stalled Progress in Gym-Goers](overtraining-syndrome-gym.html)
+
+Exercise and Strength · 23 Dec 2026 · 4 min read
+
+Training hard but getting weaker, tired and moody? You may be under-recovering. Here are the signs, what else to check and how to get back on track.
+
+Read the guide
+
+[Mobility vs Flexibility: What Lifters Actually Need for Injury-Free Training](mobility-vs-flexibility-lifters.html)
+
+Exercise and Strength · 23 Dec 2026 · 4 min read
+
+Mobility and flexibility are not the same thing. Here is what lifters actually need for good positions and fewer injuries, and where stretching fits.
+
+Read the guide
+
+[What Happens in a Physiotherapy Session: Assessment, Diagnosis, Hands-On Care and Your Exercise Plan](what-happens-in-physiotherapy-session.html)
+
+Patient Guides · 24 Dec 2026 · 13 min read
+
+Not sure what physiotherapy involves? This guide walks through assessment, hands-on care, technology-based treatments and the exercise plan that ties it all together.
+
+Read the guide
+
+[Kinesio Taping: Does Sports Tape Actually Reduce Pain? What the Evidence Shows](kinesio-taping-does-it-work.html)
+
+Physiotherapy Treatments · 24 Dec 2026 · 3 min read
+
+Colourful sports tape is everywhere, but does it work? Here is what kinesiology tape may and may not do for pain, and how it fits into rehab.
+
+Read the guide
+
+[Blood Flow Restriction (BFR) Training in Rehab: Building Strength With Light Weights](blood-flow-restriction-training-rehab.html)
+
+Physiotherapy Treatments · 24 Dec 2026 · 3 min read
+
+BFR training lets people build strength with light weights when heavy lifting is not possible yet. Here is how it works, its uses and its safety checks.
+
+Read the guide
+
+[Cupping Therapy and IASTM in Physiotherapy: What These Soft Tissue Tools Do](cupping-iastm-soft-tissue-tools.html)
+
+Physiotherapy Treatments · 25 Dec 2026 · 3 min read
+
+Cupping marks and metal scraping tools are popular, but what do they actually do? Here is a plain look at these soft tissue methods and their evidence.
+
+Read the guide
+
+[Trigger Points and Muscle Knots: What They Are and How Physiotherapists Ease Them](trigger-points-muscle-knots.html)
+
+Physiotherapy Treatments · 25 Dec 2026 · 4 min read
+
+Those tender knots in your shoulders or back are often called trigger points. Here is what they are, what helps ease them and how to stop them returning.
+
+Read the guide
+
+[Passive vs Active Treatment: Why Exercise Must Follow Hands-On Therapy](passive-vs-active-physiotherapy-treatment.html)
+
+Physiotherapy Treatments · 25 Dec 2026 · 4 min read
+
+Massage, needling and machines can ease pain, but exercise is what makes change last. Here is how passive and active treatment work together.
+
+Read the guide
+
 Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides

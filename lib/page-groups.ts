@@ -68,6 +68,18 @@ export const articleSlugs = [
   "10k-half-marathon-injury-free-checklist",
   "gait-analysis-running-assessment",
   "achilles-tendinopathy-runners",
+  "common-gym-injuries-prevention",
+  "lower-back-pain-after-deadlifts-squats",
+  "groin-strain-hip-flexor-pain",
+  "elbow-pain-pull-ups-curls",
+  "overtraining-syndrome-gym",
+  "mobility-vs-flexibility-lifters",
+  "what-happens-in-physiotherapy-session",
+  "kinesio-taping-does-it-work",
+  "blood-flow-restriction-training-rehab",
+  "cupping-iastm-soft-tissue-tools",
+  "trigger-points-muscle-knots",
+  "passive-vs-active-physiotherapy-treatment",
 ] as const;
 
 export const legalSlugs = [
