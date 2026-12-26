@@ -41,7 +41,7 @@ At OptraCare Ortho Sports Clinic, the team is led by Sukrit Debnath, MPT, Co-fou
 
 ### What to wear
 
-Wear comfortable clothing that lets the painful area be examined: shorts for knee, hip or leg problems, and a vest or loose t-shirt for shoulder and neck problems. Private rooms and curtained bays are available.
+Wear comfortable clothing that lets the painful area be examined: shorts for knee, hip or leg problems, and a vest or loose t-shirt for shoulder and neck problems. Treatment happens in curtained treatment bays.
 
 ### Do you need a referral?
 
@@ -300,7 +300,7 @@ No referral is needed to book at OptraCare. If your physiotherapist finds signs 
 
 ### What should I wear to physiotherapy?
 
-Wear comfortable clothing that allows the painful area to be examined, such as shorts for leg problems or a vest for shoulder problems. Private rooms are available.
+Wear comfortable clothing that allows the painful area to be examined, such as shorts for leg problems or a vest for shoulder problems. Treatment happens in curtained treatment bays.
 
 ### Will physiotherapy hurt?
 
