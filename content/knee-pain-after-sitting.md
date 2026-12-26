@@ -1,7 +1,7 @@
 ---
 route: /knee-pain-after-sitting/
-seo_title: "Knee Pain After Sitting Long Hours: Causes and Exercises"
-meta_description: "Knee pain after sitting for long hours, sometimes called moviegoer's knee, is often linked to the kneecap joint. Learn why it happens and what helps."
+seo_title: "Knee Pain After Sitting or When Standing Up: Causes and Relief"
+meta_description: "Knee hurts when you stand up after sitting, or while sitting with legs bent? It is often the kneecap joint. Learn why it happens and the exercises that help."
 nav_label: "Knee Pain After Sitting Long Hours (Moviegoer's Knee): Causes and Exercises"
 h1: "Knee Pain After Sitting Long Hours (Moviegoer's Knee): Causes and Exercises"
 words_in_preview: 940

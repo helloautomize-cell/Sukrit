@@ -1,7 +1,7 @@
 ---
 route: /leg-numbness-weakness-nerve-pain-urgent/
-seo_title: "Leg Tingling, Numbness & Weakness: When Nerve Pain Is Urgent"
-meta_description: "Tingling, numbness or weakness in the leg can come from nerve irritation in the back. Learn which signs are urgent, which are common and what to do."
+seo_title: "Tingling in Legs or Numbness: Nerve Causes and When It's Urgent"
+meta_description: "Tingling in the legs, numbness or weakness often comes from a pinched nerve in the back. See which signs need urgent care, which are common and what helps."
 nav_label: "Tingling, Numbness or Weakness in the Leg: When Nerve Pain Needs Urgent Attention"
 h1: "Tingling, Numbness or Weakness in the Leg: When Nerve Pain Needs Urgent Attention"
 words_in_preview: 1415
