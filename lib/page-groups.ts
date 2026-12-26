@@ -80,6 +80,18 @@ export const articleSlugs = [
   "cupping-iastm-soft-tissue-tools",
   "trigger-points-muscle-knots",
   "passive-vs-active-physiotherapy-treatment",
+  "physiotherapy-after-orthopaedic-surgery",
+  "knee-replacement-rehab-at-home",
+  "stiffness-after-plaster-cast",
+  "rehab-after-shoulder-arthroscopy-rotator-cuff-repair",
+  "physiotherapy-after-spine-surgery",
+  "hip-fracture-recovery-seniors",
+  "foot-ankle-wrist-elbow-overuse-pain",
+  "chronic-ankle-instability",
+  "mortons-neuroma-ball-of-foot-pain",
+  "trigger-finger-locking-treatment",
+  "de-quervains-thumb-pain",
+  "tennis-elbow-without-tennis",
 ] as const;
 
 export const legalSlugs = [

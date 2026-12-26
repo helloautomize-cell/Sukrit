@@ -456,6 +456,102 @@ Massage, needling and machines can ease pain, but exercise is what makes change 
 
 Read the guide
 
+[Physiotherapy After Orthopaedic Surgery: Knee Replacement, Fractures, Arthroscopy and Spine Surgery Recovery Guide](physiotherapy-after-orthopaedic-surgery.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 13 min read
+
+Surgery is only part of recovery. This guide explains how physiotherapy helps after knee replacement, fractures, arthroscopy and spine surgery, and what to expect.
+
+Read the guide
+
+[Knee Replacement Rehab at Home: The First 6 Weeks of Exercises and Milestones](knee-replacement-rehab-at-home.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 4 min read
+
+The first six weeks after knee replacement shape your recovery. Here is what usually happens at home, the goals to aim for and warning signs to watch.
+
+Read the guide
+
+[Stiffness After a Plaster Cast: Getting Your Wrist, Ankle or Elbow Moving Again](stiffness-after-plaster-cast.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 3 min read
+
+When the cast comes off, the joint often feels stiff, weak and strange. Here is why that happens and how to get it moving again safely.
+
+Read the guide
+
+[Rehab After Rotator Cuff Repair or Shoulder Arthroscopy: Phases and Precautions](rehab-after-shoulder-arthroscopy-rotator-cuff-repair.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 3 min read
+
+Shoulder surgery recovery is slow because tendons need time to heal. Here is what to expect in each phase of rehab after arthroscopy or rotator cuff repair.
+
+Read the guide
+
+[Physiotherapy After Spine Surgery: When to Start and What Is Safe](physiotherapy-after-spine-surgery.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 3 min read
+
+After spine surgery, gentle movement and a gradual return to activity help recovery. Here is when physiotherapy usually starts and what is generally safe.
+
+Read the guide
+
+[Hip Fracture Recovery in Elderly People: Physiotherapy to Walk Independently Again](hip-fracture-recovery-seniors.html)
+
+Post-Surgery Rehab · 25 Dec 2026 · 4 min read
+
+A hip fracture is a major event for older adults. Here is how rehab helps people walk again, prevent falls and regain independence, and how families can support it.
+
+Read the guide
+
+[Overuse Injuries in the Foot, Ankle, Wrist and Elbow: Causes, Self-Checks and Physiotherapy Treatment](foot-ankle-wrist-elbow-overuse-pain.html)
+
+Repetitive Strain and Desk Health · 26 Dec 2026 · 13 min read
+
+Overuse pain in the feet, ankles, wrists and elbows is common in workers, homemakers and athletes. Learn the causes, warning signs and how physio helps.
+
+Read the guide
+
+[Chronic Ankle Instability: Why Your Ankle Keeps Rolling After an Old Sprain](chronic-ankle-instability.html)
+
+Sports Injuries · 26 Dec 2026 · 3 min read
+
+If your ankle keeps giving way after an old sprain, you may have chronic ankle instability. Here is why it happens and how rehab can improve it.
+
+Read the guide
+
+[Morton's Neuroma and Ball-of-Foot Pain: Footwear and Physio Options](mortons-neuroma-ball-of-foot-pain.html)
+
+Running and Gym Injuries · 26 Dec 2026 · 3 min read
+
+Burning between the toes or a pebble-in-the-shoe feeling may be Morton's neuroma. Here is what causes ball-of-foot pain and what can help.
+
+Read the guide
+
+[Trigger Finger: Finger Locking, Splinting and Hand Exercises](trigger-finger-locking-treatment.html)
+
+Repetitive Strain and Desk Health · 26 Dec 2026 · 3 min read
+
+A finger that clicks, catches or locks may be trigger finger. Here is what causes it, how splinting and hand exercises help and when to see a doctor.
+
+Read the guide
+
+[De Quervain's Tenosynovitis: Thumb Pain in New Mothers and Phone Users](de-quervains-thumb-pain.html)
+
+Repetitive Strain and Desk Health · 26 Dec 2026 · 3 min read
+
+Pain on the thumb side of the wrist when lifting a baby or using your phone may be De Quervain's. Here is why it happens and what helps.
+
+Read the guide
+
+[Tennis Elbow Without Playing Tennis: Office Work, Cooking and Lifting Causes](tennis-elbow-without-tennis.html)
+
+Repetitive Strain and Desk Health · 26 Dec 2026 · 3 min read
+
+Most people with tennis elbow have never played tennis. Here is how everyday tasks cause outer elbow pain and what helps it settle.
+
+Read the guide
+
 Nothing matches yet. Try another word, or [ask us directly](#callback).
 
 Condition guides
