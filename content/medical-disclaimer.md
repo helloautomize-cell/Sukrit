@@ -18,7 +18,7 @@ Legal and trust
 
 Our pages are written to help you understand your body and your options. They are a starting point for a conversation with a physiotherapist, not a replacement for one.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -81,8 +81,6 @@ Pages about conditions and treatments are written in plain language and reviewed
 ## 07Contact
 
 Questions about this page: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

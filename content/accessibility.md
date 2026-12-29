@@ -18,7 +18,7 @@ Legal and trust
 
 People come to us because moving is hard. Getting to us, and using this website, should not be.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -74,8 +74,6 @@ The clinic is on the first floor at 80 Feet Road, above RBL Bank. If stairs are 
 ## 06Getting help
 
 If any part of the site is hard to use, call [+91 95913 67577](tel:+919591367577) or send a [WhatsApp](#) message and we will help you book or find what you need. Please tell us which page and what went wrong, so we can fix it.
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

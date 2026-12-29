@@ -16,7 +16,7 @@ Legal and trust
 
 Physiotherapy is hands-on and personal. You should always know what is being done, why, and that you can say stop at any moment.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -60,7 +60,7 @@ OptraCare Ortho Sports Clinic follows the Charter of Patients' Rights published 
 
 ## 03Consent, in practice
 
-Before a hands-on technique we will tell you what it is, why we suggest it, what it may feel like, and the common side effects. For dry needling and shockwave we ask for your consent each time . Saying no will never affect the rest of your care; there is almost always another way to work on the problem.
+Before a hands-on technique we will tell you what it is, why we suggest it, what it may feel like, and the common side effects. For dry needling and shockwave we ask for your consent each time. Saying no will never affect the rest of your care; there is almost always another way to work on the problem.
 
 ## 04Your part
 
@@ -72,9 +72,7 @@ Before a hands-on technique we will tell you what it is, why we suggest it, what
 
 ## 05Raising a concern
 
-If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Dr. Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern within and reply in full within .
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
+If you are unhappy with any part of your care, tell your physiotherapist or ask to speak to Dr. Sukrit Debnath, our lead. You can also message us on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). We will acknowledge your concern quickly and reply in full as soon as we can.
 
 ## Keep reading
 

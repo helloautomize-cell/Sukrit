@@ -16,7 +16,7 @@ Legal and trust
 
 The simple rules for using this website. If something here is unclear, ask us and we will explain it in plain words.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -77,8 +77,6 @@ We work to keep the site accurate and current, but cannot promise it is free of 
 ## 08Governing law and contact
 
 These terms are governed by the laws of India. Courts in Bengaluru, Karnataka, have jurisdiction. Questions about these terms: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

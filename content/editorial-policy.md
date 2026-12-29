@@ -18,7 +18,7 @@ Legal and trust
 
 Every page on this site is written for one reader: a person in pain who wants a straight answer. This is how we keep that promise.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -62,11 +62,11 @@ Every page about a condition or treatment is reviewed before it is published by 
 
 ## 04Sources we use
 
-Pages draw on our clinical experience and on current guidance from recognised professional and medical bodies . We avoid single small studies and marketing claims from device makers.
+Pages draw on our clinical experience and on current guidance from recognised professional and medical bodies. We avoid single small studies and marketing claims from device makers.
 
 ## 05Keeping pages current
 
-Each page is reviewed at least once a year, and sooner when guidance changes . If you spot an error, tell us and we will check it.
+Each page is reviewed at least once a year, and sooner when guidance changes. If you spot an error, tell us and we will check it.
 
 ## 06Photos and illustrations
 
@@ -82,8 +82,6 @@ We do not accept payment or sponsorship for content, and we do not promote brand
 ## 08Report an error
 
 To report an error or ask about a page: [+91 95913 67577](tel:+919591367577) or [WhatsApp](#).
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
 
 ## Keep reading
 

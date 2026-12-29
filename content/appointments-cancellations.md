@@ -16,7 +16,7 @@ Legal and trust
 
 Life happens. Here is how to book, move or cancel a session without any fuss, at the clinic or at home.
 
-Last updated 2 min readPlain language
+Last updated 29 Dec 2026 · 2 min readPlain language
 
 ## The short version
 
@@ -48,17 +48,17 @@ Book on [WhatsApp](#) or call [+91 95913 67577](tel:+919591367577). Tell us your
 
 ## 02Clinic hours
 
-Monday to Saturday, 8 am to 8 pm. Sunday, 10 am to 7 pm. A first visit takes about 45 minutes, and follow-up sessions usually take about 45 minutes too .
+Monday to Saturday, 8 am to 8 pm. Sunday, 10 am to 7 pm. A first visit takes about 45 minutes, and follow-up sessions usually take about 45 minutes too.
 
 ## 03Changing or cancelling
 
-- Message or call as early as you can, ideally 12 hours before .
-- There is no charge for changing a session with notice .
+- Message or call as early as you can, ideally 12 hours before.
+- There is no charge for changing a session with notice.
 - If you run more than 15 minutes late, we may need to shorten the session so the next patient is not kept waiting.
 
 ## 04Home visits
 
-Home visits are planned around travel across Bengaluru traffic, so please give as much notice as possible to change one. If the physiotherapist is delayed by traffic we will message you with an updated time .
+Home visits are planned around travel across Bengaluru traffic, so please give as much notice as possible to change one. If the physiotherapist is delayed by traffic we will message you with an updated time.
 
 ## 05If we are running late
 
@@ -66,13 +66,11 @@ Sometimes a session runs over because a patient needs more time. If you are kept
 
 ## 06Fees, packages and refunds
 
-Session fees are paid at the clinic, or to the physiotherapist after a home visit . If you buy a package of sessions, unused sessions stay valid for . If we cancel a session, it is moved at no cost, and any advance for it is refunded in full to the original payment method within .
+Session fees are paid at the clinic, or to the physiotherapist after a home visit. If you buy a package of sessions, ask us how long unused sessions stay valid. If we cancel a session, it is moved at no cost, and any advance for it is refunded in full to the original payment method.
 
 ## 07Insurance and receipts
 
-We give an itemised receipt for every payment. Some insurers and employer schemes cover outpatient physiotherapy; ask us for the documents you need .
-
-This page is a working draft for the preview. The final text goes to the clinic's legal adviser before launch.
+We give an itemised receipt for every payment. Some insurers and employer schemes cover outpatient physiotherapy; ask us for the documents you need.
 
 ## Keep reading
 
