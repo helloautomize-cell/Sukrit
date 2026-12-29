@@ -310,7 +310,7 @@ Can neck pain cause dizziness?
 
 Sometimes the upper neck contributes to a mild unsteady feeling. True spinning dizziness, double vision or slurred speech need a doctor straight away.
 
-Do I need a referral?
+Do I need a referral for neck pain?
 
 No. You can book directly with us. If anything in the assessment needs a doctor, we will tell you and help you arrange it.
 

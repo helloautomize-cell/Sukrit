@@ -340,7 +340,7 @@ Is shoulder pain on bench normal?
 
 It is common, but not normal. Grip width, bar path and shoulder blade position often help, along with cuff strength.
 
-Do I need a referral?
+Do I need a referral for a gym injury?
 
 No. You can book directly with us.
 

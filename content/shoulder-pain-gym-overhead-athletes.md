@@ -224,7 +224,7 @@ Shoulder pain can make lifting, swimming or playing feel impossible, but for mos
 
 ## Frequently asked questions
 
-### What is shoulder impingement?
+### Is shoulder impingement the same as rotator cuff pain?
 
 Shoulder impingement is a term often used for pain under the bony roof of the shoulder when lifting the arm. It is now more often called subacromial pain or rotator cuff-related pain, as overload of the tendons plays a big role. It usually improves with load management and progressive strengthening.
 

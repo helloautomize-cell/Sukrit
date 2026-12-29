@@ -233,7 +233,7 @@ Is there an extra charge for home visits?
 
 Home visits usually cost more than clinic sessions because of travel. We will tell you the fee before you book.
 
-Do I need a doctor's referral?
+Do I need a referral for home physiotherapy?
 
 No, but if you have had surgery, please share your discharge summary and any instructions from your surgeon.
 

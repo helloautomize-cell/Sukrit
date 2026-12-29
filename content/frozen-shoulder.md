@@ -324,7 +324,7 @@ Does diabetes matter?
 
 Yes. People with diabetes get frozen shoulder more often and it can take longer to recover. Good sugar control helps.
 
-Will I need surgery?
+Will a frozen shoulder need surgery?
 
 Rarely. If progress stalls after months of good care, a doctor may discuss hydrodilatation or release procedures.
 

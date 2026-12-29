@@ -340,7 +340,7 @@ Is it a stress fracture?
 
 Sharp pain in one spot on a bone, pain when hopping, and pain at rest are warning signs. We refer you for imaging if needed.
 
-Do I need a referral?
+Do I need a referral for a running injury?
 
 No. You can book directly with us, and same-day appointments are often available.
 

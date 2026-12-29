@@ -300,7 +300,7 @@ Should I avoid bending completely?
 
 Only in the early, sensitive days. Then we bring bending back gradually, because avoiding it forever keeps the back weak and guarded.
 
-Do I need an MRI?
+Do I need an MRI for a slipped disc?
 
 Not always. An MRI helps if there are red flags, worsening weakness, or if surgery or an injection is being considered.
 

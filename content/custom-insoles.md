@@ -224,7 +224,7 @@ How long do they last?
 
 With everyday use they usually last a year or more. Runners covering long distances may need them checked sooner.
 
-Do I still need exercises?
+Do I still need exercises if I wear insoles?
 
 Usually, yes. Insoles change the load on your feet. Strength in your feet, calves and hips makes the change last.
 

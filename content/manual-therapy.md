@@ -226,11 +226,11 @@ Will you crack my back?
 
 Only if it suits your problem and you agree. Most manual therapy uses gentle glides, not quick thrusts.
 
-Does it hurt?
+Does manual therapy hurt?
 
 It should feel firm but comfortable. Your physio checks with you all the time and never forces a joint.
 
-How many sessions will I need?
+How many manual therapy sessions will I need?
 
 Many people notice a change in the first few sessions. Your physio will give you a clear plan after your assessment.
 
@@ -242,11 +242,11 @@ Can manual therapy help a frozen shoulder?
 
 Yes. Gentle joint glides are one of the main treatments for frozen shoulder, together with stretches you do at home.
 
-Is it safe for older adults?
+Is manual therapy safe for older adults?
 
 Yes, with care. We adjust the technique for bone strength and other health conditions.
 
-What should I wear?
+What should I wear for manual therapy?
 
 Loose, comfortable clothes. A vest top helps for the neck and shoulders, and shorts help for the hips and knees.
 

@@ -265,7 +265,7 @@ Do I need an appointment?
 
 We recommend booking so a physiotherapist is free when you arrive. If you walk in, we will see you as soon as we can, but you may have to wait.
 
-Do I need a doctor's referral?
+Can I book without seeing a doctor first?
 
 No. You can book directly with a physiotherapist. If you have seen a doctor, bring any notes or scans you have.
 

@@ -127,11 +127,11 @@ The bottom line: if your body is not moving or feeling the way you want it to, p
 
 ## Quick answers
 
-Do I need a doctor's referral?
+Can I see a physiotherapist without a doctor's referral?
 
 No. You can book directly with OptraCare. If anything needs a doctor, we will tell you.
 
-How many sessions will I need?
+How many physiotherapy sessions does a typical problem take?
 
 It depends on the problem. Many people need between three and eight sessions, with exercises at home in between.
 

@@ -340,7 +340,7 @@ Is clicking a problem?
 
 Painless clicking is very common and usually harmless. Clicking with pain, catching or locking needs a check.
 
-Do I need an MRI?
+Do I need an MRI for knee pain?
 
 Usually not at first. A clinical exam guides treatment. Scans help if there is locking, giving way or no progress.
 

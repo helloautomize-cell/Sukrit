@@ -53,6 +53,7 @@ export function answerHtml(slug: string) {
 function decode(text: string) {
   return text
     .replace(/<[^>]+>/g, "")
+    .replace(/\s+/g, " ")
     .replace(/&quot;/g, '"')
     .replace(/&#x27;|&#39;/g, "'")
     .replace(/&lt;/g, "<")
@@ -69,9 +70,18 @@ export function answerQuick(slug: string) {
 export function answerFaqs(slug: string) {
   return [
     ...readHtml(slug).matchAll(
-      /<details[^>]*><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g,
+      /<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g,
     ),
   ].map((match) => ({ question: decode(match[1]), answer: decode(match[2]) }));
+}
+
+// Sources listed on the page, with the PubMed, DOI or guideline link where one is given.
+export function answerRefs(slug: string) {
+  const list = readHtml(slug).match(/<ol class="[^"]*ans-refs[^"]*">([\s\S]*?)<\/ol>/)?.[1] || "";
+  return [...list.matchAll(/<li>([\s\S]*?)<\/li>/g)].map((match) => ({
+    name: decode(match[1].replace(/<a [^>]*>[\s\S]*?<\/a>/g, "")),
+    url: match[1].match(/href="([^"]+)"/)?.[1],
+  }));
 }
 
 function esc(text: string) {
@@ -143,6 +153,7 @@ const answerCss = `
 .ans-grid{grid-template-columns:repeat(3,1fr)}
 .ans-grid .gd-tx b{font-size:1.15rem;line-height:1.3}
 .ans-refs li{font-size:.92rem;color:var(--ink-2)}
+.ans-ref-link{color:var(--blue);font-weight:700;white-space:nowrap}
 .ans-ldph{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#0B5CE0 0%,#0A2A5E 100%);color:#fff;position:relative}
 .ans-ld-svg{width:34%;height:34%;opacity:.9}
 @media (max-width:1000px){.ans-grid{grid-template-columns:repeat(2,1fr)}}

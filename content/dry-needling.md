@@ -200,7 +200,7 @@ Is it the same as acupuncture?
 
 No. Acupuncture follows traditional points. Dry needling targets the exact knot your physio finds in the muscle, based on anatomy.
 
-Does it hurt?
+Does dry needling hurt?
 
 The needle is very thin, so most people barely feel it go in. The twitch can feel strange or achy for a second. You can ask us to stop at any time.
 
@@ -208,7 +208,7 @@ Are the needles reused?
 
 Never. Every needle is sterile, used once and thrown away safely.
 
-How many sessions will I need?
+How soon will I feel a difference from dry needling?
 
 Many people feel a difference after one or two. Your physio will tell you what to expect after your assessment.
 
@@ -220,11 +220,11 @@ Can dry needling help headaches?
 
 Often, yes, when the headache comes from tight neck and shoulder muscles. Your physio will check whether that is the source first.
 
-Is it safe for older adults?
+Is dry needling safe for older adults?
 
 Yes, for most people. We take extra care with thin skin, blood thinners and other health conditions, and choose gentler options when needed.
 
-What should I wear?
+What should I wear for dry needling?
 
 Loose clothes that let us reach the area, such as a vest top for the neck and shoulders, or shorts for the legs.
 

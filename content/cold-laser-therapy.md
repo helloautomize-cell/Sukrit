@@ -216,7 +216,7 @@ Will it feel hot?
 
 No. That is why it is called cold laser. Most people feel nothing, or a slight warmth.
 
-How many sessions will I need?
+How many cold laser sessions will I need?
 
 It depends on the problem. Laser is usually used in the early sessions to calm pain while other treatments do the long-term work.
 

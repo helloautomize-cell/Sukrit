@@ -292,7 +292,7 @@ What actually causes sciatica?
 
 Most often a disc bulge or narrowing near the nerve roots in the low back irritates the nerve. Sometimes the piriformis muscle in the buttock or joint changes are involved.
 
-Should I use heat or ice?
+Is heat or ice better for sciatica?
 
 Either can help with pain. Many people prefer heat on the low back and buttock. Avoid putting heat directly on numb skin.
 

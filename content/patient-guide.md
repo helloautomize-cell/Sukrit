@@ -730,7 +730,7 @@ Do I need a referral to book?
 
 No. You can book directly with OptraCare. If anything in your assessment needs a doctor, we will tell you and help arrange it.
 
-How many sessions will I need?
+How many sessions do most problems take?
 
 It depends on the problem and how long you have had it. Many common problems need between three and eight sessions, with most of the work done at home.
 

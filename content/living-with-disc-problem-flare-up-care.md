@@ -218,7 +218,7 @@ A disc diagnosis can make people cautious about everything, from picking up a ba
 
 ## Frequently asked questions
 
-### Can a slipped disc heal on its own?
+### Will my disc problem settle with time?
 
 Many disc herniations improve over weeks to months, and the body can reabsorb some of the disc material. Symptoms often settle with time, activity and exercise. A small number of people need further medical care. Emergency signs such as saddle numbness or bladder changes need immediate attention.
 

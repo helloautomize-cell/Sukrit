@@ -320,11 +320,11 @@ Heat or ice?
 
 Ice and elevation for the first two to three days. Avoid heat early, as it can increase swelling.
 
-Should I wear an ankle brace?
+Should I wear a brace after an ankle sprain?
 
 A brace or tape helps for sport in the first months after a sprain. Balance and strength training remain the main protection.
 
-When can I play again?
+When can I play sport again after a sprained ankle?
 
 Mild sprains often in two to three weeks, moderate in four to eight. We use hop and balance tests rather than guessing.
 
@@ -332,7 +332,7 @@ Why does my ankle keep rolling?
 
 Usually reduced balance sense and weak muscles after an earlier sprain. Targeted training fixes most cases.
 
-Will I need surgery?
+Will a sprained ankle need surgery?
 
 Rarely. Surgery is considered for ongoing instability after a thorough rehab programme.
 

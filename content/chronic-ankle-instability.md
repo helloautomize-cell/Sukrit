@@ -105,7 +105,7 @@ Many people improve with balance and strength training. Surgery is considered if
 
 Many people notice improvement within several weeks to a few months of consistent training.
 
-### Should I wear an ankle brace?
+### Will a brace stop my ankle giving way?
 
 A brace may reduce re-injury risk during sport, especially during rehab, but it does not replace training.
 

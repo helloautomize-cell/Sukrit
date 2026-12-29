@@ -397,11 +397,11 @@ Is physiotherapy safe for a slipped disc?
 
 For most people, yes. Treatment starts gently and is guided by how your symptoms respond. The red flag signs above need a doctor first.
 
-Will I need surgery?
+Will I need surgery for my back or neck?
 
 Most back and neck pain gets better without surgery. If your assessment suggests otherwise, we will explain why and help you find the right specialist.
 
-How many sessions will I need?
+How many sessions do back and joint problems need?
 
 It depends on the problem and how long you have had it. After your first assessment we tell you what to expect, and we review progress with you as we go.
 

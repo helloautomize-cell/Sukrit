@@ -252,7 +252,7 @@ Can I choose a treatment myself?
 
 You can ask for one, and we will tell you honestly if it suits your problem. Most plans combine two or three treatments with exercise.
 
-Does dry needling hurt?
+What does dry needling feel like?
 
 You may feel a brief twitch or a dull ache in the muscle. It usually settles within a day. We always explain it first and you can say no.
 
@@ -264,7 +264,7 @@ Will I just get machines?
 
 No. Machines can ease pain, but every plan includes hands-on care and exercises, because strength is what keeps pain away.
 
-Do I need a doctor's referral?
+Do I need a referral for these treatments?
 
 No. You can book directly with us. If you have reports or a surgeon's plan, bring them along.
 

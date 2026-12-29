@@ -205,7 +205,7 @@ Does shockwave hurt?
 
 It can be uncomfortable for a few minutes, especially over the sorest spot. Your physio starts low and adjusts the strength with you.
 
-How many sessions will I need?
+How many shockwave sessions will I need?
 
 Most courses are three to five sessions, about a week apart. Your physio will tell you after your assessment.
 
@@ -217,7 +217,7 @@ Can I walk or play after a session?
 
 Yes, you can walk normally. Avoid hard running or jumping for a day or two so the tendon can respond.
 
-Do I still need exercises?
+Do I still need exercises after shockwave?
 
 Yes. Shockwave restarts healing, but loading exercises are what make the tendon strong again. The two work best together.
 

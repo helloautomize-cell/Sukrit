@@ -1,4 +1,4 @@
-import { answerFaqs, answerQuick, type AnswerMeta } from "@/lib/answers";
+import { answerFaqs, answerQuick, answerRefs, type AnswerMeta } from "@/lib/answers";
 import {
   clinicNode,
   graph,
@@ -41,6 +41,11 @@ export function answerSchemaGraph(answer: AnswerMeta) {
       about: { "@type": "Thing", name: answer.keyword },
       breadcrumb: ref(pageId(route, "breadcrumb")),
       mainEntity: ref(pageId(route, "faq")),
+      citation: answerRefs(answer.slug).map((source) => ({
+        "@type": "CreativeWork",
+        name: source.name,
+        url: source.url,
+      })),
     },
     {
       "@type": "FAQPage",

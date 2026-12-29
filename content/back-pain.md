@@ -278,7 +278,7 @@ Questions
 
 Reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Should I use heat or ice?
+Should I use heat or ice for back pain?
 
 Whichever feels better. For most back pain, a warm pack for 15 to 20 minutes relaxes muscle spasm and makes moving easier. Ice can help in the first day or two after a strain. Neither fixes the cause, but both can make the day more bearable.
 

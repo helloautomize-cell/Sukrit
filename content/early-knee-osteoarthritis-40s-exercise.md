@@ -95,7 +95,7 @@ An arthritis diagnosis in your forties can feel like the end of sport and long w
 
 Yes. Early osteoarthritis can appear in the forties, especially after previous knee injuries or with higher body weight. Symptoms and scan findings vary widely between people, and early changes on an X-ray do not always cause pain.
 
-### Is walking good for knee arthritis?
+### Can I keep walking with early knee arthritis in my 40s?
 
 Walking is generally helpful. Start with distances that feel manageable and build gradually. Cycling and swimming are good alternatives during flare-ups, and strengthening work alongside walking helps the knee cope with more.
 

@@ -130,7 +130,7 @@ Do wrist braces help during the day?
 
 Night splints have the best evidence. Daytime bracing can help for specific tasks but should not replace movement.
 
-Will I need surgery?
+Will carpal tunnel syndrome need surgery?
 
 Most mild to moderate cases improve without it. Surgery is considered for severe, constant symptoms or muscle weakness.
 
