@@ -52,17 +52,11 @@ Both paths share one roof and one team.
 
 Show both again
 
-## Real reviews, _from real patients._
+## Rated by patients, _on Google._
 
 What patients say on Google. **4.8** from 467 Google reviews. [See them on Google](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)
 
-> “I had shoulder surgery and first did my physio somewhere else, but my recovery was slow. After I moved here, I was treated by Dr. Sukrit, and things changed quickly. … His approach is clearly based on research, not guesswork.” Krunal D., after shoulder surgery, Google review
-
-> “I had a really bad episode of sciatica about four months ago, to the extent that surgery was being suggested as a possible option. … Over the next 2–3 months, I noticed a remarkable improvement, and today I am practically sciatica-free!” Natasha G., sciatica, Google review
-
-> “He explains everything in great detail, making sure we understand the root cause of the problem, the treatment process, and the importance of each exercise.” Rohith R., treated by Dr. Karthik, Google review
-
-Short extracts, quoted word for word from public Google reviews of OptraCare Koramangala. Rating and review count as shown on Google on 17 Dec 2026.
+Rating and review count as shown on Google on 17 Dec 2026. Every review is on Google, in patients' own words. [Read every review on Google](https://maps.app.goo.gl/89nTYQyvZXncz7bY7).
 
 ### Who treats you
 
