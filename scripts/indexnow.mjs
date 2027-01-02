@@ -18,7 +18,17 @@ const LOCAL_SITEMAPS = [
   "public/sitemap.xml",
 ];
 
+// Only pages edited in the last few days are sent, not the whole site on every build.
+const RECENT_DAYS = 3;
+
 const log = (msg) => console.log(`[indexnow] ${msg}`);
+
+function changedLocs(xml) {
+  const since = new Date(Date.now() - RECENT_DAYS * 86400000).toISOString().slice(0, 10);
+  return [...xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)]
+    .filter((m) => (m[1].match(/<lastmod>([^<]+)/i)?.[1] || "").slice(0, 10) >= since)
+    .flatMap((m) => locs(m[1]).slice(0, 1));
+}
 
 function locs(xml) {
   return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)].map((m) =>
@@ -56,14 +66,14 @@ async function collectUrls(signal) {
   if (/<sitemapindex/i.test(xml)) {
     for (const child of locs(xml).slice(0, 50)) {
       try {
-        urls.push(...locs(await fetchText(child, signal)));
+        urls.push(...changedLocs(await fetchText(child, signal)));
       } catch (e) {
         log(`skipped child sitemap ${child}: ${e.message}`);
       }
       if (urls.length >= MAX_URLS) break;
     }
   } else {
-    urls = locs(xml);
+    urls = changedLocs(xml);
   }
 
   const onHost = (list) =>
@@ -75,13 +85,8 @@ async function collectUrls(signal) {
       }
     });
 
-  let result = onHost(urls);
-  if (result.length === 0 && !source.startsWith("https://")) {
-    // Local sitemap had no URLs on the canonical host; use the live one.
-    source = `https://${HOST}/sitemap.xml`;
-    result = onHost(locs(await fetchText(source, signal)));
-  }
-  log(`${result.length} URLs from ${source}`);
+  const result = onHost(urls);
+  log(`${result.length} changed URLs from ${source}`);
   return result.slice(0, MAX_URLS);
 }
 
@@ -95,7 +100,7 @@ async function main() {
   try {
     const urlList = await collectUrls(controller.signal);
     if (urlList.length === 0) {
-      log("no URLs found, nothing submitted");
+      log("no changed URLs, nothing submitted");
       return;
     }
     const res = await fetch(ENDPOINT, {

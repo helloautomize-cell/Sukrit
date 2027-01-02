@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import { contentPages } from "@/lib/content";
 import { site } from "@/lib/site";
 
 export async function GET(request: Request) {
@@ -9,9 +8,14 @@ export async function GET(request: Request) {
   }
 
   const host = `https://${site.domain}`;
-  const urlList = contentPages
-    .filter((page) => page.slug !== "404")
-    .map((page) => `${host}${page.route}`);
+  // Runs daily after the build is live: sends only the pages edited in the last two days.
+  const since = new Date(Date.now() - 2 * 86_400_000).toISOString().slice(0, 10);
+  const sitemap = await (await fetch(`${host}/sitemap.xml`, { cache: "no-store" })).text();
+  const urlList = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+    .filter((match) => (match[1].match(/<lastmod>([^<]+)/)?.[1] || "").slice(0, 10) >= since)
+    .map((match) => match[1].match(/<loc>([^<]+)/)?.[1])
+    .filter(Boolean);
+  if (!urlList.length) return NextResponse.json({ submitted: 0 });
   const response = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
     headers: { "content-type": "application/json; charset=utf-8" },

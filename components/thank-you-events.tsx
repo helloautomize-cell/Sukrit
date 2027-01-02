@@ -14,7 +14,12 @@ export function ThankYouEvents() {
       done = null;
     }
     if (!done) return;
-    const detail = { form_id: done.form_id, form_type: done.form_type, lead_page: done.page };
+    const detail = {
+      form_id: done.form_id,
+      form_type: done.form_type,
+      lead_page: done.page,
+      page_path: window.location.pathname,
+    };
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "form_submit", ...detail });
     window.dataLayer.push({ event: "callback_request", ...detail });

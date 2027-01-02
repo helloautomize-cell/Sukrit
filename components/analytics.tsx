@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { useConsent } from "@/lib/consent";
+import { site } from "@/lib/site";
 
 declare global {
   interface Window {
@@ -15,6 +16,16 @@ const gaId = process.env.NEXT_PUBLIC_GA4_ID || "";
 function emit(event: string, extra: Record<string, unknown> = {}) {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({ event, ...extra });
+}
+
+// The message in every WhatsApp link names the page, so the clinic knows where the chat came from.
+function addPageToWhatsApp(link: HTMLAnchorElement) {
+  const url = new URL(link.href);
+  const text =
+    url.searchParams.get("text") || `Hello ${site.shortName}, I would like to book a visit.`;
+  if (/\bPage: /.test(text)) return;
+  url.searchParams.set("text", `${text}\nPage: ${document.title}`);
+  link.href = url.toString().replace(/\+/g, "%20");
 }
 
 function placement(element: Element) {
@@ -59,12 +70,19 @@ export function Analytics() {
       const target = event.target instanceof Element ? event.target.closest("a,button") : null;
       if (!target) return;
       const href = target instanceof HTMLAnchorElement ? target.href : "";
-      if (href.startsWith("tel:")) emit("call_click", { placement: placement(target) });
-      else if (href.includes("wa.me")) emit("whatsapp_click", { placement: placement(target) });
-      else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps"))
-        emit("directions_click", { placement: placement(target) });
+      const details = { placement: placement(target), page_path: window.location.pathname };
+      // call_click and whatsapp_click are the older names, kept for tags already built on them.
+      if (href.startsWith("tel:")) {
+        emit("click_call", details);
+        emit("call_click", details);
+      } else if (href.includes("wa.me") && target instanceof HTMLAnchorElement) {
+        addPageToWhatsApp(target);
+        emit("click_whatsapp", details);
+        emit("whatsapp_click", details);
+      } else if (href.includes("maps.app.goo.gl") || href.includes("google.com/maps"))
+        emit("directions_click", details);
       else if (href.includes("#book") || href.includes("#callback") || href.includes("#enquire"))
-        emit("book_click", { placement: placement(target) });
+        emit("book_click", details);
     };
     document.addEventListener("click", click, true);
     return () => document.removeEventListener("click", click, true);

@@ -15,7 +15,6 @@ export const IDS = {
 
 const language = "en-IN";
 const logoPath = "/brand/optracare-logo-colour.svg";
-const leadImagePath = "/images/ai/h-04-square.jpg";
 
 function ref(id: string) {
   return { "@id": id };
@@ -92,7 +91,9 @@ export function websiteNode(): SchemaNode {
 
 function areaServedList(): SchemaNode[] {
   if (!site.serviceArea.length) return [{ "@type": "City", name: site.address.city }];
-  return site.serviceArea.map((name) => ({ "@type": "City", name }) as SchemaNode);
+  return site.serviceArea.map(
+    (name) => ({ "@type": name === site.address.city ? "City" : "Place", name }) as SchemaNode,
+  );
 }
 
 export function organizationNode(): SchemaNode {
@@ -107,7 +108,6 @@ export function organizationNode(): SchemaNode {
     logo: imageObject(logoPath, `${site.name} logo`),
     telephone: site.contact.phoneE164,
     email: site.contact.email || undefined,
-    foundingDate: site.founding.year ? `${site.founding.year}-01` : undefined,
     sameAs: [site.social.instagramUrl, site.maps.googleBusinessUrl],
     founder: ref(IDS.physiotherapist),
     location: ref(IDS.clinic),
@@ -131,8 +131,8 @@ export function clinicNode(): SchemaNode {
     description: site.description,
     url: `${SITE_URL}/`,
     image: imageObject(
-      "/images/ai/h-01-hero-desktop.webp",
-      `Dr. Sukrit Debnath in the treatment room at ${site.name}`,
+      "/images/b2-02.webp",
+      "The red building front with the OptraCare sign above RBL Bank",
     ),
     logo: imageObject(logoPath, `${site.name} logo`),
     telephone: site.contact.phoneE164,
@@ -196,9 +196,16 @@ export function physiotherapistNode(): SchemaNode {
     familyName: "Debnath",
     honorificSuffix: site.team.lead.qualification,
     jobTitle: site.team.lead.role,
-    description: `${site.team.lead.name}, ${site.team.lead.qualification}, is ${site.team.lead.role} at ${site.name} in ${site.address.city}.${site.founding.experienceYears ? ` Over ${site.founding.experienceYears} years of clinical experience since 2009.` : ""}`,
+    description: `${site.team.lead.name}, ${site.team.lead.qualification}, is ${site.team.lead.role} at ${site.name} in ${site.address.city}.`,
     url: absoluteUrl("/team/"),
-    image: imageObject(leadImagePath, `${site.team.lead.name}, ${site.team.lead.qualification}`),
+    image: {
+      ...imageObject(
+        site.team.lead.photo,
+        `${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.role}`,
+      ),
+      width: 1200,
+      height: 1500,
+    },
     identifier: site.team.lead.registration
       ? {
           "@type": "PropertyValue",
@@ -243,6 +250,33 @@ export function physiotherapistNode(): SchemaNode {
       "Post-surgical rehabilitation",
     ],
   };
+}
+
+// The other physiotherapists, with only the role and degree their profile on the team page shows.
+function teamMemberNodes(): SchemaNode[] {
+  return site.team.others.map((member) => ({
+    "@type": "Person",
+    "@id": pageId(
+      "/team/",
+      member.name
+        .replace(/^Dr\.\s+/, "")
+        .toLowerCase()
+        .replace(/\s+/g, "-"),
+    ),
+    name: member.name.replace(/^Dr\.\s+/, ""),
+    honorificPrefix: "Dr.",
+    jobTitle: member.role,
+    url: absoluteUrl("/team/"),
+    image: imageObject(member.image, `${member.name}, ${member.role}`),
+    worksFor: ref(IDS.clinic),
+    hasCredential: member.degree
+      ? {
+          "@type": "EducationalOccupationalCredential",
+          credentialCategory: "degree",
+          name: member.degree,
+        }
+      : undefined,
+  }));
 }
 
 export function conditionEntityId(slug: string) {
@@ -522,6 +556,7 @@ export function pageSchemaGraph(page: ContentPage, allPages: ContentPage[] = [pa
         about: ref(IDS.physiotherapist),
         mainEntity: ref(IDS.physiotherapist),
       }),
+      ...teamMemberNodes(),
     );
   } else if (kind === "home") {
     nodes.push(

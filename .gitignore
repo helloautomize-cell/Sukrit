@@ -15,7 +15,6 @@ out/
 .DS_Store
 Thumbs.db
 
-# generated local agent metadata
 AGENTS.md
 
 # local audit and scratch output

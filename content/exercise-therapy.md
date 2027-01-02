@@ -1,12 +1,10 @@
 ---
 route: /exercise-therapy/
-seo_title: Exercise Therapy for Pain and Injury | OptraCare
-meta_description: >-
-  Guided, progressive exercise that builds the strength to keep pain away. How
-  exercise therapy works at OptraCare, Koramangala.
+seo_title: "Exercise Therapy in Koramangala, Bengaluru | OptraCare"
+meta_description: "Guided exercise that gets harder step by step and builds the strength to keep pain away. See how exercise therapy works at OptraCare, Koramangala."
 nav_label: Exercise therapy
-h1: Exercise therapy strength that keeps pain away.
-words_in_preview: 1911
+h1: "Exercise therapy for pain and injury"
+words_in_preview: 2048
 source_html: data/pages/exercise-therapy.json
 ---
 
@@ -14,74 +12,115 @@ source_html: data/pages/exercise-therapy.json
 
 Movement treatment
 
-# Exercise therapy*strength that keeps pain away.*
+# Exercise therapy for pain and injury
 
 Exercises chosen for your body, your pain and your goals, and progressed week by week. It is the part of physiotherapy that makes results last, because a stronger body copes better with everything your day asks of it.
 
-[Book a session](#book) [How it works](#how)
+Book a session Get a free call back
 
-![A physiotherapist guiding a patient through a wall squat with an exercise ball](img/b1-12.webp)
+Session
 
-Session  
 30 to 45 min
 
-Course  
+Course
+
 4 to 8 weeks, plus home work
 
-Feels like  
+Feels like
+
 Hard work, in a good way
 
-You need  
+You need
+
 Comfortable clothes
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
+
+Free 2 minute call back
+
+## Not sure where to start? We will call you.
+
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
+
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 In one sentence Pain often means your body is being asked for more than it can handle right now, and the right exercise slowly raises what it can handle.
 
 Step by step
 
-## How it _works._
+## How it works.
 
-1.  **Find the gap**
-    Your physio tests your strength, movement and control to see where your body falls short of what your day asks of it.
-2.  **Small steps up**
-    You start with exercises you can do comfortably, then add a little more load, range or speed each week.
-3.  **Above the line**
-    Once your body can handle more than your everyday demand, pain has less reason to show up, and flare-ups get rarer.
+Find the gap
+
+Your physio tests your strength, movement and control to see where your body falls short of what your day asks of it.
+
+Small steps up
+
+You start with exercises you can do comfortably, then add a little more load, range or speed each week.
+
+Above the line
+
+Once your body can handle more than your everyday demand, pain has less reason to show up, and flare-ups get rarer.
 
 Strength
 
 Who it helps
 
-## Often used _for._
+## Often used for.
 
-[![](img/b1-07.webp)**Lower back pain**](#)[![](img/b1-10.webp)**Knee pain**](#)[![](img/b1-04.webp)**Neck and posture**](#)[![](img/b1-16.webp)**Getting back after injury**](#)
+Lower back pain
+Ask us on WhatsApp
+Knee pain
+Ask us on WhatsApp
+Neck and posture
+Ask us on WhatsApp
+Getting back after injury
+Ask us on WhatsApp
+
+Sound like you?
+Send us a message and a physio will tell you honestly if exercise therapy is the right fit.
+
+Ask on WhatsApp [Call 95913 67577](tel:+919591367577)
 
 Your session
 
-## Minute _by minute._
+## Minute by minute.
 
-**0**of 40 min
+0 of 40 min
 
-0 to 5 minCheck-in and review
+0 to 5 min
+Check-in and review
 
-5 to 10 minWarm-up
+5 to 10 min
+Warm-up
 
-10 to 35 minMain exercises, coached
+10 to 35 min
+Main exercises, coached
 
-35 to 40 minPlan for the week
+35 to 40 min
+Plan for the week
+
+Same-day slots are often free.
+No referral needed. Mon to Sat 8 am to 8 pm, Sun 10 am to 7 pm.
+
+Book a session Get a free call back
 
 What you may feel
 
-## No surprises, _before or after._
+## No surprises, before or after.
 
-During*Discomfort 3/5*
+DuringDiscomfort 3/5
 
 Muscles working hard. Mild discomfort in a sore area can be fine. Sharp pain is not, and we change the exercise.
 
-Same day*Discomfort 2/5*
+Same dayDiscomfort 2/5
 
 Tired, worked muscles, like after a good session at the gym.
 
-Next days*Discomfort 1/5*
+Next daysDiscomfort 1/5
 
 Some stiffness for a day or two at first. It gets less as your body adapts.
 
@@ -99,11 +138,17 @@ Some stiffness for a day or two at first. It gets less as your body adapts.
 - Uncontrolled high blood pressure or heart problems
 - Severe pain at night or unexplained weight loss, which need a doctor first
 
+Not sure it is right for you?
+
+### Ask before you book. It is free.
+
+Tell us about your pain or your health worries. A physio replies with an honest answer, even if exercise therapy is not the best choice for you.
+
+Ask a physio [Call 95913 67577](tel:+919591367577)
+
 The complete guide
-
-[What is exercise therapy?](#g-what-is-exercise-therapy)[Why exercise helps pain](#g-why-exercise-helps-pain)[What happens at your session](#g-what-happens-at-your-session)[How many sessions will you need?](#g-how-many-sessions-will-you-need)[How much pain is okay?](#g-how-much-pain-is-okay)[Exercise therapy compared with other options](#g-exercise-therapy-compared-with-other-options)[Risks and side effects](#g-risks-and-side-effects)[Exercise therapy at OptraCare, Koramangala](#g-exercise-therapy-at-optracare-koramangala)
-
-[Questions about exercise therapy?**Ask a physio on WhatsApp**](#book)
+Questions about exercise therapy?
+Ask a physio on WhatsApp
 
 ## What is exercise therapy?
 
@@ -135,37 +180,45 @@ In each session you will be coached through your exercises, with feedback on for
 
 Most people come weekly or every other week for four to eight weeks, with home exercises on most days. Longer-standing problems or rehab after surgery may need more time.
 
-1.  Weeks 1 to 2**Learn the basics**
+Weeks 1 to 2
+Learn the basics
 
-    Gentle exercises to settle pain and learn good form. Two or three exercises, done well.
+Gentle exercises to settle pain and learn good form. Two or three exercises, done well.
 
-2.  Weeks 3 to 4**Add load**
+Weeks 3 to 4
+Add load
 
-    Resistance and range increase a little at a time, guided by how you feel the next day.
+Resistance and range increase a little at a time, guided by how you feel the next day.
 
-3.  Weeks 5 to 8**Build real strength**
+Weeks 5 to 8
+Build real strength
 
-    Harder exercises that match what your daily life, work or sport asks of you.
+Harder exercises that match what your daily life, work or sport asks of you.
 
-4.  After that**Keep it**
+After that
+Keep it
 
-    A short routine you can keep doing, with a plan for how to progress it.
+A short routine you can keep doing, with a plan for how to progress it.
 
 We review your progress at every visit with simple tests, so you can see your strength change, not just feel it.
+
+Want a plan made for your body? Your first visit is 45 minutes. We assess you, explain what we find and start treatment the same day.
+
+Book on WhatsApp Get a free call back
 
 ## How much pain is okay?
 
 Some discomfort during rehab exercise is normal and safe. We use a simple guide with a 0 to 10 scale.
 
-**0 to 3 out of 10**
+0 to 3 out of 10
 
 Fine to continue. This is the normal effort of getting stronger.
 
-**4 to 5 out of 10**
+4 to 5 out of 10
 
 Ease off a little. Reduce the weight, range or number of repeats.
 
-**More than 5, or worse next morning**
+More than 5, or worse next morning
 
 Stop that exercise and tell your physio, so we can adjust it.
 
@@ -196,81 +249,82 @@ Our Koramangala clinic has a rehab area with turf, free weights and equipment fo
 
 If pain keeps coming back, or you want to get stronger after an injury, book an assessment. We will show you where to start and how to build from there.
 
+Ready to start? Message us now and we will find you a slot this week.
+
+Book on WhatsApp [Call 95913 67577](tel:+919591367577)
+
 On Instagram
 
-## Inside the clinic, _every week._
+## Inside the clinic, every week.
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/DBjE7INy2VG.webp)Reverse Nordic curls for knees](https://www.instagram.com/reel/DBjE7INy2VG/)[![](img/ig/DAnqlAzS9c9.webp)Glute strength for hips and knees](https://www.instagram.com/reel/DAnqlAzS9c9/)[![](img/ig/DBd0fajyW-7.webp)The world's greatest stretch](https://www.instagram.com/reel/DBd0fajyW-7/)[![](img/ig/C916WEppgd5.webp)Rehab group classes](https://www.instagram.com/reel/C916WEppgd5/)
+[Reverse Nordic curls for knees](https://www.instagram.com/reel/DBjE7INy2VG/) [Glute strength for hips and knees](https://www.instagram.com/reel/DAnqlAzS9c9/) [The world's greatest stretch](https://www.instagram.com/reel/DBd0fajyW-7/) [Rehab group classes](https://www.instagram.com/reel/C916WEppgd5/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+Ask your question [Call 95913 67577](tel:+919591367577)
 
-I have pain. Won't exercise make it worse?
+### I have pain. Won't exercise make it worse?
 
 Done the right way, no. We start below the level that flares your pain and build up slowly. Some discomfort during exercise is normal and safe, as long as it settles by the next day.
 
-How is this different from going to the gym?
+### How is this different from going to the gym?
 
 A physio chooses each exercise for your problem, watches your form, and adjusts the plan every visit based on how you responded. A gym programme is usually built for fitness in general.
 
-How often do I need to do the exercises?
+### How often do I need to do the exercises?
 
 Usually a short routine on most days, plus your session with us. Ten to twenty minutes is often enough. Doing a little often beats doing a lot once a week.
 
-Do I need equipment at home?
+### Do I need equipment at home?
 
 Usually not. Most home exercises use body weight, a resistance band or things you already have. We plan around what you have.
 
-I am not fit at all. Can I still do this?
+### I am not fit at all. Can I still do this?
 
 Yes. Exercise therapy starts where you are, whether that is getting up from a chair more easily or running a half marathon.
 
-How soon will I notice a difference?
+### How soon will I notice a difference?
 
 Many people feel easier movement within two or three weeks. Real strength changes take six to eight weeks, so stick with it.
 
-What happens when I finish?
+### What happens when I finish?
 
 You leave with a simple routine to keep doing and a clear idea of how to progress it. Many people keep one or two exercises forever.
 
-Can older adults do exercise therapy?
+### Can older adults do exercise therapy?
 
 Yes, and they often benefit the most. Strength and balance training help with joint pain, walking, stairs and avoiding falls.
 
 Often combined with
 
-## Works best _together._
+## Works best together.
 
-[All treatments](treatments.html)
+[All treatments](/treatments/)
 
-[![](img/b2-07.webp)**Manual therapy**Frees stiff joints so you can move well.](manual-therapy.html)[![](img/b1-16.webp)**Strength & conditioning**The next step for sport and fitness.](strength-and-conditioning.html)[![](img/b1-04.webp)**Dry needling**Releases tight, painful knots.](dry-needling.html)
+[Manual therapy Frees stiff joints so you can move well.](/manual-therapy/) [Strength & conditioning The next step for sport and fitness.](/strength-and-conditioning/) [Dry needling Releases tight, painful knots.](/dry-needling/)
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+Continue reading
 
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+## Related care and guides
+
+[All treatments](/treatments/) [Back pain](/back-pain/) [Neck pain](/neck-pain/)
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -279,10 +333,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

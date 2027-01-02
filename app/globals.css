@@ -3516,3 +3516,49 @@ header.top.shrunk .logo img {
 .ty-addr a {
   color: #fff;
 }
+
+/* Small cookie bar on phones, so it does not cover the page on load */
+@media (max-width: 760px) {
+  .cookie-card {
+    gap: 10px;
+    padding: 14px;
+    border-radius: 20px;
+  }
+  .cookie-copy h2 {
+    font-size: 1rem;
+  }
+  .cookie-copy p {
+    margin-top: 2px;
+  }
+  .cookie-actions {
+    flex-wrap: nowrap;
+  }
+  .cookie-actions .btn {
+    min-height: 44px;
+    padding-inline: 10px;
+  }
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+.crumbs a {
+  position: relative;
+}
+.crumbs a::before {
+  content: "";
+  position: absolute;
+  inset: -12px 0;
+}
+.ar-rel {
+  margin-top: 22px;
+}
+.ar-rel a {
+  color: var(--blue);
+  font-weight: 700;
+}
+.ld-consent a {
+  color: inherit;
+  text-decoration: underline;
+}

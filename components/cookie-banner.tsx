@@ -31,12 +31,8 @@ export function CookieBanner() {
     <aside className="cookie" aria-label="Cookie settings">
       <div className="cookie-card" role="dialog" aria-modal="false" aria-labelledby="cookie-title">
         <div className="cookie-copy">
-          <span className="eyebrow">Cookies</span>
-          <h2 id="cookie-title">Your choice, clearly kept.</h2>
-          <p>
-            Essential cookies keep the site working. Measurement cookies help us understand which
-            pages and ads are useful. They are only set if you accept.
-          </p>
+          <h2 id="cookie-title">Cookies</h2>
+          <p>We use cookies to see which pages and ads are useful, only if you accept.</p>
         </div>
         {consent.settingsOpen ? (
           <div className="cookie-settings">

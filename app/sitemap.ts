@@ -1,5 +1,8 @@
 import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
 import type { MetadataRoute } from "next";
+import lastmod from "@/data/lastmod.json";
 import { answers } from "@/lib/answers";
 import { contentPages, type ContentPage } from "@/lib/content";
 import { contentPageOrder, pageKind } from "@/lib/page-groups";
@@ -8,18 +11,33 @@ import { absoluteUrl } from "@/lib/seo/url";
 const fallbackDate = "2026-11-27";
 const lastmodCache = new Map<string, string>();
 
+// The host builds from a shallow clone. Its oldest commit seems to touch every file,
+// so that commit's date is not real and is ignored.
+const shallowCommits = (() => {
+  try {
+    return new Set(
+      fs.readFileSync(path.join(process.cwd(), ".git", "shallow"), "utf8").split(/\s+/),
+    );
+  } catch {
+    return new Set<string>();
+  }
+})();
+
 function gitDateFor(slug: string) {
   if (lastmodCache.has(slug)) return lastmodCache.get(slug)!;
   let value = "";
   try {
-    value = execFileSync(
+    const [hash, date] = execFileSync(
       "git",
-      ["log", "-1", "--format=%cs", "--", `content/${slug}.md`, `data/pages/${slug}.json`],
+      ["log", "-1", "--format=%H %cs", "--", `content/${slug}.md`, `data/pages/${slug}.json`],
       {
         encoding: "utf8",
         stdio: ["ignore", "pipe", "ignore"],
       },
-    ).trim();
+    )
+      .trim()
+      .split(" ");
+    value = shallowCommits.has(hash) ? "" : date || "";
   } catch {
     value = "";
   }
@@ -27,14 +45,21 @@ function gitDateFor(slug: string) {
   return value;
 }
 
+// data/lastmod.json holds the last edit date of each page, for builds without the full history.
 function lastModifiedFor(page: ContentPage) {
-  return gitDateFor(page.slug) || page.dateModified || page.lastReviewed || fallbackDate;
+  return (
+    gitDateFor(page.slug) ||
+    (lastmod as Record<string, string>)[page.slug] ||
+    page.dateModified ||
+    page.lastReviewed ||
+    fallbackDate
+  );
 }
 
 function imagesFor(page: ContentPage) {
   return page.images
     .filter((image) => image.src.startsWith("/images/"))
-    .slice(0, 12)
+    .slice(0, page.slug === "team" ? 24 : 12)
     .map((image) => absoluteUrl(image.src));
 }
 

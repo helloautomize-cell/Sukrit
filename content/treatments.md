@@ -1,12 +1,10 @@
 ---
 route: /treatments/
-seo_title: Physiotherapy Treatments | OptraCare Koramangala
-meta_description: >-
-  Manual therapy, exercise therapy, dry needling, shockwave, cold laser,
-  insoles, home visits and more. See what each does and who it suits.
+seo_title: "Physiotherapy Treatments in Koramangala | OptraCare"
+meta_description: "Manual therapy, exercise therapy, dry needling, shockwave, cold laser, insoles and home visits. See what each treatment does and who it suits."
 nav_label: Treatments
-h1: "Hands, tools and training."
-words_in_preview: 1718
+h1: "Physiotherapy treatments in Koramangala"
+words_in_preview: 1720
 source_html: data/pages/treatments.json
 ---
 
@@ -14,29 +12,39 @@ source_html: data/pages/treatments.json
 
 9 treatments one plan
 
-# Hands, tools and _training._
+# Physiotherapy treatments in Koramangala
 
 No single machine fixes pain. We combine hands-on care, the right technology and exercise you can keep doing, chosen for your body after a proper assessment.
 
-[Book an assessment](#book) [Which one is for me?](#finder)
+Book an assessment Which one is for me?
 
-![](img/b2-07.webp)Manual therapy
+Hands-on
+2 treatments
+Movement
+3 treatments
+Technology
+3 treatments
+At home
+1 service
 
-![](img/b1-02.webp)Cold laser
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
-![](img/b1-16.webp)Strength & conditioning
+Free 2 minute call back
 
-![](img/b1-12.webp)Exercise therapy
+## Not sure where to start? We will call you.
 
-![](img/b1-10.webp)Post-surgery rehab
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
 
-[**Hands-on**2 treatments](#index) [**Movement**3 treatments](#index) [**Technology**3 treatments](#index) [**At home**1 service](#index)
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 Treatment finder
 
-## Tell us two things. _See what usually helps._
+## Tell us two things. See what usually helps.
 
-**Where is it?**
+Where is it?
 
 Back or neck
 
@@ -48,7 +56,7 @@ Foot or ankle
 
 Elbow or wrist
 
-**How does it feel?**
+How does it feel?
 
 Stiff
 
@@ -62,9 +70,14 @@ Keeps coming back
 
 A guide only. Your physio chooses after your assessment.
 
+Still not sure which one?
+Tell us where it hurts. A physio replies with what usually helps, honestly.
+
+[Ask a physio](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20ask%20which%20treatment%20is%20right%20for%20me.) [Call 95913 67577](tel:+919591367577)
+
 All treatments
 
-## What each one _actually does._
+## What each one actually does.
 
 All
 
@@ -78,21 +91,20 @@ At home
 
 Why we always add exercise
 
-## Treatment calms it. _Strength keeps it away._
+## Treatment calms it. Strength keeps it away.
 
 Hands-on care and technology ease pain fast. Exercise is what stops it coming back. Drag the line to see both halves of your plan.
 
-![Cold laser treatment on a patient's neck](img/b1-02.webp)
-
-![Core training with suspension straps](img/b1-16.webp)
-
-Calm itLaser, manual therapy, needling Build itExercise, strength, routine
+Calm it
+Laser, manual therapy, needling
+Build it
+Exercise, strength, routine
 
 Inside the clinic
 
-## The tools, _explained simply._
+## The tools, explained simply.
 
-![Treatment bays at the clinic](img/b1-15.webp)**Shockwave**Sound waves that wake up slow-healing tendons, like a stubborn heel or elbow.
+Shockwave Sound waves that wake up slow-healing tendons, like a stubborn heel or elbow.
 
 Cold laser
 
@@ -104,25 +116,21 @@ Custom 3D-printed insoles
 - Arch support shaped to your scan
 - Firm printed base
 
-![A physiotherapist examines a patient's neck](img/b1-04.webp)**Dry needling**Fine needles that release tight knots in a muscle.
+Dry needling Fine needles that release tight knots in a muscle.
 
 Home physiotherapy
-
-**We come to you**
-
-KoramangalaHSR LayoutBTM LayoutEjipuraIndiranagar
 
 For people who can't travel, like after surgery or for older parents.
 
 Post-surgery rehab
 
-**Week 1** Following your surgeon's plan, step by step.
+Week 1 Following your surgeon's plan, step by step.
 
-[Not sure which?**Ask us on WhatsApp**](#book)
+Not sure which? Ask us on WhatsApp
 
 Safe by design
 
-## We check first. _Every time._
+## We check first. Every time.
 
 Some treatments are not right for everyone. Before needling, shockwave or laser, your physio asks about:
 
@@ -133,17 +141,20 @@ Some treatments are not right for everyone. Before needling, shockwave or laser,
 - Cancer history
 - Skin conditions or infections
 
+Have a health condition?
+Tell us before you book. We will check which treatments are safe for you.
+
+[Ask on WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20have%20a%20health%20condition%20and%20want%20to%20check%20which%20treatments%20are%20safe%20for%20me.) Get a free call back
+
 The complete guide
 
-## How we choose _the right treatment for you._
+## How we choose the right treatment for you.
 
 Nine treatments, one plan. Here is what each one does, how they fit together and what to expect from a course of care at OptraCare.
 
 On this page
-
-[All nine treatments at a glance](#g-all-nine-treatments-at-a-glance)[Calm it, then build it](#g-calm-it-then-build-it)[How we decide what you need](#g-how-we-decide-what-you-need)[How many sessions will you need?](#g-how-many-sessions-will-you-need)[Preparing for your first visit](#g-preparing-for-your-first-visit)[Treatments at OptraCare, Koramangala](#g-treatments-at-optracare-koramangala)
-
-[Not sure which treatment fits?**Ask a physio on WhatsApp**](#book)
+Not sure which treatment fits?
+Ask a physio on WhatsApp
 
 ## All nine treatments at a glance
 
@@ -165,15 +176,15 @@ Each treatment has a job. Some calm pain so you can move, and some build the str
 
 Almost every plan follows the same two-part logic. First we calm the pain enough for you to move well. Then we build strength and control so the problem does not return.
 
-**Calm it**
+Calm it
 
 Manual therapy, dry needling, cold laser and shockwave. Useful early, when pain is limiting what you can do.
 
-**Build it**
+Build it
 
 Exercise therapy, strength and conditioning and post-surgery rehab. This is where lasting change happens.
 
-**Support it**
+Support it
 
 Custom insoles and home physio. They change the load on your body or bring care to you.
 
@@ -183,9 +194,9 @@ Treatments in the first group feel good and can make a real difference in the sh
 
 Your treatment is chosen after an assessment, not from a menu. Your physio looks at:
 
-- What is causing the pain, not just where it is
+- What is causing the pain, as well as where it is
 - How long you have had it and how it behaves through the day
-- What you need to get back to, whether that is a desk job, a marathon or playing with your grandchildren
+- What you need to get back to, such as a desk job, a marathon or playing with your grandchildren
 - Your health history, medicines and anything that makes a treatment unsuitable
 - What you prefer. If you would rather avoid needles, there is almost always another way
 
@@ -193,27 +204,31 @@ Good to know
 
 You can always ask why a treatment is being used and what it is expected to change. A good plan has a clear reason for every part of it.
 
-Sometimes the right answer is not physiotherapy, or not physiotherapy alone. If your assessment points to something that needs a doctor, a scan or a specialist opinion, we will tell you clearly and help you find the right person. We would rather send you to the right place than keep treating something we cannot fix.
+Sometimes the right answer is not physiotherapy, or not physiotherapy alone. If you need a doctor, a scan or a specialist opinion, we will tell you clearly and help you find the right person. We would rather send you to the right place than keep treating something we cannot fix.
 
 ## How many sessions will you need?
 
 It depends on the problem, how long you have had it and how much you can do between visits. As a rough guide, a recent, simple problem may need a handful of sessions. A long-standing problem or rehab after surgery usually needs a longer plan, with visits spaced further apart as you get stronger.
 
-1.  Visit 1**Assessment**
+Visit 1
+Assessment
 
-    We find the cause, start treatment and give you a plan with clear goals.
+We find the cause, start treatment and give you a plan with clear goals.
 
-2.  Visits 2 to 4**Early change**
+Visits 2 to 4
+Early change
 
-    Sessions are closer together while we settle pain and get you moving.
+Sessions are closer together while we settle pain and get you moving.
 
-3.  Visits 5 and on**Building**
+Visits 5 and on
+Building
 
-    Visits spread out as your home exercises take over more of the work.
+Visits spread out as your home exercises take over more of the work.
 
-4.  Final visit**Your own plan**
+Final visit
+Your own plan
 
-    You leave with a routine to keep going and know when to check back.
+You leave with a routine to keep going and know when to check back.
 
 We review progress at every visit. If something is not working, we change it rather than keep repeating it.
 
@@ -228,63 +243,54 @@ Sessions are one to one with a qualified physiotherapist. You can bring a family
 
 ## Treatments at OptraCare, Koramangala
 
-All nine treatments are available at our Koramangala clinic, above RBL Bank on 80 Feet Road, with home visits for people who cannot easily travel. Not sure where to start? Use the finder at the top of this page, or message us on WhatsApp and a physio will point you in the right direction.
+All nine treatments are available at our Koramangala clinic, above RBL Bank on 80 Feet Road. We also do home visits for people who cannot easily travel. Not sure where to start? Use the finder at the top of this page, or message us on WhatsApp and a physio will point you in the right direction.
 
 On Instagram
 
-## Inside the clinic, _every week._
+## Inside the clinic, every week.
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/C1JsDVprgp9.webp)Dry needling, a patient view](https://www.instagram.com/reel/C1JsDVprgp9/)[![](img/ig/DB8Du8IJG2p.webp)BFR training explained](https://www.instagram.com/reel/DB8Du8IJG2p/)[![](img/ig/C916WEppgd5.webp)Rehab group classes](https://www.instagram.com/reel/C916WEppgd5/)[![](img/ig/C8tU0JOJHI9.webp)4 stages after ligament surgery](https://www.instagram.com/reel/C8tU0JOJHI9/)
+[Dry needling, a patient view](https://www.instagram.com/reel/C1JsDVprgp9/) [BFR training explained](https://www.instagram.com/reel/DB8Du8IJG2p/) [Rehab group classes](https://www.instagram.com/reel/C916WEppgd5/) [4 stages after ligament surgery](https://www.instagram.com/reel/C8tU0JOJHI9/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+[Ask your question](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20have%20a%20question%20about%20your%20treatments.) [Call 95913 67577](tel:+919591367577)
 
-Can I choose a treatment myself?
+### Can I choose a treatment myself?
 
 You can ask for one, and we will tell you honestly if it suits your problem. Most plans combine two or three treatments with exercise.
 
-What does dry needling feel like?
+### What does dry needling feel like?
 
 You may feel a brief twitch or a dull ache in the muscle. It usually settles within a day. We always explain it first and you can say no.
 
-Is cold laser the same as laser surgery?
+### Is cold laser the same as laser surgery?
 
 No. Cold laser uses low-level light that does not cut or burn. Most people feel nothing during it.
 
-Will I just get machines?
+### Will I just get machines?
 
 No. Machines can ease pain, but every plan includes hands-on care and exercises, because strength is what keeps pain away.
 
-Do I need a referral for these treatments?
+### Do I need a referral for these treatments?
 
 No. You can book directly with us. If you have reports or a surgeon's plan, bring them along.
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
-
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -293,10 +299,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

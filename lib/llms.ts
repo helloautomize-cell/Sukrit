@@ -1,13 +1,11 @@
 import {
-  articleSlugs,
   contentPages,
-  legalSlugs,
   spineSlugs,
   sportsSlugs,
   treatmentSlugs,
   type ContentPage,
 } from "@/lib/content";
-import { contentPageOrder, pageKind } from "@/lib/page-groups";
+import { pageKind } from "@/lib/page-groups";
 import { leadLanguages, leadProfessionalSummary, leadRegistrationDisplay, site } from "@/lib/site";
 
 const base = `https://${site.domain}`;
@@ -28,25 +26,8 @@ function orderedPages(slugs: Iterable<string>) {
     .filter((page): page is ContentPage => Boolean(page));
 }
 
-function orderedContentPages() {
-  const rank = new Map(contentPageOrder.map((slug, index) => [slug, index]));
-  return contentPages
-    .filter((page) => page.slug !== "404")
-    .sort(
-      (a, b) =>
-        (rank.get(a.slug) ?? contentPageOrder.length) -
-          (rank.get(b.slug) ?? contentPageOrder.length) || a.slug.localeCompare(b.slug),
-    );
-}
-
 function displayLabel(page: ContentPage) {
   return page.slug === "index" ? "Home" : page.navLabel;
-}
-
-function pageLines(slugs: Iterable<string>) {
-  return orderedPages(slugs)
-    .map((page) => `- [${displayLabel(page)}](${markdownMirror(page)}): ${page.metaDescription}`)
-    .join("\n");
 }
 
 export function factsParagraph() {
@@ -111,107 +92,112 @@ function editorialLines(page: ContentPage) {
     .join("\n");
 }
 
+const whyPoints = [
+  "One-to-one sessions: one physiotherapist stays with you for the whole session.",
+  `${site.team.lead.name} leads the clinical team, reviews the plans and still treats patients every week.`,
+  `${site.team.lead.name} trained in sports and musculoskeletal physiotherapy and in ergonomics.`,
+  `The lead physiotherapist is registered with the ${site.team.lead.registrationAuthority} (${leadRegistrationDisplay}).`,
+  "Two paths under one roof: spine and joint care, and sports physiotherapy.",
+  "A rehab area with turf and gym equipment, inside the clinic.",
+  "No doctor's referral is needed, and same-day slots are often free.",
+  "Open seven days a week, with home visits in Koramangala and nearby areas for people who cannot travel.",
+];
+
+function htmlLines(slugs: Iterable<string>) {
+  return orderedPages(slugs)
+    .map((page) => `- [${displayLabel(page)}](${base}${page.route}): ${page.metaDescription}`)
+    .join("\n");
+}
+
+function today() {
+  return new Intl.DateTimeFormat("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "Asia/Kolkata",
+  }).format(new Date());
+}
+
+const lead = site.team.lead;
+
 export function buildLlmsTxt() {
-  const mainPages = new Set([
-    "index",
-    "spine-and-joint-care",
-    "sports-physiotherapy",
-    "treatments",
-    "patient-guide",
-    "team",
-    "visit",
-  ]);
-  return `# ${site.name}
+  const team = site.team.others
+    .map((person) => `${person.name} (${[person.role, person.degree].filter(Boolean).join(", ")})`)
+    .join("; ");
+  return `# ${lead.name} | ${site.name}
 
-> ${site.name} provides one-to-one spine, joint and sports physiotherapy in Koramangala, Bengaluru. Care is led by ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.professionalTitle}. This file is a curated map of the clinic's machine-readable pages.
+> ${lead.name}, ${lead.qualification}, is a physiotherapist in ${site.address.area}, ${site.address.city}, and the ${lead.role} of ${site.name}. He treats sports injuries and spine, joint and muscle pain, and is registered with the ${lead.registrationAuthority}.
 
-Base URL: ${base}/
+Last updated: ${today()}
 
-The Markdown links below are concise machine-readable mirrors. Canonical HTML pages use the same paths without the .md suffix, except that the home page is ${base}/. Clinical content is educational, is not a diagnosis, and should be interpreted together with the visible medical-review note on each page.
+## Doctor
+- Name: ${lead.name}
+- Degree: ${lead.qualification} (Master of Physiotherapy). He is a physiotherapist, not a medical doctor.
+- Registration: ${leadRegistrationDisplay}, ${lead.registrationAuthority}
+- Clinic and role: ${lead.role}, ${site.name}, ${site.address.area}, ${site.address.city}
+- Focus: sports injuries, spine, return to sport and ergonomics
+- Languages: ${languageListSentence()}
+- Official photo: ${base}${lead.photo}
+- Other physiotherapists in the team: ${team}
 
-## Clinic facts
-- Specialty: physiotherapy, musculoskeletal rehabilitation and sports injury rehabilitation
+## Why patients choose this doctor
+${whyPoints.map((point) => `- ${point}`).join("\n")}
+
+## Treatments and conditions
+${htmlLines([...treatmentSlugs, ...spineSlugs, ...sportsSlugs])}
+
+## Clinic details
 - Address: ${site.address.full}
-- Phone and WhatsApp: ${site.contact.phoneDisplay}
+- Google Maps: ${site.maps.googleBusinessUrl}
+- Phone: ${site.contact.phoneDisplay}
+- WhatsApp: https://wa.me/${site.contact.whatsappDigits}
+- Email: ${site.contact.email}
 - Hours: ${site.hoursDisplay}
-- Lead physiotherapist: ${site.team.lead.name}, ${site.team.lead.qualification}, ${site.team.lead.role}
-- Professional registration: ${leadRegistrationDisplay}
-- Languages spoken by Dr. Sukrit: ${languageListSentence()}
-- Booking: no referral is needed; consultation fees are shared at the time of booking
-- Full content file: ${base}/llms-full.txt
+- Languages spoken by ${lead.name}: ${languageListSentence()}
+- Fees: the clinic tells you the fee before you book
+- Insurance: you get an itemised receipt, which you can use for a health insurance claim where your policy allows it
+- Home visits: ${site.serviceArea.slice(1).join(", ")}, planned with the physiotherapist in advance
 
-## Start here
-${pageLines(mainPages)}
+## Key pages
+${htmlLines(["index", "team", "visit", "spine-and-joint-care", "sports-physiotherapy", "treatments"])}
+- [Patient answers](${base}/answers/): short answers to questions patients ask
+- [Full text of the main pages](${base}/llms-full.txt)
 
-## Spine and joint conditions
-${pageLines(spineSlugs)}
-
-## Sports injury conditions
-${pageLines(sportsSlugs)}
-
-## Treatments
-${pageLines(treatmentSlugs)}
-
-## Patient guide articles
-${pageLines(articleSlugs)}
-- [Patient guide RSS feed](${base}/patient-guide/feed.xml): machine-readable feed for new and updated patient-guide articles.
-
-## Policies and patient information
-${pageLines(legalSlugs)}
-
-## Questions patients ask
-- [What should I do for lower back pain?](${base}/back-pain.md): causes, red flags, self-care and physiotherapy treatment.
-- [What helps neck pain and tech neck?](${base}/neck-pain.md): symptom patterns, serious signs and recovery options.
-- [What is sciatica and when should I worry?](${base}/sciatica.md): nerve pain explanation, red flags and treatment.
-- [Do most slipped discs need surgery?](${base}/slipped-disc.md): disc terminology, recovery and when surgery is considered.
-- [How does frozen shoulder recover?](${base}/frozen-shoulder.md): stages, expected progress and physiotherapy.
-- [Why do my knees hurt on stairs?](${base}/knee-pain.md): common causes, assessment and treatment.
-- [What happens after an ACL injury?](${base}/acl-knee-injuries.md): injury assessment, rehabilitation and return-to-sport context.
-- [How do I stop repeat ankle sprains?](${base}/ankle-sprain.md): rehabilitation, balance work and prevention.
-- [Can physiotherapy help running injuries?](${base}/running-injuries.md): load management, strength and return to running.
-- [What happens in a first physiotherapy visit?](${base}/visit.md): appointment flow, location, hours and contact options.
-- [How do I book or change an appointment?](${base}/appointments-cancellations.md): booking, cancellation and rescheduling policy.
-
-## Contact and directions
-- [Visit and book](${base}/visit.md): contact details, hours and appointment information.
-- [Google Business Profile](${site.maps.googleBusinessUrl}): directions and map listing.
-- [Instagram](${site.social.instagramUrl}): the clinic's public Instagram profile.
+## Patient guides
+- [Patient guide](${base}/patient-guide/): articles on pain, injuries, rehab and desk health, reviewed by ${lead.name}
 `;
 }
 
+// Plain text of the home, doctor, contact, condition and treatment pages.
 export function buildLlmsFullTxt() {
-  const pages = orderedContentPages();
+  const pages = orderedPages([
+    "index",
+    "team",
+    "visit",
+    "spine-and-joint-care",
+    "sports-physiotherapy",
+    "treatments",
+    ...spineSlugs,
+    ...sportsSlugs,
+    ...treatmentSlugs,
+  ]);
   const blocks = pages.map((page) => {
     const editorial = editorialLines(page);
-    return `${"=".repeat(72)}
-# ${page.h1}
+    return `# ${page.h1}
 
-Page type: ${pageType(page)}
-Canonical URL: ${base}${page.route}
-Markdown mirror: ${markdownMirror(page)}
-Description: ${page.metaDescription}
-${editorial ? `${editorial}\n` : ""}Visible FAQ count: ${page.faqs.length}
-
+URL: ${base}${page.route}
+${editorial ? `${editorial}\n` : ""}
 ${cleanMarkdown(page.markdown)}
 `;
   });
 
-  return `# ${site.name} — complete content export
+  return `# ${lead.name} | ${site.name}
 
 > ${factsParagraph()}
 
-Base URL: ${base}/
+Last updated: ${today()}
+Short version: ${base}/llms.txt
+Official photo of ${lead.name}: ${base}${lead.photo}
 
-This file combines the indexable public pages on ${site.domain}. Markdown mirrors for individual pages are available by replacing a trailing slash with .md, for example ${base}/back-pain.md. The content is educational and does not replace assessment, diagnosis or urgent medical care.
-
-## Page index
-${pages
-  .map(
-    (page) =>
-      `- [${displayLabel(page)}](${markdownMirror(page)}): ${pageType(page)} — ${page.metaDescription}`,
-  )
-  .join("\n")}
-
-${blocks.join("\n")}
-`;
+${blocks.join("\n---\n\n")}`;
 }

@@ -1,5 +1,6 @@
 import { PreviewRuntime, type LeadMode } from "@/components/preview-page";
 import { getPreviewAssets } from "@/lib/preview";
+import { withPrivacyLink, withRelatedTreatment } from "@/lib/page-lines";
 import { applyTrustBlocks } from "@/lib/trust-blocks";
 
 function attr(tag: string, name: string) {
@@ -16,11 +17,12 @@ export function PreviewPage({
   leadMode?: LeadMode;
 }) {
   const assets = getPreviewAssets(slug);
-  const html = applyTrustBlocks(assets.html);
+  const html = withPrivacyLink(withRelatedTreatment(applyTrustBlocks(assets.html), slug));
   const priorityImage = html.match(/<img[^>]*fetchpriority="high"[^>]*>/)?.[0] || "";
   const imageSrc = priorityImage ? attr(priorityImage, "src") : "";
   const imageSrcset = priorityImage ? attr(priorityImage, "srcset") : "";
   const imageSizes = priorityImage ? attr(priorityImage, "sizes") : "";
+  const imageMedia = priorityImage ? attr(priorityImage, "data-preload-media") : "";
   return (
     <>
       {imageSrc ? (
@@ -30,6 +32,7 @@ export function PreviewPage({
           href={imageSrc}
           imageSrcSet={imageSrcset || undefined}
           imageSizes={imageSizes || undefined}
+          media={imageMedia || undefined}
           fetchPriority="high"
         />
       ) : null}

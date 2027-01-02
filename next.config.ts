@@ -23,6 +23,12 @@ const nextConfig: NextConfig = {
         source,
         headers: [{ key: "X-Robots-Tag", value: "noindex" }],
       })),
+      // Deployment URLs on vercel.app are copies of the site: keep them out of search.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "(?<sub>.*)\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
       {
         source: "/:path*",
         headers: [
@@ -36,6 +42,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/images/team-sukrit-lead:rest(.*)",
+        destination: "/images/dr-sukrit-debnath-physiotherapist-bengaluru:rest",
+        permanent: true,
+      },
       {
         source: "/3d-printed-custom-made-insoles/",
         destination: "/custom-insoles/",

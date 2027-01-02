@@ -20,7 +20,25 @@ export async function generateMetadata({
   const { slug } = await params;
   const page = getContentPage(slug);
   if (!page) return {};
+  const portrait = {
+    url: site.team.lead.photo,
+    width: 1200,
+    height: 1500,
+    alt: site.team.lead.photoAlt,
+  };
   return {
+    ...(page.slug === "team"
+      ? {
+          openGraph: {
+            type: "profile" as const,
+            locale: "en_IN",
+            siteName: site.name,
+            url: page.route,
+            images: [portrait],
+          },
+          twitter: { card: "summary_large_image" as const, images: [portrait] },
+        }
+      : {}),
     title: { absolute: page.seoTitle },
     description: page.metaDescription,
     alternates: {

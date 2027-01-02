@@ -1,12 +1,10 @@
 ---
 route: /home-physiotherapy/
 seo_title: Home Physiotherapy in Koramangala and Nearby | OptraCare
-meta_description: >-
-  The same physiotherapy care at home for people who cannot travel, after
-  surgery or a fall. Areas covered and how home visits work.
+meta_description: "Physiotherapy at home for people who cannot travel, such as after surgery or a fall. See the areas we cover around Koramangala and how home visits work."
 nav_label: Home physiotherapy
-h1: "Home physiotherapy the same care, in your own space."
-words_in_preview: 1668
+h1: "Home physiotherapy in Koramangala and nearby"
+words_in_preview: 1795
 source_html: data/pages/home-physiotherapy.json
 ---
 
@@ -14,74 +12,115 @@ source_html: data/pages/home-physiotherapy.json
 
 At home treatment
 
-# Home physiotherapy*the same care, in your own space.*
+# Home physiotherapy in Koramangala and nearby
 
 When getting to the clinic is hard, after surgery, with limited mobility, or for an older parent, a physiotherapist comes to you. Same assessment, same plan, same standard, at your home.
 
-[Book a session](#book) [How it works](#how)
+Book a session Get a free call back
 
-![A physiotherapist assessing an older woman's shoulder](img/b1-05.webp)
+Session
 
-Session  
 45 to 60 min
 
-Areas  
+Areas
+
 South and central Bangalore
 
-Brings  
+Brings
+
 Portable equipment
 
-Moves to  
+Moves to
+
 Clinic when you are ready
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
+
+Free 2 minute call back
+
+## Not sure where to start? We will call you.
+
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
+
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 In one sentence Recovery should not stop because the clinic is hard to reach, so we bring the assessment, the plan and the physiotherapist to you.
 
 Step by step
 
-## How it _works._
+## How it works.
 
-1.  **Book a home visit**
-    Message or call us. We check your needs, your area and a time that works for you and your family.
-2.  **Your physio comes to you**
-    A physiotherapist arrives with portable equipment and assesses you in the space you actually live in.
-3.  **Rehab in your space**
-    Exercises are built around your home, your stairs and your routine, so they fit your real day.
+Book a home visit
+
+Message or call us. We check your needs, your area and a time that works for you and your family.
+
+Your physio comes to you
+
+A physiotherapist arrives with portable equipment and assesses you in the space you actually live in.
+
+Rehab in your space
+
+Exercises are built around your home, your stairs and your routine, so they fit your real day.
 
 Independence
 
 Who it helps
 
-## Often used _for._
+## Often used for.
 
-[![](img/b1-10.webp)**After surgery**](#)[![](img/b1-05.webp)**Older adults and balance**](#)[![](img/b2-07.webp)**Limited mobility**](#)[![](img/b1-07.webp)**Back pain flare-ups**](#)
+After surgery
+Ask us on WhatsApp
+Older adults and balance
+Ask us on WhatsApp
+Limited mobility
+Ask us on WhatsApp
+Back pain flare-ups
+Ask us on WhatsApp
+
+Sound like you?
+Send us a message and a physio will tell you honestly if a home physio visit is the right fit.
+
+Ask on WhatsApp [Call 95913 67577](tel:+919591367577)
 
 Your session
 
-## Minute _by minute._
+## Minute by minute.
 
-**0**of 50 min
+0 of 50 min
 
-0 to 5 minCheck-in with you and family
+0 to 5 min
+Check-in with you and family
 
-5 to 30 minAssessment and treatment
+5 to 30 min
+Assessment and treatment
 
-30 to 45 minExercises in your home
+30 to 45 min
+Exercises in your home
 
-45 to 50 minPlan and next visit
+45 to 50 min
+Plan and next visit
+
+Same-day slots are often free.
+No referral needed. Mon to Sat 8 am to 8 pm, Sun 10 am to 7 pm.
+
+Book a session Get a free call back
 
 What you may feel
 
-## No surprises, _before or after._
+## No surprises, before or after.
 
-During*Discomfort 2/5*
+DuringDiscomfort 2/5
 
 Like a clinic session, at a pace that suits you. Your physio adjusts everything to your comfort.
 
-Same day*Discomfort 2/5*
+Same dayDiscomfort 2/5
 
 Some tiredness after exercise, especially in the early weeks.
 
-Next days*Discomfort 1/5*
+Next daysDiscomfort 1/5
 
 Gradually easier as strength and confidence build.
 
@@ -99,11 +138,17 @@ Gradually easier as strength and confidence build.
 - Problems that need clinic equipment such as shockwave or the rehab gym
 - When you can travel easily, as the clinic offers more equipment
 
+Not sure it is right for you?
+
+### Ask before you book. It is free.
+
+Tell us about your pain or your health worries. A physio replies with an honest answer, even if a home physio visit is not the best choice for you.
+
+Ask a physio [Call 95913 67577](tel:+919591367577)
+
 The complete guide
-
-[What is home physiotherapy?](#g-what-is-home-physiotherapy)[Who it is for](#g-who-it-is-for)[What happens at a home visit](#g-what-happens-at-a-home-visit)[A safer home](#g-a-safer-home)[Your recovery at home, week by week](#g-your-recovery-at-home-week-by-week)[Home or clinic?](#g-home-or-clinic)[Safety and when to call a doctor](#g-safety-and-when-to-call-a-doctor)[Home physiotherapy from OptraCare, Koramangala](#g-home-physiotherapy-from-optracare-koramangala)
-
-[Questions about home physiotherapy?**Ask a physio on WhatsApp**](#book)
+Questions about home physiotherapy?
+Ask a physio on WhatsApp
 
 ## What is home physiotherapy?
 
@@ -113,19 +158,19 @@ It is designed for people for whom a trip to the clinic is difficult, painful or
 
 ## Who it is for
 
-**After surgery**
+After surgery
 
 The first weeks after a knee or hip replacement, ACL reconstruction or spine surgery, when stairs and car rides are hard.
 
-**Older adults**
+Older adults
 
 Weakness, stiffness, balance problems or a fear of falling that make getting out difficult.
 
-**Severe pain**
+Severe pain
 
 A back pain flare-up where sitting in a car or auto is too painful for now.
 
-**After illness**
+After illness
 
 Rebuilding strength after a hospital stay or a long period of bed rest.
 
@@ -158,23 +203,31 @@ Physio tip
 
 Practise the hard things where they happen. If stairs are the problem, we practise on your stairs, not on a step in a clinic.
 
+Want a plan made for your body? Your first visit is 45 minutes. We assess you, explain what we find and start treatment the same day.
+
+Book on WhatsApp Get a free call back
+
 ## Your recovery at home, week by week
 
-1.  Week 1**Settle and assess**
+Week 1
+Settle and assess
 
-    A full assessment, safety checks and a simple daily routine.
+A full assessment, safety checks and a simple daily routine.
 
-2.  Weeks 2 to 4**Build confidence**
+Weeks 2 to 4
+Build confidence
 
-    More walking, standing and strength work. Family learns how to help.
+More walking, standing and strength work. Family learns how to help.
 
-3.  Weeks 4 to 8**Get stronger**
+Weeks 4 to 8
+Get stronger
 
-    Harder exercises, longer walks, and practice with stairs and outdoor surfaces.
+Harder exercises, longer walks, and practice with stairs and outdoor surfaces.
 
-4.  When ready**Move to clinic**
+When ready
+Move to clinic
 
-    Clinic sessions with the full rehab area, if you can travel.
+Clinic sessions with the full rehab area, if you can travel.
 
 Every plan is different. After surgery, your physio also follows your surgeon's protocol.
 
@@ -201,71 +254,72 @@ Our physiotherapists visit homes around Koramangala and nearby areas of Bangalor
 
 Message us on WhatsApp with your location and what you need, and we will confirm whether we can visit and when.
 
+Ready to start? Message us now and we will find you a slot this week.
+
+Book on WhatsApp [Call 95913 67577](tel:+919591367577)
+
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+Ask your question [Call 95913 67577](tel:+919591367577)
 
-Which areas do you cover?
+### Which areas do you cover?
 
 We cover areas around Koramangala and nearby parts of south and central Bangalore. Message us with your location and we will confirm.
 
-Is home physio as good as clinic physio?
+### Is home physio as good as clinic physio?
 
 For many problems, yes. The assessment and plan are the same. The clinic has more equipment, so we often move you there once you can travel.
 
-What does the physio bring?
+### What does the physio bring?
 
 Portable equipment such as resistance bands, small weights and treatment tools. We also use what you have at home, such as stairs and chairs.
 
-Can a family member be there?
+### Can a family member be there?
 
 Yes, and it often helps. Family can learn how to support exercises safely between visits.
 
-How often will the physio visit?
+### How often will the physio visit?
 
 It depends on your needs. After surgery it is often two to three times a week at first, then less as you improve.
 
-Is there an extra charge for home visits?
+### Is there an extra charge for home visits?
 
 Home visits usually cost more than clinic sessions because of travel. We will tell you the fee before you book.
 
-Do I need a referral for home physiotherapy?
+### Do I need a referral for home physiotherapy?
 
 No, but if you have had surgery, please share your discharge summary and any instructions from your surgeon.
 
-What if I need to go to hospital?
+### What if I need to go to hospital?
 
 If anything worries us during a visit, we will tell you straight away and help you get the right care.
 
 Often combined with
 
-## Works best _together._
+## Works best together.
 
-[All treatments](treatments.html)
+[All treatments](/treatments/)
 
-[![](img/b1-10.webp)**Post-surgery rehab**Step by step after surgery.](post-surgery-rehab.html)[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b2-07.webp)**Manual therapy**Frees stiff joints and tight tissue.](manual-therapy.html)
+[Post-surgery rehab Step by step after surgery.](/post-surgery-rehab/) [Exercise therapy Builds the strength that keeps pain away.](/exercise-therapy/) [Manual therapy Frees stiff joints and tight tissue.](/manual-therapy/)
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+Continue reading
 
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+## Related care and guides
+
+[All treatments](/treatments/) [Back pain](/back-pain/) [Post-surgery rehab](/post-surgery-rehab/)
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -274,10 +328,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

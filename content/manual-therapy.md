@@ -1,12 +1,10 @@
 ---
 route: /manual-therapy/
-seo_title: Manual Therapy in Koramangala | OptraCare
-meta_description: >-
-  Hands-on joint mobilisation and soft tissue work for stiff, painful joints,
-  always paired with exercise. See how a session works.
+seo_title: "Manual Therapy in Koramangala, Bengaluru | OptraCare"
+meta_description: "Hands-on treatment for stiff, painful joints and tight muscles, always paired with exercise. See how a manual therapy session works at OptraCare, Koramangala."
 nav_label: Manual therapy
-h1: Manual therapy skilled hands for stiff joints.
-words_in_preview: 1893
+h1: "Manual therapy for stiff, painful joints"
+words_in_preview: 2039
 source_html: data/pages/manual-therapy.json
 ---
 
@@ -14,74 +12,115 @@ source_html: data/pages/manual-therapy.json
 
 Hands-on treatment
 
-# Manual therapy*skilled hands for stiff joints.*
+# Manual therapy for stiff, painful joints
 
 Your physio uses precise, gentle movements on your joints and muscles to ease pain and free up stiffness. Then we give you exercises that keep the new movement, so it lasts beyond the session.
 
-[Book a session](#book) [How it works](#how)
+Book a session Get a free call back
 
-![A physiotherapist moves an older patient's shoulder through its range](img/b2-07.webp)
+Session
 
-Session  
 30 to 45 min
 
-Feels like  
+Feels like
+
 Firm, comfortable pressure
 
-Equipment  
+Equipment
+
 Just skilled hands
 
-Paired with  
+Paired with
+
 Exercise therapy
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
+
+Free 2 minute call back
+
+## Not sure where to start? We will call you.
+
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
+
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 In one sentence Manual therapy uses skilled, gentle movements of your joints and muscles to ease pain and give you back the movement you have lost.
 
 Step by step
 
-## How it _works._
+## How it works.
 
-1.  **A stiff joint**
-    The joint has lost its glide. The tissue around it is tight, so it only moves a little before it hurts.
-2.  **Gentle glides**
-    Your physio moves the joint in small, rhythmic glides. These calm pain and stretch the tight tissue around it.
-3.  **Movement comes back**
-    The joint moves further with less pain. Exercises then keep that new range for good.
+A stiff joint
+
+The joint has lost its glide. The tissue around it is tight, so it only moves a little before it hurts.
+
+Gentle glides
+
+Your physio moves the joint in small, rhythmic glides. These calm pain and stretch the tight tissue around it.
+
+Movement comes back
+
+The joint moves further with less pain. Exercises then keep that new range for good.
 
 Range of motion
 
 Who it helps
 
-## Often used _for._
+## Often used for.
 
-[![](img/b1-07.webp)**Back pain**](#)[![](img/b1-04.webp)**Neck stiffness**](#)[![](img/b2-09.webp)**Frozen shoulder**](#)[![](img/b1-10.webp)**Stiffness after surgery**](#)
+Back pain
+Ask us on WhatsApp
+Neck stiffness
+Ask us on WhatsApp
+Frozen shoulder
+Ask us on WhatsApp
+Stiffness after surgery
+Ask us on WhatsApp
+
+Sound like you?
+Send us a message and a physio will tell you honestly if manual therapy is the right fit.
+
+Ask on WhatsApp [Call 95913 67577](tel:+919591367577)
 
 Your session
 
-## Minute _by minute._
+## Minute by minute.
 
-**0**of 40 min
+0 of 40 min
 
-0 to 10 minAssessment
+0 to 10 min
+Assessment
 
-10 to 25 minJoint mobilisation
+10 to 25 min
+Joint mobilisation
 
-25 to 35 minSoft tissue release
+25 to 35 min
+Soft tissue release
 
-35 to 40 minHome exercises
+35 to 40 min
+Home exercises
+
+Same-day slots are often free.
+No referral needed. Mon to Sat 8 am to 8 pm, Sun 10 am to 7 pm.
+
+Book a session Get a free call back
 
 What you may feel
 
-## No surprises, _before or after._
+## No surprises, before or after.
 
-During*Discomfort 2/5*
+DuringDiscomfort 2/5
 
 Firm pressure and stretch. Never forced, and you can ask us to stop.
 
-Same day*Discomfort 1/5*
+Same dayDiscomfort 1/5
 
 Looser, sometimes a little sore, like after a stretch.
 
-Next day*Discomfort 0/5*
+Next dayDiscomfort 0/5
 
 Easier movement, especially first thing in the morning.
 
@@ -99,26 +138,32 @@ Easier movement, especially first thing in the morning.
 - Numbness or weakness spreading in the arms or legs
 - Blood thinners or a bleeding disorder
 
+Not sure it is right for you?
+
+### Ask before you book. It is free.
+
+Tell us about your pain or your health worries. A physio replies with an honest answer, even if manual therapy is not the best choice for you.
+
+Ask a physio [Call 95913 67577](tel:+919591367577)
+
 The complete guide
-
-[What is manual therapy?](#g-what-is-manual-therapy)[Why joints get stiff](#g-why-joints-get-stiff)[How manual therapy helps](#g-how-manual-therapy-helps)[What happens at your session](#g-what-happens-at-your-session)[How many sessions will you need?](#g-how-many-sessions-will-you-need)[Aftercare](#g-aftercare)[Manual therapy compared with other hands-on care](#g-manual-therapy-compared-with-other-hands-on-care)[Risks and side effects](#g-risks-and-side-effects)[Manual therapy at OptraCare, Koramangala](#g-manual-therapy-at-optracare-koramangala)
-
-[Questions about manual therapy?**Ask a physio on WhatsApp**](#book)
+Questions about manual therapy?
+Ask a physio on WhatsApp
 
 ## What is manual therapy?
 
-Manual therapy is a group of hands-on techniques that physiotherapists use to treat pain and stiffness in joints, muscles and nerves. Instead of machines, your physio uses their hands to move a joint, stretch tight tissue or release a tense muscle, with a level of precision that comes from years of training.
+Manual therapy is a group of hands-on techniques that physiotherapists use to treat pain and stiffness in joints, muscles and nerves. Instead of machines, your physio uses their hands to move a joint, stretch tight tissue or release a tense muscle. This skill comes from years of training.
 
 The main techniques are:
 
 - Joint mobilisation: slow, rhythmic glides of a joint, from very gentle to quite firm
 - Joint manipulation: a single quick, small movement, sometimes with a click, used only when it suits you
 - Soft tissue release: pressure and stretch on tight muscles and the tissue around them
-- Nerve mobilisation: gentle movements that help an irritated nerve glide more freely
+- Nerve mobilisation: gentle movements that help an irritated nerve move more freely
 
 ## Why joints get stiff
 
-Healthy joints glide smoothly. After an injury, a long period of sitting, surgery or simply getting older, the tissue around a joint can tighten and the joint loses some of that glide. The body then protects the area by tensing the muscles around it, which adds to the stiffness and the pain.
+Healthy joints glide smoothly. The tissue around a joint can tighten after an injury, surgery, long sitting or simply with age. Then the joint loses some of that easy movement. The body then protects the area by tensing the muscles around it, which adds to the stiffness and the pain.
 
 This often becomes a cycle: it hurts to move, so you move less, so it gets stiffer, so it hurts more. Manual therapy is a way of breaking that cycle.
 
@@ -146,25 +191,33 @@ During treatment you will lie or sit comfortably while your physio moves the joi
 
 Most sessions end with exercises chosen to keep the new movement, so you leave with something to do at home.
 
+Want a plan made for your body? Your first visit is 45 minutes. We assess you, explain what we find and start treatment the same day.
+
+Book on WhatsApp Get a free call back
+
 ## How many sessions will you need?
 
-Many people notice a difference within the first two or three sessions. A recent, simple stiffness may settle in a few visits. Long-standing problems such as frozen shoulder or stiffness after surgery usually need a longer plan over several weeks, with the hands-on work gradually reducing as your exercises take over.
+Many people notice a difference within the first two or three sessions. A recent, simple stiffness may settle in a few visits. Older problems such as frozen shoulder or stiffness after surgery usually need a longer plan over several weeks. The hands-on work slowly reduces as your exercises take over.
 
-1.  Session 1**Find the stiff spot**
+Session 1
+Find the stiff spot
 
-    We test how each joint moves, find what is tight and use hands-on work to start freeing it up.
+We test how each joint moves, find what is tight and use hands-on work to start freeing it up.
 
-2.  Sessions 2 to 3**Unlock and move**
+Sessions 2 to 3
+Unlock and move
 
-    More hands-on work, and you learn simple movements that keep the new range between visits.
+More hands-on work, and you learn simple movements that keep the new range between visits.
 
-3.  Sessions 4 to 6**Less hands, more you**
+Sessions 4 to 6
+Less hands, more you
 
-    Hands-on time drops as strength and control exercises take over the session.
+Hands-on time drops as strength and control exercises take over the session.
 
-4.  After the course**Keep it moving**
+After the course
+Keep it moving
 
-    A short home routine and good habits at your desk or in training stop the stiffness creeping back.
+A short home routine and good habits at your desk or in training stop the stiffness creeping back.
 
 ## Aftercare
 
@@ -186,7 +239,7 @@ Many kinds of hands-on treatment look similar from the outside. The difference i
 | What comes with it | Exercises and a plan to keep the gains          | Usually nothing after the session     | Depends on what you find       |
 | Best for           | Stiffness or pain that keeps coming back        | Relaxation and general tension        | Keeping range once you have it |
 
-Massage and stretching both have their place, and we will often teach you stretches to use at home. Manual therapy from a physio is most useful when the stiffness has a specific cause that needs finding first, or when you have tried the simpler options and they have not held.
+Massage and stretching both have their place, and we will often teach you stretches to use at home. Manual therapy from a physio is most useful when the stiffness has a specific cause that needs finding first. It also helps when you have tried simpler options and the relief did not last.
 
 ## Risks and side effects
 
@@ -200,81 +253,82 @@ At our Koramangala clinic, manual therapy is the backbone of how we treat back p
 
 If stiffness or pain is limiting how you move, book an assessment. We will show you what is stiff, why, and how we plan to free it up.
 
+Ready to start? Message us now and we will find you a slot this week.
+
+Book on WhatsApp [Call 95913 67577](tel:+919591367577)
+
 On Instagram
 
-## Inside the clinic, _every week._
+## Inside the clinic, every week.
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/DAsz_65IN0s.webp)Upper back release for desk workers](https://www.instagram.com/reel/DAsz_65IN0s/)[![](img/ig/DBJNbQdyJ3L.webp)Sleeper stretch for shoulders](https://www.instagram.com/reel/DBJNbQdyJ3L/)[![](img/ig/DAikWbYSY8M.webp)Scorpion stretch for the low back](https://www.instagram.com/reel/DAikWbYSY8M/)[![](img/ig/C7LiuE-LUm4.webp)Desk neck and shoulder stretches](https://www.instagram.com/reel/C7LiuE-LUm4/)
+[Upper back release for desk workers](https://www.instagram.com/reel/DAsz_65IN0s/) [Sleeper stretch for shoulders](https://www.instagram.com/reel/DBJNbQdyJ3L/) [Scorpion stretch for the low back](https://www.instagram.com/reel/DAikWbYSY8M/) [Desk neck and shoulder stretches](https://www.instagram.com/reel/C7LiuE-LUm4/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+Ask your question [Call 95913 67577](tel:+919591367577)
 
-Is manual therapy the same as a massage?
+### Is manual therapy the same as a massage?
 
 No. Massage mainly works on muscles. Manual therapy also moves the joints in specific directions, based on your assessment.
 
-Will you crack my back?
+### Will you crack my back?
 
 Only if it suits your problem and you agree. Most manual therapy uses gentle glides, not quick thrusts.
 
-Does manual therapy hurt?
+### Does manual therapy hurt?
 
 It should feel firm but comfortable. Your physio checks with you all the time and never forces a joint.
 
-How many manual therapy sessions will I need?
+### How many manual therapy sessions will I need?
 
 Many people notice a change in the first few sessions. Your physio will give you a clear plan after your assessment.
 
-Why do I need exercises too?
+### Why do I need exercises too?
 
 Hands-on work opens a window of easier movement. Exercises keep that window open so stiffness does not return.
 
-Can manual therapy help a frozen shoulder?
+### Can manual therapy help a frozen shoulder?
 
 Yes. Gentle joint glides are one of the main treatments for frozen shoulder, together with stretches you do at home.
 
-Is manual therapy safe for older adults?
+### Is manual therapy safe for older adults?
 
 Yes, with care. We adjust the technique for bone strength and other health conditions.
 
-What should I wear for manual therapy?
+### What should I wear for manual therapy?
 
 Loose, comfortable clothes. A vest top helps for the neck and shoulders, and shorts help for the hips and knees.
 
 Often combined with
 
-## Works best _together._
+## Works best together.
 
-[All treatments](treatments.html)
+[All treatments](/treatments/)
 
-[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b1-04.webp)**Dry needling**Releases tight, painful knots.](dry-needling.html)[![](img/b1-02.webp)**Cold laser therapy**Eases pain and swelling without touching.](treatments.html)
+[Exercise therapy Builds the strength that keeps pain away.](/exercise-therapy/) [Dry needling Releases tight, painful knots.](/dry-needling/) [Cold laser therapy Eases pain and swelling without touching.](/treatments/)
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+Continue reading
 
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+## Related care and guides
+
+[All treatments](/treatments/) [Back pain](/back-pain/) [Neck pain](/neck-pain/)
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -283,10 +337,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

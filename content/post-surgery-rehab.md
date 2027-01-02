@@ -1,12 +1,10 @@
 ---
 route: /post-surgery-rehab/
-seo_title: Post-Surgery Rehab in Koramangala | OptraCare
-meta_description: >-
-  Rehab after knee, hip, shoulder and spine surgery, week by week, in line with
-  your surgeon's plan. Includes prehab before surgery.
+seo_title: "Post-Surgery Rehab in Koramangala, Bengaluru | OptraCare"
+meta_description: "Rehab after knee, hip, shoulder and spine surgery, week by week, in line with your surgeon's plan. Includes exercises to prepare before surgery."
 nav_label: Post-surgery rehab
-h1: "Post-surgery rehab your surgeon's plan, week by week."
-words_in_preview: 2074
+h1: "Post-surgery rehab week by week"
+words_in_preview: 2208
 source_html: data/pages/post-surgery-rehab.json
 ---
 
@@ -14,74 +12,115 @@ source_html: data/pages/post-surgery-rehab.json
 
 Movement treatment
 
-# Post-surgery rehab*your surgeon's plan, week by week.*
+# Post-surgery rehab week by week
 
 Surgery fixes the structure. Rehab gets it working again. We follow your surgeon's protocol closely and guide you from the first careful steps to stairs, sport and everything in between.
 
-[Book a session](#book) [How it works](#how)
+Book a session Get a free call back
 
-![A physiotherapist assessing a patient's knee on a treatment bed](img/b1-10.webp)
+Session
 
-Session  
 45 min
 
-Course  
+Course
+
 Usually 8 to 24 weeks
 
-Starts  
+Starts
+
 Often within days of surgery
 
-Works with  
+Works with
+
 Your surgeon's protocol
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
+
+Free 2 minute call back
+
+## Not sure where to start? We will call you.
+
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
+
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 In one sentence The operation is only half the job, and what you do in the weeks after it decides how well the new joint or repair works.
 
 Step by step
 
-## How it _works._
+## How it works.
 
-1.  **Protect and settle**
-    In the first weeks we control swelling and pain, protect the repair and get the joint moving gently.
-2.  **Bend and strengthen**
-    Range of movement returns step by step, and strength work starts as soon as your surgeon allows.
-3.  **Back to life**
-    Walking, stairs, work and sport come back in stages, each one unlocked by tests rather than guesswork.
+Protect and settle
+
+In the first weeks we control swelling and pain, protect the repair and get the joint moving gently.
+
+Bend and strengthen
+
+Range of movement returns step by step, and strength work starts as soon as your surgeon allows.
+
+Back to life
+
+Walking, stairs, work and sport come back in stages, each one unlocked by tests rather than guesswork.
 
 Function
 
 Who it helps
 
-## Often used _for._
+## Often used for.
 
-[![](img/b1-10.webp)**ACL reconstruction**](#)[![](img/b1-05.webp)**Knee replacement**](#)[![](img/b2-09.webp)**Shoulder repair**](#)[![](img/b1-07.webp)**Fracture recovery**](#)
+ACL reconstruction
+Ask us on WhatsApp
+Knee replacement
+Ask us on WhatsApp
+Shoulder repair
+Ask us on WhatsApp
+Fracture recovery
+Ask us on WhatsApp
+
+Sound like you?
+Send us a message and a physio will tell you honestly if rehab after surgery is the right fit.
+
+Ask on WhatsApp [Call 95913 67577](tel:+919591367577)
 
 Your session
 
-## Minute _by minute._
+## Minute by minute.
 
-**0**of 45 min
+0 of 45 min
 
-0 to 5 minCheck swelling, wound and pain
+0 to 5 min
+Check swelling, wound and pain
 
-5 to 15 minHands-on and range work
+5 to 15 min
+Hands-on and range work
 
-15 to 40 minStrength and balance
+15 to 40 min
+Strength and balance
 
-40 to 45 minHome plan
+40 to 45 min
+Home plan
+
+Same-day slots are often free.
+No referral needed. Mon to Sat 8 am to 8 pm, Sun 10 am to 7 pm.
+
+Book a session Get a free call back
 
 What you may feel
 
-## No surprises, _before or after._
+## No surprises, before or after.
 
-During*Discomfort 3/5*
+DuringDiscomfort 3/5
 
 Stretching and working the area. Some discomfort is expected. We stay within what your surgeon allows.
 
-Same day*Discomfort 3/5*
+Same dayDiscomfort 3/5
 
 Tired, and the joint may ache or swell a little more.
 
-Next days*Discomfort 2/5*
+Next daysDiscomfort 2/5
 
 Settles within a day. Each week it gets a little easier.
 
@@ -100,11 +139,17 @@ Settles within a day. Each week it gets a little easier.
 - New chest pain or breathlessness
 - Any movement your surgeon has told you to avoid yet
 
+Not sure it is right for you?
+
+### Ask before you book. It is free.
+
+Tell us about your pain or your health worries. A physio replies with an honest answer, even if rehab after surgery is not the best choice for you.
+
+Ask a physio [Call 95913 67577](tel:+919591367577)
+
 The complete guide
-
-[Why rehab after surgery matters](#g-why-rehab-after-surgery-matters)[Working with your surgeon](#g-working-with-your-surgeon)[Recovery timelines by surgery](#g-recovery-timelines-by-surgery)[Your surgeon coordination checklist](#g-your-surgeon-coordination-checklist)[Prehab: getting ready before surgery](#g-prehab-getting-ready-before-surgery)[The first two weeks](#g-the-first-two-weeks)[Your recovery, stage by stage](#g-your-recovery-stage-by-stage)[Milestones we look for](#g-milestones-we-look-for)[Rehab options after surgery](#g-rehab-options-after-surgery)[Warning signs after surgery](#g-warning-signs-after-surgery)[Post-surgery rehab at OptraCare, Koramangala](#g-post-surgery-rehab-at-optracare-koramangala)
-
-[Questions about post-surgery rehab?**Ask a physio on WhatsApp**](#book)
+Questions about post-surgery rehab?
+Ask a physio on WhatsApp
 
 ## Why rehab after surgery matters
 
@@ -116,7 +161,7 @@ Structured rehab reverses this. It is the difference between a knee that technic
 
 Every surgeon has a protocol: a set of rules about what the repaired tissue can handle at each stage. A new ligament, a repaired tendon or a fixed fracture needs time to heal before it can take full load.
 
-We follow that protocol closely. If something is not progressing as expected, such as swelling that will not settle or a joint that stays stiff, we let you know and, with your permission, contact your surgeon.
+We follow that protocol closely. If something is not going as expected, such as swelling that will not settle or a joint that stays stiff, we tell you. With your permission, we contact your surgeon.
 
 Bring these to your first visit
 
@@ -150,23 +195,27 @@ Good rehab starts with good information. Before your first session, gather these
 
 With your permission we update your surgeon after key milestones, and flag anything unusual straight away. No referral letter is needed to book with us.
 
+Want a plan made for your body? Your first visit is 45 minutes. We assess you, explain what we find and start treatment the same day.
+
+Book on WhatsApp Get a free call back
+
 ## Prehab: getting ready before surgery
 
 If your operation is planned, a few weeks of preparation make a real difference. Going into surgery with less swelling, full straightening and stronger muscles usually means an easier recovery afterwards.
 
-**Reduce swelling**
+Reduce swelling
 
 Calm the joint so the surgery and the recovery start from a better place.
 
-**Full range**
+Full range
 
 Especially full knee straightening before ACL or knee surgery.
 
-**Strength**
+Strength
 
 Thigh, hip and core strength that you carry into recovery.
 
-**Know the plan**
+Know the plan
 
 Practise crutches, stairs and your first exercises before the day.
 
@@ -186,39 +235,43 @@ We check your wound, swelling, range and walking, and set a home plan you can ma
 
 Timelines vary a lot with the type of surgery, so treat this as a general picture. Your physio will give you your own.
 
-1.  Weeks 0 to 2**Protect**
+Weeks 0 to 2
+Protect
 
-    Settle swelling, get the joint moving gently and walk safely with aids.
+Settle swelling, get the joint moving gently and walk safely with aids.
 
-2.  Weeks 2 to 6**Move**
+Weeks 2 to 6
+Move
 
-    Bend and straighten further, wean off aids, and start strength work.
+Bend and straighten further, wean off aids, and start strength work.
 
-3.  Weeks 6 to 12**Strengthen**
+Weeks 6 to 12
+Strengthen
 
-    Build real strength and balance. Stairs, longer walks and daily life return.
+Build real strength and balance. Stairs, longer walks and daily life return.
 
-4.  Month 3 onwards**Return**
+Month 3 onwards
+Return
 
-    Work, driving, sport and harder activity, each unlocked by tests.
+Work, driving, sport and harder activity, each unlocked by tests.
 
 For an ACL reconstruction, return to sport usually comes much later, often seven to nine months, and only after passing strength and hop tests.
 
 ## Milestones we look for
 
-**Straightening fully**
+Straightening fully
 
 Especially after knee surgery. Losing full straightening early can make walking hard later.
 
-**Bending range**
+Bending range
 
 How far the joint bends, measured each visit so you can see it improve.
 
-**Walking without aids**
+Walking without aids
 
 Without a limp, on flat ground first, then stairs and slopes.
 
-**Strength on both sides**
+Strength on both sides
 
 How close the operated side is to the other one, measured, not guessed.
 
@@ -254,81 +307,82 @@ At our Koramangala clinic, your rehab is led by a physiotherapist from the first
 
 If you have surgery coming up or have just had it, message us. Starting rehab at the right time makes the whole recovery smoother.
 
+Ready to start? Message us now and we will find you a slot this week.
+
+Book on WhatsApp [Call 95913 67577](tel:+919591367577)
+
 On Instagram
 
-## Inside the clinic, _every week._
+## Inside the clinic, every week.
 
 Real sessions, real exercises and real recoveries from our Koramangala rehab floor.
 
-[![](img/ig/C8tU0JOJHI9.webp)4 stages after ligament surgery](https://www.instagram.com/reel/C8tU0JOJHI9/)[![](img/ig/DACtR5MoAzB.webp)Mr. Chiranjeev's phase-wise rehab](https://www.instagram.com/reel/DACtR5MoAzB/)[![](img/ig/C_XAfHRIPfl.webp)Mr. Sagar's meniscus rehab](https://www.instagram.com/reel/C_XAfHRIPfl/)[![](img/ig/DCriy-oSGYs.webp)Ambika's recovery with Sukrit](https://www.instagram.com/reel/DCriy-oSGYs/)
+[4 stages after ligament surgery](https://www.instagram.com/reel/C8tU0JOJHI9/) [Mr. Chiranjeev's phase-wise rehab](https://www.instagram.com/reel/DACtR5MoAzB/) [Mr. Sagar's meniscus rehab](https://www.instagram.com/reel/C_XAfHRIPfl/) [Ambika's recovery with Dr. Sukrit](https://www.instagram.com/reel/DCriy-oSGYs/)
 
 [Follow @optracare](https://www.instagram.com/optracare/)
 
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+Ask your question [Call 95913 67577](tel:+919591367577)
 
-How soon after surgery should I start?
+### How soon after surgery should I start?
 
 Often within days, sometimes the next day for a knee or hip replacement. Your surgeon decides the timing, and we follow their protocol.
 
-Can you come to my home after surgery?
+### Can you come to my home after surgery?
 
 Yes. If getting to the clinic is hard in the early weeks, we can start with home visits and move to the clinic when you are ready.
 
-Do I need a letter from my surgeon?
+### Do I need a letter from my surgeon?
 
 It helps a lot. Please bring your discharge summary, the operation notes and any rehab protocol you were given.
 
-How long does rehab take?
+### How long does rehab take?
 
 It depends on the surgery. A knee replacement often takes three to six months to feel normal. Returning to sport after an ACL reconstruction usually takes seven to nine months.
 
-Is it normal for the joint to swell?
+### Is it normal for the joint to swell?
 
 Some swelling is normal for weeks or even months after surgery, especially after activity. We teach you how to manage it.
 
-What if I am scared to move it?
+### What if I am scared to move it?
 
 That is very common. We start gently, explain what is safe and build your confidence one step at a time.
 
-Can I skip rehab if I feel fine?
+### Can I skip rehab if I feel fine?
 
 Please do not. Feeling fine is not the same as being strong. Weak muscles around a repaired joint raise the risk of problems later.
 
-Will you talk to my surgeon?
+### Will you talk to my surgeon?
 
 Yes, if you would like us to. We can share progress and raise any concerns.
 
 Often combined with
 
-## Works best _together._
+## Works best together.
 
-[All treatments](treatments.html)
+[All treatments](/treatments/)
 
-[![](img/b1-05.webp)**Home physiotherapy**Rehab at home in the early weeks.](home-physiotherapy.html)[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b1-16.webp)**Strength & conditioning**The final stage before sport.](strength-and-conditioning.html)
+[Home physiotherapy Rehab at home in the early weeks.](/home-physiotherapy/) [Exercise therapy Builds the strength that keeps pain away.](/exercise-therapy/) [Strength & conditioning The final stage before sport.](/strength-and-conditioning/)
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+Continue reading
 
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+## Related care and guides
+
+[All treatments](/treatments/) [ACL and knee injuries](/acl-knee-injuries/) [Knee pain](/knee-pain/)
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -337,10 +391,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

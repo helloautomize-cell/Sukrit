@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { getPreviewAssets } from "@/lib/preview";
+import { withPrivacyLink, withRelatedTreatment } from "@/lib/page-lines";
 import { leadRegistrationDisplay } from "@/lib/site";
 
 const answersDir = path.join(process.cwd(), "data", "answers");
@@ -40,14 +41,14 @@ function readHtml(file: string) {
 }
 
 // The call-back form and booking section are shared by every answer page.
-const sharedTail = fs.readFileSync(path.join(answersDir, "_tail.html"), "utf8");
+const sharedTail = withPrivacyLink(fs.readFileSync(path.join(answersDir, "_tail.html"), "utf8"));
 
 function withTail(html: string, page: string) {
   return `${html}\n\n${sharedTail.replace("__PAGE__", page)}`;
 }
 
 export function answerHtml(slug: string) {
-  return withTail(readHtml(slug), `answers/${slug}`);
+  return withTail(withRelatedTreatment(readHtml(slug), `answers/${slug}`), `answers/${slug}`);
 }
 
 function decode(text: string) {
@@ -63,7 +64,9 @@ function decode(text: string) {
 }
 
 export function answerQuick(slug: string) {
-  const match = readHtml(slug).match(/<div class="ar-take[^"]*"><b>[^<]*<\/b><p>([\s\S]*?)<\/p>/);
+  const match = readHtml(slug).match(
+    /<div class="ar-take[^"]*">\s*<b>[^<]*<\/b>\s*<p>([\s\S]*?)<\/p>/,
+  );
   return match ? decode(match[1]) : "";
 }
 

@@ -1,12 +1,10 @@
 ---
 route: /shockwave-therapy/
-seo_title: Shockwave Therapy in Koramangala | OptraCare
-meta_description: >-
-  Radial shockwave for stubborn tendon pain such as plantar fascia, Achilles and
-  tennis elbow. How it works, sessions and safety.
+seo_title: "Shockwave Therapy in Koramangala, Bengaluru | OptraCare"
+meta_description: "Radial shockwave for tendon pain that will not go, such as heel pain, Achilles pain and tennis elbow. See how it works, sessions and safety."
 nav_label: Shockwave therapy
-h1: Shockwave for tendons that won't heal.
-words_in_preview: 1931
+h1: "Shockwave therapy for tendon pain"
+words_in_preview: 2080
 source_html: data/pages/shockwave-therapy.json
 ---
 
@@ -14,72 +12,112 @@ source_html: data/pages/shockwave-therapy.json
 
 Technology treatment
 
-# Shockwave*for tendons that won't heal.*
+# Shockwave therapy for tendon pain
 
 Strong sound wave pulses reach a tendon that has stopped healing and give it the push it needs to repair. A short course, paired with the right loading exercises, gets stubborn heel, elbow and knee pain moving again.
 
-[Book a session](#book) [How it works](#how)
+Book a session Get a free call back
 
-![A treatment bed with an equipment trolley](img/b2-04.webp)
+Session
 
-Session  
 15 to 20 min
 
-Course  
+Course
+
 3 to 5 sessions
 
-Feels like  
+Feels like
+
 Strong, fast tapping
 
-Paired with  
+Paired with
+
 Tendon loading exercises
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
+
+Free 2 minute call back
+
+## Not sure where to start? We will call you.
+
+Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
+
+- No referral needed
+- Same-day slots often available
+- Mon to Sat, 8 am to 8 pm
+- Sun, 10 am to 7 pm
 
 In one sentence Shockwave sends strong sound wave pulses into a tendon that has stopped healing, so the body starts repairing it again.
 
 Step by step
 
-## How it _works._
+## How it works.
 
-1.  **Find the sore spot**
-    Your physio finds the most tender part of the tendon by pressing and by testing how it handles load.
-2.  **Pulses go in**
-    The applicator sends quick sound wave pulses through the skin into the tendon. You feel strong tapping for a few minutes.
-3.  **Healing restarts**
-    The pulses trigger fresh blood flow and repair. Over the following weeks the tendon gets stronger and less painful.
+Find the sore spot
+
+Your physio finds the most tender part of the tendon by pressing and by testing how it handles load.
+
+Pulses go in
+
+The applicator sends quick sound wave pulses through the skin into the tendon. You feel strong tapping for a few minutes.
+
+Healing restarts
+
+The pulses trigger fresh blood flow and repair. Over the following weeks the tendon gets stronger and less painful.
 
 Tendon healing
 
 Who it helps
 
-## Often used _for._
+## Often used for.
 
-[![](img/b2-06.webp)**Heel pain and plantar fasciitis**](#)[![](img/b2-01.webp)**Tennis and golfer's elbow**](#)[![](img/b1-10.webp)**Jumper's knee**](#)[![](img/b2-09.webp)**Shoulder tendon pain**](#)
+Heel pain and plantar fasciitis
+Ask us on WhatsApp
+Tennis and golfer's elbow
+Ask us on WhatsApp
+Jumper's knee
+Ask us on WhatsApp
+Shoulder tendon pain
+Ask us on WhatsApp
+
+Sound like you?
+Send us a message and a physio will tell you honestly if shockwave therapy is the right fit.
+
+Ask on WhatsApp [Call 95913 67577](tel:+919591367577)
 
 Your session
 
-## Minute _by minute._
+## Minute by minute.
 
-**0**of 30 min
+0 of 30 min
 
-0 to 5 minCheck-in and finding the spot
+0 to 5 min
+Check-in and finding the spot
 
-5 to 15 minShockwave
+5 to 15 min
+Shockwave
 
-15 to 30 minLoading exercises
+15 to 30 min
+Loading exercises
+
+Same-day slots are often free.
+No referral needed. Mon to Sat 8 am to 8 pm, Sun 10 am to 7 pm.
+
+Book a session Get a free call back
 
 What you may feel
 
-## No surprises, _before or after._
+## No surprises, before or after.
 
-During*Discomfort 4/5*
+DuringDiscomfort 4/5
 
 A strong, fast tapping. We set the strength with you and can turn it down.
 
-Same day*Discomfort 3/5*
+Same dayDiscomfort 3/5
 
 Some soreness, like a bruise, for a few hours.
 
-Next days*Discomfort 1/5*
+Next daysDiscomfort 1/5
 
 Settles in a day or two. Pain usually eases over the following weeks.
 
@@ -97,11 +135,17 @@ Settles in a day or two. Pain usually eases over the following weeks.
 - A pacemaker or other implanted device
 - Cancer, an infection, or a recent steroid injection in the area
 
+Not sure it is right for you?
+
+### Ask before you book. It is free.
+
+Tell us about your pain or your health worries. A physio replies with an honest answer, even if shockwave therapy is not the best choice for you.
+
+Ask a physio [Call 95913 67577](tel:+919591367577)
+
 The complete guide
-
-[What is shockwave therapy?](#g-what-is-shockwave-therapy)[Why tendons get stuck](#g-why-tendons-get-stuck)[How shockwave helps](#g-how-shockwave-helps)[What happens at your session](#g-what-happens-at-your-session)[How many sessions will you need?](#g-how-many-sessions-will-you-need)[Aftercare](#g-aftercare)[How shockwave compares with other options](#g-how-shockwave-compares-with-other-options)[Risks and side effects](#g-risks-and-side-effects)[Shockwave at OptraCare, Koramangala](#g-shockwave-at-optracare-koramangala)
-
-[Questions about shockwave therapy?**Ask a physio on WhatsApp**](#book)
+Questions about shockwave therapy?
+Ask a physio on WhatsApp
 
 ## What is shockwave therapy?
 
@@ -111,9 +155,9 @@ It is mainly used when a tendon has been sore for months and has stopped getting
 
 ## Why tendons get stuck
 
-Tendons connect muscle to bone. They have a fairly poor blood supply, so they heal slowly. When a tendon is overloaded again and again, for example by a sudden jump in running or long days of gripping a mouse or a racquet, it can get stuck in a half-healed state. Doctors call this tendinopathy.
+Tendons connect muscle to bone. They have a fairly poor blood supply, so they heal slowly. A tendon can get too much load again and again. This can happen with a sudden jump in running, or long days of gripping a mouse or a racquet. Then it can get stuck in a half-healed state. Doctors call this tendinopathy.
 
-In this state the tendon fibres become disorganised, the tissue gets thicker and more sensitive, and rest alone does not fix it. Pain often eases with rest and then flares again as soon as you go back to normal activity. This is exactly the kind of problem shockwave is designed for.
+In this state the tendon fibres lose their neat order, and the tissue gets thicker and more sensitive. Rest alone does not fix it. Pain often eases with rest and then flares again as soon as you go back to normal activity. This is exactly the kind of problem shockwave is designed for.
 
 ## How shockwave helps
 
@@ -139,25 +183,33 @@ The applicator is placed on the skin and the pulses start. You will hear a click
 
 The rest of the session is spent on your loading exercises, so you leave with a clear plan for the week.
 
+Want a plan made for your body? Your first visit is 45 minutes. We assess you, explain what we find and start treatment the same day.
+
+Book on WhatsApp Get a free call back
+
 ## How many sessions will you need?
 
 A typical course is three to five sessions, about one week apart. Your physio checks your progress each time and adjusts the strength and the exercises. Because tendons repair slowly, the full benefit often shows six to twelve weeks after the course starts, so it helps to keep up the exercises during that time.
 
-1.  Week 1**Assessment and first session**
+Week 1
+Assessment and first session
 
-    We confirm the tendon is the problem, test how much load it can take and give the first round of pulses.
+We confirm the tendon is the problem, test how much load it can take and give the first round of pulses.
 
-2.  Weeks 2 to 4**Two to four more sessions**
+Weeks 2 to 4
+Two to four more sessions
 
-    Each visit we recheck pain and strength, adjust the strength of the pulses and make the exercises a little harder.
+Each visit we recheck pain and strength, adjust the strength of the pulses and make the exercises a little harder.
 
-3.  Weeks 5 to 8**Loading takes over**
+Weeks 5 to 8
+Loading takes over
 
-    The pulses stop. Your loading programme carries on and the tendon keeps remodelling.
+The pulses stop. Your loading programme carries on and the tendon keeps remodelling.
 
-4.  Weeks 8 to 12**Back to full activity**
+Weeks 8 to 12
+Back to full activity
 
-    Running, gripping or training builds back up, guided by how the tendon responds the next morning.
+Running, gripping or training builds back up, guided by how the tendon responds the next morning.
 
 ## Aftercare
 
@@ -193,71 +245,72 @@ At our Koramangala clinic, shockwave is always part of a full plan that includes
 
 If you have heel, elbow, knee or shoulder tendon pain that has dragged on for months, book an assessment and we will tell you honestly whether shockwave is a good next step.
 
+Ready to start? Message us now and we will find you a slot this week.
+
+Book on WhatsApp [Call 95913 67577](tel:+919591367577)
+
 Questions
 
-## Before you _book._
+## Before you book.
 
-![](img/b1-13.webp)
+Medically reviewed by
+Dr. Sukrit Debnath, MPT NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
 
-Medically reviewed by**Dr. Sukrit Debnath, MPT**NCAHP ID No. 99-8525-4207-0855 · Last reviewed 27 Nov 2026
+Ask your question [Call 95913 67577](tel:+919591367577)
 
-Does shockwave hurt?
+### Does shockwave hurt?
 
 It can be uncomfortable for a few minutes, especially over the sorest spot. Your physio starts low and adjusts the strength with you.
 
-How many shockwave sessions will I need?
+### How many shockwave sessions will I need?
 
 Most courses are three to five sessions, about a week apart. Your physio will tell you after your assessment.
 
-Is it the same as the shockwave used for kidney stones?
+### Is it the same as the shockwave used for kidney stones?
 
 No. Kidney stone treatment uses a different, much stronger type of shockwave. The type used in physiotherapy is designed for muscles and tendons.
 
-Can I walk or play after a session?
+### Can I walk or play after a session?
 
 Yes, you can walk normally. Avoid hard running or jumping for a day or two so the tendon can respond.
 
-Do I still need exercises after shockwave?
+### Do I still need exercises after shockwave?
 
 Yes. Shockwave restarts healing, but loading exercises are what make the tendon strong again. The two work best together.
 
-When will I feel better?
+### When will I feel better?
 
 Some people feel easier straight away. For many, the real change comes over six to twelve weeks as the tendon repairs.
 
-Why not just have a steroid injection?
+### Why not just have a steroid injection?
 
 Injections can calm pain quickly but may weaken a tendon if repeated. Shockwave and exercise aim to fix the tendon itself.
 
-Is shockwave safe?
+### Is shockwave safe?
 
 Yes, when used by a trained physiotherapist on the right patient. We check for the conditions listed above before every course.
 
 Often combined with
 
-## Works best _together._
+## Works best together.
 
-[All treatments](treatments.html)
+[All treatments](/treatments/)
 
-[![](img/b1-12.webp)**Exercise therapy**Builds the strength that keeps pain away.](exercise-therapy.html)[![](img/b1-04.webp)**Dry needling**Releases tight, painful knots.](dry-needling.html)[![](img/b2-06.webp)**Custom 3D-printed insoles**Changes how load travels up your legs.](custom-insoles.html)
+[Exercise therapy Builds the strength that keeps pain away.](/exercise-therapy/) [Dry needling Releases tight, painful knots.](/dry-needling/) [Custom 3D-printed insoles Changes how load travels up your legs.](/custom-insoles/)
 
-![Dr. Sukrit Debnath, physiotherapist and co-founder of OptraCare](img/sukrit-1.webp)
+Continue reading
 
-**Dr. Sukrit Debnath, MPT**Co-founder and chief physiotherapist
+## Related care and guides
+
+[All treatments](/treatments/) [Frozen shoulder](/frozen-shoulder/) [Running injuries](/running-injuries/)
+
+Dr. Sukrit Debnath, MPT Co-founder and chief physiotherapist
 
 Free 2 minute call back
 
-## Not sure where to start? _We will call you._
+## Not sure where to start? We will call you.
 
 Leave your number and a physiotherapist calls you back, usually within 2 hours during clinic time. No referral needed and no obligation to book.
-
-Your name Mobile number What hurts?Back painNeck painSciatica or slipped discShoulderKnee or ACLAnkle or footSports or gym injuryAfter surgerySomething else Best time to callAs soon as possibleMorningAfternoonEvening
-
-Request a call back
-
-Please add your name and a valid mobile number.
-
-**Thank you. We have your details.**WhatsApp opens with your request so it reaches us straight away. Prefer to talk now? Call [+91 95913 67577](tel:+919591367577).
 
 - No referral needed
 - Same-day slots often available
@@ -266,10 +319,13 @@ Please add your name and a valid mobile number.
 
 Your story starts here
 
-## Start with _one conversation._
+## Start with one conversation.
 
 Tell us what hurts on WhatsApp, or call. We will suggest a time that suits you.
 
-[Book a visit](#book) [WhatsApp](#book) [+91 95913 67577](#clinics)
+Book a visit [WhatsApp](https://wa.me/919591367577?text=Hello%20OptraCare%2C%20I%20would%20like%20to%20book%20a%20visit.) [+91 95913 67577](tel:+919591367577)
 
-Find us**80 Feet Road, Koramangala**The live Google map loads here as you scroll, on the real site.
+Find us 80 Feet Road, Koramangala
+The live Google map loads here as you scroll, on the real site.
+
+[Open in Google Maps](https://maps.app.goo.gl/89nTYQyvZXncz7bY7)

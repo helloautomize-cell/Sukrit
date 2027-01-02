@@ -12,9 +12,26 @@ export function proxy(request: NextRequest) {
   const path = url.pathname.toLowerCase();
   const host = request.headers.get("host")?.toLowerCase() || "";
   const production = process.env.VERCEL_ENV === "production";
-  const responsiveImage = /^\/images\/.+-(?:480|768|1200)\.webp$/;
+  const lastSegment = url.pathname.split("/").pop() || "";
+  const needsSlash =
+    !url.pathname.endsWith("/") &&
+    !lastSegment.includes(".") &&
+    !path.startsWith("/api/") &&
+    !path.startsWith("/_next/") &&
+    path !== "/webhooks";
+
+  // Host and trailing slash are fixed together, so an old www link takes one redirect.
+  if (production && host === "www.optracare.com") {
+    const target = new URL(
+      `${url.pathname}${needsSlash ? "/" : ""}${url.search}`,
+      "https://optracare.com",
+    );
+    return NextResponse.redirect(target, 308);
+  }
+
+  const responsiveImage = /^\/images\/.+-(?:480|768|1200)\.(?:webp|jpg)$/;
   if (responsiveImage.test(path) && (request.headers.get("accept") || "").includes("image/avif")) {
-    url.pathname = url.pathname.replace(/\.webp$/, ".avif");
+    url.pathname = url.pathname.replace(/\.(?:webp|jpg)$/, ".avif");
     const response = NextResponse.rewrite(url);
     response.headers.set("Vary", "Accept");
     return response;
@@ -25,22 +42,10 @@ export function proxy(request: NextRequest) {
     return NextResponse.rewrite(url);
   }
 
-  const lastSegment = url.pathname.split("/").pop() || "";
-  if (
-    !url.pathname.endsWith("/") &&
-    !lastSegment.includes(".") &&
-    !path.startsWith("/api/") &&
-    !path.startsWith("/_next/")
-  ) {
+  if (needsSlash) {
     const target = new URL(request.url);
     target.pathname = `${target.pathname}/`;
     return NextResponse.redirect(target, 308);
-  }
-
-  if (production && host === "www.optracare.com") {
-    url.host = "optracare.com";
-    url.protocol = "https:";
-    return NextResponse.redirect(url, 308);
   }
 
   if (

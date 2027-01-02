@@ -43,7 +43,7 @@ function validPhone(value: string) {
 
 function pushEvent(event: string, extra: Record<string, unknown> = {}) {
   window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event, ...extra });
+  window.dataLayer.push({ event, page_path: window.location.pathname, ...extra });
 }
 
 function storedUtm() {
