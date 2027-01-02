@@ -13,6 +13,7 @@ const TIMEOUT_MS = 15000;
 
 // Sitemaps written by this build, checked before falling back to the live one.
 const LOCAL_SITEMAPS = [
+  ".next/output/static/sitemap.xml",
   ".next/server/app/sitemap.xml.body",
   "out/sitemap.xml",
   "public/sitemap.xml",

@@ -10,11 +10,21 @@ if (!live) {
   process.exit(0);
 }
 
-const app = path.join(process.cwd(), ".next", "server", "app");
-const read = (file) => readFile(path.join(app, file), "utf8");
+// A local build keeps its pages in .next/server/app, a Vercel build in .next/output.
+const next = path.join(process.cwd(), ".next");
+async function read(...files) {
+  for (const file of files) {
+    try {
+      return await readFile(path.join(next, file), "utf8");
+    } catch {
+      // not in this layout
+    }
+  }
+  throw new Error(`missing from the build: ${files.join(", ")}`);
+}
 const errors = [];
 
-const robots = await read("robots.txt.body");
+const robots = await read("output/static/robots.txt", "server/app/robots.txt.body");
 let agents = [];
 let inRules = false;
 for (const line of robots.split("\n")) {
@@ -32,13 +42,17 @@ for (const line of robots.split("\n")) {
   }
 }
 
-const sitemap = await read("sitemap.xml.body");
+const sitemap = await read("output/static/sitemap.xml", "server/app/sitemap.xml.body");
 const routes = [...sitemap.matchAll(/<loc>https:\/\/[^/<]+(\/[^<]*)<\/loc>/g)].map((m) => m[1]);
 if (routes.length < 20) errors.push(`sitemap.xml lists only ${routes.length} pages`);
 for (const route of routes) {
-  const file = route === "/" ? "index.html" : `${route.replace(/^\/|\/$/g, "")}.html`;
+  const name = route === "/" ? "index" : route.replace(/^\/|\/$/g, "");
   try {
-    const robotsTag = (await read(file)).match(/<meta name="robots" content="([^"]*)"/)?.[1] || "";
+    const html = await read(
+      `output/functions/${name}.prerender-fallback.html`,
+      `server/app/${name}.html`,
+    );
+    const robotsTag = html.match(/<meta name="robots" content="([^"]*)"/)?.[1] || "";
     if (/noindex/i.test(robotsTag)) errors.push(`${route} is in the sitemap but has noindex`);
   } catch {
     errors.push(`${route} is in the sitemap but was not built`);
